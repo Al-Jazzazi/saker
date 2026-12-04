@@ -9,7 +9,7 @@
    COLOUR white ground, black ink, signal red accent; four event colours
    TYPE Archivo wide 800 for headings + Archivo text
    LAYOUT title + progress strip on top, window tabs, toolbar, the plot full width, guide below */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#eee);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e6e6e6,#262626);--line2:light-dark(#c4c4c4,#3d3d3d);--panel:light-dark(#f6f6f6,#171717);--red:#e4002b;--gap:light-dark(#ffe3e8,#3a1018);--ctx:light-dark(rgba(0,0,0,.05),rgba(255,255,255,.05));--HS:#e4002b;--PO:#d98a00;--TO:#1f5fd6;--MS:#14935a;--UN:light-dark(#8a8a8a,#777)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#eee);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e6e6e6,#262626);--line2:light-dark(#c4c4c4,#3d3d3d);--panel:light-dark(#f6f6f6,#171717);--red:#e4002b;--gap:light-dark(#fdf1c4,#3a3110);--ctx:light-dark(rgba(0,0,0,.05),rgba(255,255,255,.05));--HS:#e4002b;--PO:#d98a00;--TO:#1f5fd6;--MS:#14935a;--UN:light-dark(#8a8a8a,#777)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;margin:0;overflow-x:clip}
@@ -32,7 +32,7 @@ h1{font-stretch:112%;font-weight:800;font-size:clamp(28px,3.4vw,40px);line-heigh
 .tool:focus-visible,.tab:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .sep{width:1px;height:28px;background:var(--line2);margin:0 4px}
 .status{margin-left:auto;color:var(--mute);font-size:14px;white-space:nowrap}
-.fig{position:relative;height:min(62vh,560px);min-height:380px;margin-top:10px;user-select:none;touch-action:none}
+.fig{position:relative;height:clamp(380px,42vw,560px);margin-top:10px;user-select:none;touch-action:none}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
 svg text{font:12px Archivo,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:3px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 24px;color:var(--mute);font-size:14px;margin-top:8px}
@@ -74,7 +74,7 @@ ul{padding-left:18px;margin:6px 0}li{margin:3px 0}
 
 <main class="band" style="padding-top:0">
   <div class="fig" id="fig"><svg id="plot" aria-label="Shank rate, thigh rate and shank acceleration for this window"></svg></div>
-  <div class="meta"><span>Cursor <b id="cur">–</b></span><span>Selected <b id="sel">none</b></span><span>Scored area <b id="core">–</b></span></div>
+  <div class="meta"><span>Cursor <b id="cur">–</b></span><span>Selected <b id="sel">none</b></span><span>Scored area <b id="core">–</b></span><span id="dbg">clicks seen: 0</span></div>
   <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
     <button class="btn ghost" id="prev">Previous window</button>
     <button class="btn" id="done">Mark window done and go to next</button>
@@ -101,11 +101,11 @@ ul{padding-left:18px;margin:6px 0}li{margin:3px 0}
   <div>
     <h2>How to use it</h2>
     <ul>
-      <li>Pick a tool (or press 1–4), then click on the plot. Marks snap to the 10 ms samples.</li>
+      <li>Pick a tool (or press 1–4), then click on the plot. Or hover and press Space. Marks snap to the 10 ms samples. If clicks do nothing, turn off comment mode in the Claude viewer.</li>
       <li>Click a mark to select it, drag to move, arrow keys nudge 10 ms, Delete removes.</li>
       <li>Unsure (U) applies to the next mark, or toggles the selected one. Use it when you could be off by more than ~40 ms.</li>
       <li>Unclear span (5): click its start, then its end. Use it where you can't read the leg or a gap hides a mark. Click a span to select and delete it.</li>
-      <li>Grey edges are 1 s of context: marks there are not scored. Pink bands are Wi-Fi gaps.</li>
+      <li>Grey edges are 1 s of context: marks there are not scored. Pale yellow bars are Wi-Fi gaps (missing samples, often just 1–3 samples wide). They are not marks.</li>
       <li>Zoom (Z) shows 2.5 s at a time with a 20 ms grid; [ and ] pan.</li>
       <li>Order is HS → PO → TO → MS → HS. Never copy a neighbour's spacing: judge each stride on its own.</li>
       <li>Marks save automatically. The other annotator's marks are hidden until you finish.</li>
@@ -119,7 +119,7 @@ const COLORS = {HS: 'var(--HS)', PO: 'var(--PO)', TO: 'var(--TO)', MS: 'var(--MS
 const FS = 100;
 let W = [], cur = 0, tool = 'HS', unsureNext = false, zoom = false, view = [0, 0];
 let state = {};            // id -> {events:[{t,type,unsure}], unclear:[[a,b]], done}
-let sel = null, pendingSpan = null, drag = null, db = null, saveTimers = {};
+let sel = null, pendingSpan = null, drag = null, db = null, saveTimers = {}, hoverT = null;
 const $ = id => document.getElementById(id);
 const svg = $('plot'), fig = $('fig');
 
@@ -232,10 +232,9 @@ function snap(t) { const w = win(); return Math.round((t - w.t0) * FS) / FS + w.
 function round2(t) { return Math.round(t * 100) / 100; }
 function pxToT(ev) { const r = svg.getBoundingClientRect(); return svg._inv(ev.clientX - r.left); }
 
-svg.addEventListener('pointerdown', ev => {
-  const w = win(), s = st(w.id), g = ev.target.closest('[data-ev]'), sp = ev.target.closest('[data-span]');
-  if (g) { sel = {kind: 'ev', k: +g.dataset.ev}; drag = {k: sel.k}; svg.setPointerCapture(ev.pointerId); draw(); return; }
-  const t = round2(snap(pxToT(ev)));
+function place(t, g, sp, pid) {
+  const w = win(), s = st(w.id);
+  if (g) { sel = {kind: 'ev', k: +g.dataset.ev}; drag = {k: sel.k}; if (pid !== undefined) try { svg.setPointerCapture(pid); } catch (e) {} draw(); return; }
   if (tool === 'UN') {
     if (pendingSpan === null) { pendingSpan = t; draw(); return; }
     const a = Math.min(pendingSpan, t), b = Math.max(pendingSpan, t); pendingSpan = null;
@@ -248,9 +247,25 @@ svg.addEventListener('pointerdown', ev => {
   sel = {kind: 'ev', k: s.events.findIndex(e => e.t === t && e.type === tool)};
   if (unsureNext) { unsureNext = false; syncButtons(); }
   s.done = false; save(w.id); render();
-});
+  setStatus(`Placed ${tool} at ${t.toFixed(2)} s`);
+}
+let downs = 0, lastDown = 0;
+function onDown(ev) {
+  downs++; $('dbg').textContent = `clicks seen: ${downs} (${ev.type})`;
+  if (ev.button > 0 || ev.timeStamp - lastDown < 250) return;
+  lastDown = ev.timeStamp;
+  try {
+    const tg = ev.target && ev.target.closest ? ev.target : svg;
+    place(round2(snap(pxToT(ev))), tg.closest('[data-ev]'), tg.closest('[data-span]'), ev.pointerId);
+  } catch (e) { setStatus('Error: ' + e.message); }
+}
+fig.addEventListener('pointerdown', onDown);
+fig.addEventListener('mousedown', onDown);
+fig.addEventListener('touchstart', ev => { const t = ev.touches[0]; onDown({type: 'touch', button: 0, timeStamp: ev.timeStamp, target: ev.target, clientX: t.clientX, clientY: t.clientY}); }, {passive: true});
+window.addEventListener('error', e => setStatus('Error: ' + e.message));
+svg.addEventListener('pointerleave', () => { hoverT = null; });
 svg.addEventListener('pointermove', ev => {
-  const t = pxToT(ev); $('cur').textContent = `${t.toFixed(2)} s`;
+  const t = pxToT(ev); hoverT = t; $('cur').textContent = `${t.toFixed(2)} s`;
   if (!drag) return;
   const s = st(win().id), e = s.events[drag.k];
   e.t = round2(snap(t)); draw();
@@ -286,8 +301,9 @@ function del() {
   sel = null; s.done = false; save(w.id); render();
 }
 document.addEventListener('keydown', ev => {
-  if (ev.target.closest('input,textarea')) return;
+  if (ev.target && ev.target.closest && ev.target.closest('input,textarea')) return;
   const k = ev.key;
+  if ((k === ' ' || k === 'Enter') && hoverT !== null) { ev.preventDefault(); place(round2(snap(hoverT)), null, null); return; }
   if ('1234'.includes(k) && k.length === 1) setTool(['HS', 'PO', 'TO', 'MS'][+k - 1]);
   else if (k === '5') setTool('UN');
   else if (k === 'u' || k === 'U') toggleUnsure();
@@ -352,7 +368,7 @@ async function start() {
   if (!db) { setStatus('Saved in this browser only'); return; }
   try {
     const snap = await db.collection('human').get();
-    snap.docs.forEach(d => { const v = d.data(); if (v) state[d.id] = {events: v.events || [], unclear: v.unclear || [], done: !!v.done}; });
+    snap.docs.forEach(d => { const v = d.data(); if (v) state[d.id] = JSON.parse(JSON.stringify({events: v.events || [], unclear: v.unclear || [], done: !!v.done})); });
     saveLocal(); setStatus('Saved'); render();
   } catch (e) { setStatus('Online save unavailable: kept in this browser'); db = null; }
 }
