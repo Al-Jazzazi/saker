@@ -1,0 +1,11 @@
+variant,by,group,windows,n_samples,percent_agree_4,kappa_4,ac1_4,percent_agree_3,kappa_3,ac1_3,kappa_4_band
+raw,pace,walk_fast,2,1536,0.902,0.867,0.871,0.967,0.943,0.954,almost perfect
+raw,pace,walk_normal,4,3045,0.942,0.921,0.924,0.961,0.933,0.945,almost perfect
+raw,pace,walk_slow,4,2646,0.944,0.924,0.926,0.966,0.941,0.952,almost perfect
+raw,person,Amjad,3,2336,0.906,0.871,0.876,0.953,0.92,0.933,almost perfect
+raw,person,Yousef,7,4891,0.948,0.929,0.931,0.97,0.946,0.957,almost perfect
+excl_classA_HS,pace,walk_fast,2,1536,0.902,0.867,0.871,0.967,0.943,0.954,almost perfect
+excl_classA_HS,pace,walk_normal,4,2990,0.96,0.944,0.947,0.979,0.963,0.97,almost perfect
+excl_classA_HS,pace,walk_slow,4,2618,0.954,0.938,0.939,0.976,0.959,0.967,almost perfect
+excl_classA_HS,person,Amjad,3,2281,0.928,0.901,0.905,0.976,0.959,0.966,almost perfect
+excl_classA_HS,person,Yousef,7,4863,0.953,0.937,0.938,0.975,0.956,0.965,almost perfect

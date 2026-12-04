@@ -1,0 +1,2777 @@
+{
+ "variants": {
+  "raw": {
+   "windows": 10,
+   "phase": {
+    "4phase": {
+     "percent_agree": 0.9344126193441262,
+     "kappa": 0.9108051049526084,
+     "pabak": 0.9125501591255016,
+     "ac1": 0.9131318101673838,
+     "alpha": 0.9107636868574222,
+     "n_samples": 7227,
+     "kappa_ci": [
+      0.8764629403566042,
+      0.935704412277993
+     ],
+     "pabak_ci": [
+      0.8789719153926986,
+      0.9369478070526149
+     ],
+     "ac1_ci": [
+      0.880055483186268,
+      0.9374435854444951
+     ],
+     "alpha_ci": [
+      0.8762997610238542,
+      0.9356945631203915
+     ],
+     "kappa_band": "almost perfect",
+     "n_boot_valid": 2000,
+     "per_phase": [
+      {
+       "phase": "STANCE",
+       "kappa": 0.8877017140652939,
+       "f1": 0.9256535947712419,
+       "precision": 0.9721149721149721,
+       "recall": 0.8834307992202729,
+       "prevalence_A": 0.3549190535491905,
+       "prevalence_human": 0.32254047322540474
+      },
+      {
+       "phase": "PRE_SWING",
+       "kappa": 0.8955679107423455,
+       "f1": 0.9199881901387659,
+       "precision": 0.8797289666854884,
+       "recall": 0.9641089108910891,
+       "prevalence_A": 0.2236059222360592,
+       "prevalence_human": 0.2450532724505327
+      },
+      {
+       "phase": "SWING",
+       "kappa": 0.960418825457262,
+       "f1": 0.9706979222163026,
+       "precision": 0.9614775725593667,
+       "recall": 0.9800968262506724,
+       "prevalence_A": 0.2572298325722983,
+       "prevalence_human": 0.26221115262211153
+      },
+      {
+       "phase": "TERMINAL_SWING",
+       "kappa": 0.8991533265294801,
+       "f1": 0.9160115846090194,
+       "precision": 0.9,
+       "recall": 0.932603201347936,
+       "prevalence_A": 0.1642451916424519,
+       "prevalence_human": 0.170195101701951
+      }
+     ]
+    },
+    "3phase": {
+     "percent_agree": 0.9641621696416216,
+     "kappa": 0.9378064418120899,
+     "pabak": 0.9462432544624324,
+     "ac1": 0.949659405324288,
+     "alpha": 0.9378058956156422,
+     "n_samples": 7227,
+     "kappa_ci": [
+      0.9128974031071825,
+      0.9575341197371121
+     ],
+     "pabak_ci": [
+      0.9233200586368262,
+      0.9639888935074925
+     ],
+     "ac1_ci": [
+      0.927843749393259,
+      0.9664633019850568
+     ],
+     "alpha_ci": [
+      0.9128578548186872,
+      0.9575358367241413
+     ],
+     "kappa_band": "almost perfect",
+     "n_boot_valid": 2000,
+     "per_phase": [
+      {
+       "phase": "STANCE+PRE_SWING",
+       "kappa": 0.9420376906906122,
+       "f1": 0.9752505130991187,
+       "precision": 0.984641638225256,
+       "recall": 0.9660368332934705,
+       "prevalence_A": 0.5785249757852498,
+       "prevalence_human": 0.5675937456759375
+      },
+      {
+       "phase": "SWING",
+       "kappa": 0.960418825457262,
+       "f1": 0.9706979222163026,
+       "precision": 0.9614775725593667,
+       "recall": 0.9800968262506724,
+       "prevalence_A": 0.2572298325722983,
+       "prevalence_human": 0.26221115262211153
+      },
+      {
+       "phase": "TERMINAL_SWING",
+       "kappa": 0.8991533265294801,
+       "f1": 0.9160115846090194,
+       "precision": 0.9,
+       "recall": 0.932603201347936,
+       "prevalence_A": 0.1642451916424519,
+       "prevalence_human": 0.170195101701951
+      }
+     ]
+    },
+    "confusion_rows_A_cols_human": [
+     [
+      2266,
+      200,
+      0,
+      99
+     ],
+     [
+      15,
+      1558,
+      43,
+      0
+     ],
+     [
+      0,
+      13,
+      1822,
+      24
+     ],
+     [
+      50,
+      0,
+      30,
+      1107
+     ]
+    ]
+   },
+   "events": [
+    {
+     "event": "HS",
+     "n_human": 59,
+     "n_A": 59,
+     "n_pairs150": 56,
+     "bias": -1.071428571427597,
+     "sd": 28.069949731377008,
+     "loa_low": -56.08853004492653,
+     "loa_high": 53.94567290207134,
+     "within_10ms": 0.625,
+     "within_20ms": 0.8035714285714286,
+     "within_50ms": 0.9107142857142857,
+     "f1_50ms": 0.864406779661017,
+     "f1_150ms": 0.9491525423728814
+    },
+    {
+     "event": "PO",
+     "n_human": 57,
+     "n_A": 59,
+     "n_pairs150": 56,
+     "bias": -30.892857142860382,
+     "sd": 43.95356168066345,
+     "loa_low": -117.04183803696074,
+     "loa_high": 55.25612375123998,
+     "within_10ms": 0.39285714285714285,
+     "within_20ms": 0.5,
+     "within_50ms": 0.8214285714285714,
+     "f1_50ms": 0.7931034482758621,
+     "f1_150ms": 0.9655172413793104
+    },
+    {
+     "event": "TO",
+     "n_human": 56,
+     "n_A": 58,
+     "n_pairs150": 56,
+     "bias": -5.892857142855971,
+     "sd": 13.588335333765544,
+     "loa_low": -32.525994397036435,
+     "loa_high": 20.740280111324495,
+     "within_10ms": 0.7142857142857143,
+     "within_20ms": 0.8928571428571429,
+     "within_50ms": 1.0,
+     "f1_50ms": 0.9824561403508771,
+     "f1_150ms": 0.9824561403508771
+    },
+    {
+     "event": "MS",
+     "n_human": 61,
+     "n_A": 61,
+     "n_pairs150": 61,
+     "bias": 1.4754098360655132,
+     "sd": 13.642588412005184,
+     "loa_low": -25.264063451464647,
+     "loa_high": 28.214883123595673,
+     "within_10ms": 0.7213114754098361,
+     "within_20ms": 0.9508196721311475,
+     "within_50ms": 1.0,
+     "f1_50ms": 1.0,
+     "f1_150ms": 1.0
+    },
+    {
+     "event": "all",
+     "n_human": 233,
+     "n_A": 237,
+     "n_pairs150": 229,
+     "bias": -8.864628820960982,
+     "sd": 30.24061428219331,
+     "loa_low": -68.13623281405987,
+     "loa_high": 50.406975172137905,
+     "within_10ms": 0.6157205240174672,
+     "within_20ms": 0.7903930131004366,
+     "within_50ms": 0.9344978165938864,
+     "f1_50ms": 0.9106382978723404,
+     "f1_150ms": 0.9744680851063829
+    }
+   ],
+   "gait_parameters": [
+    {
+     "parameter": "stride_time",
+     "unit": "ms",
+     "n_strides": 38,
+     "n_windows": 10,
+     "mean_human": 1278.947368421055,
+     "mean_A": 1278.6842105263154,
+     "sd_A": 152.47810746945945,
+     "icc21": 0.9720906679162897,
+     "icc21_ci": [
+      0.9132587917490372,
+      0.9878360735942479
+     ],
+     "icc21_band": "excellent",
+     "icc31": 0.9713594337442436,
+     "icc31_ci": [
+      0.9108036001854143,
+      0.9876068286391968
+     ],
+     "icc31_band": "excellent",
+     "mad": 24.47368421052668,
+     "bias": 0.26315789473939705,
+     "sd": 36.72298360554473,
+     "loa_low": -71.71388997212827,
+     "loa_high": 72.24020576160706
+    },
+    {
+     "parameter": "stance_time",
+     "unit": "ms",
+     "n_strides": 38,
+     "n_windows": 10,
+     "mean_human": 742.6315789473705,
+     "mean_A": 751.052631578949,
+     "sd_A": 109.19334386416729,
+     "icc21": 0.953822363734883,
+     "icc21_ci": [
+      0.8573807304000094,
+      0.9820376634765331
+     ],
+     "icc21_band": "excellent",
+     "icc31": 0.9556084172003702,
+     "icc31_ci": [
+      0.8783548775323816,
+      0.9820690351814385
+     ],
+     "icc31_band": "excellent",
+     "mad": 23.157894736840493,
+     "bias": -8.421052631578394,
+     "sd": 32.175726606335786,
+     "loa_low": -71.48547677999653,
+     "loa_high": 54.64337151683975
+    },
+    {
+     "parameter": "swing_time",
+     "unit": "ms",
+     "n_strides": 38,
+     "n_windows": 10,
+     "mean_human": 536.3157894736842,
+     "mean_A": 527.6315789473663,
+     "sd_A": 69.72665590278854,
+     "icc21": 0.9202727367065469,
+     "icc21_ci": [
+      0.8298935241930594,
+      0.9546198396951104
+     ],
+     "icc21_band": "excellent",
+     "icc31": 0.924425912867546,
+     "icc31_ci": [
+      0.860365131218244,
+      0.9534204828501492
+     ],
+     "icc31_band": "excellent",
+     "mad": 21.315789473679967,
+     "bias": 8.6842105263178,
+     "sd": 29.607436303989214,
+     "loa_low": -49.34636462950106,
+     "loa_high": 66.71478568213666
+    },
+    {
+     "parameter": "stance_pct",
+     "unit": "% stride",
+     "n_strides": 38,
+     "n_windows": 10,
+     "mean_human": 58.04209136425951,
+     "mean_A": 58.65116912843077,
+     "sd_A": 3.6005792146604123,
+     "icc21": 0.8702977233933327,
+     "icc21_ci": [
+      0.7244831294568994,
+      0.9376944071940402
+     ],
+     "icc21_band": "good",
+     "icc31": 0.8786179549862719,
+     "icc31_ci": [
+      0.7594648864766538,
+      0.9379302301051095
+     ],
+     "icc31_band": "good",
+     "mad": 1.5802827831586885,
+     "bias": -0.6090777641712442,
+     "sd": 1.8789647682503698,
+     "loa_low": -4.291848709941969,
+     "loa_high": 3.073693181599481
+    },
+    {
+     "parameter": "STANCE",
+     "unit": "ms",
+     "n_strides": 38,
+     "n_windows": 10,
+     "mean_human": 416.57894736842064,
+     "mean_A": 457.10526315789684,
+     "sd_A": 83.50134793334327,
+     "icc21": 0.7533164876815979,
+     "icc21_ci": [
+      0.39830289087887044,
+      0.9242215822452845
+     ],
+     "icc21_band": "good",
+     "icc31": 0.8319898175646911,
+     "icc31_ci": [
+      0.5616789189749969,
+      0.9436320727812282
+     ],
+     "icc31_band": "good",
+     "mad": 48.42105263157811,
+     "bias": -40.52631578947628,
+     "sd": 50.3473002266647,
+     "loa_low": -139.20702423373908,
+     "loa_high": 58.15439265478653
+    },
+    {
+     "parameter": "PRE_SWING",
+     "unit": "ms",
+     "n_strides": 38,
+     "n_windows": 10,
+     "mean_human": 326.05263157895007,
+     "mean_A": 293.9473684210521,
+     "sd_A": 84.45499276951003,
+     "icc21": 0.6580842816055636,
+     "icc21_ci": [
+      0.43933165177805183,
+      0.882716036990461
+     ],
+     "icc21_band": "moderate",
+     "icc31": 0.7182906356203765,
+     "icc31_ci": [
+      0.5702465276975192,
+      0.8890040756063238
+     ],
+     "icc31_band": "moderate",
+     "mad": 42.1052631578929,
+     "bias": 32.10526315789789,
+     "sd": 54.18476372744662,
+     "loa_low": -74.09687374789749,
+     "loa_high": 138.30740006369328
+    },
+    {
+     "parameter": "SWING",
+     "unit": "ms",
+     "n_strides": 38,
+     "n_windows": 10,
+     "mean_human": 342.8947368421065,
+     "mean_A": 334.2105263157908,
+     "sd_A": 48.63718847155973,
+     "icc21": 0.9149097167613484,
+     "icc21_ci": [
+      0.7808219147386463,
+      0.9412732353064663
+     ],
+     "icc21_band": "excellent",
+     "icc31": 0.9277664936432433,
+     "icc31_ci": [
+      0.8169426542514032,
+      0.9531857726864283
+     ],
+     "icc31_band": "excellent",
+     "mad": 15.526315789477888,
+     "bias": 8.684210526315745,
+     "sd": 18.478775645588456,
+     "loa_low": -27.53418973903763,
+     "loa_high": 44.90261079166912
+    },
+    {
+     "parameter": "TERMINAL_SWING",
+     "unit": "ms",
+     "n_strides": 38,
+     "n_windows": 10,
+     "mean_human": 193.42105263157768,
+     "mean_A": 193.4210526315756,
+     "sd_A": 60.95085817587771,
+     "icc21": 0.8814081906387577,
+     "icc21_ci": [
+      0.7858901013945409,
+      0.928687376012299
+     ],
+     "icc21_band": "good",
+     "icc31": 0.8785921411331484,
+     "icc31_ci": [
+      0.7844863399851578,
+      0.9317800304154918
+     ],
+     "icc31_band": "good",
+     "mad": 21.5789473684248,
+     "bias": 2.0568342350950267e-12,
+     "sd": 31.5371938287913,
+     "loa_low": -61.81289990442889,
+     "loa_high": 61.812899904432996
+    }
+   ],
+   "strides": [
+    {
+     "id": "w01",
+     "t_hs_A": 73.49,
+     "human": {
+      "stride_time": 1510.0,
+      "stance_time": 760.0,
+      "swing_time": 750.0,
+      "stance_pct": 50.33,
+      "STANCE": 510.0,
+      "PRE_SWING": 250.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 410.0
+     },
+     "A": {
+      "stride_time": 1420.0,
+      "stance_time": 750.0,
+      "swing_time": 670.0,
+      "stance_pct": 52.82,
+      "STANCE": 490.0,
+      "PRE_SWING": 260.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 330.0
+     }
+    },
+    {
+     "id": "w01",
+     "t_hs_A": 74.91,
+     "human": {
+      "stride_time": 1500.0,
+      "stance_time": 770.0,
+      "swing_time": 730.0,
+      "stance_pct": 51.33,
+      "STANCE": 500.0,
+      "PRE_SWING": 270.0,
+      "SWING": 440.0,
+      "TERMINAL_SWING": 290.0
+     },
+     "A": {
+      "stride_time": 1510.0,
+      "stance_time": 860.0,
+      "swing_time": 650.0,
+      "stance_pct": 56.95,
+      "STANCE": 590.0,
+      "PRE_SWING": 270.0,
+      "SWING": 440.0,
+      "TERMINAL_SWING": 210.0
+     }
+    },
+    {
+     "id": "w01",
+     "t_hs_A": 76.42,
+     "human": {
+      "stride_time": 1240.0,
+      "stance_time": 670.0,
+      "swing_time": 570.0,
+      "stance_pct": 54.03,
+      "STANCE": 380.0,
+      "PRE_SWING": 290.0,
+      "SWING": 440.0,
+      "TERMINAL_SWING": 130.0
+     },
+     "A": {
+      "stride_time": 1330.0,
+      "stance_time": 770.0,
+      "swing_time": 560.0,
+      "stance_pct": 57.89,
+      "STANCE": 480.0,
+      "PRE_SWING": 290.0,
+      "SWING": 400.0,
+      "TERMINAL_SWING": 160.0
+     }
+    },
+    {
+     "id": "w02",
+     "t_hs_A": 189.07,
+     "human": {
+      "stride_time": 1430.0,
+      "stance_time": 860.0,
+      "swing_time": 570.0,
+      "stance_pct": 60.14,
+      "STANCE": 450.0,
+      "PRE_SWING": 410.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 250.0
+     },
+     "A": {
+      "stride_time": 1440.0,
+      "stance_time": 870.0,
+      "swing_time": 570.0,
+      "stance_pct": 60.42,
+      "STANCE": 490.0,
+      "PRE_SWING": 380.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 260.0
+     }
+    },
+    {
+     "id": "w02",
+     "t_hs_A": 193.33,
+     "human": {
+      "stride_time": 1440.0,
+      "stance_time": 860.0,
+      "swing_time": 580.0,
+      "stance_pct": 59.72,
+      "STANCE": 470.0,
+      "PRE_SWING": 390.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 250.0
+     },
+     "A": {
+      "stride_time": 1410.0,
+      "stance_time": 840.0,
+      "swing_time": 570.0,
+      "stance_pct": 59.57,
+      "STANCE": 570.0,
+      "PRE_SWING": 270.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 240.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 117.34,
+     "human": {
+      "stride_time": 1160.0,
+      "stance_time": 680.0,
+      "swing_time": 480.0,
+      "stance_pct": 58.62,
+      "STANCE": 370.0,
+      "PRE_SWING": 310.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 160.0
+     },
+     "A": {
+      "stride_time": 1160.0,
+      "stance_time": 670.0,
+      "swing_time": 490.0,
+      "stance_pct": 57.76,
+      "STANCE": 390.0,
+      "PRE_SWING": 280.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 170.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 118.5,
+     "human": {
+      "stride_time": 1240.0,
+      "stance_time": 590.0,
+      "swing_time": 650.0,
+      "stance_pct": 47.58,
+      "STANCE": 320.0,
+      "PRE_SWING": 270.0,
+      "SWING": 440.0,
+      "TERMINAL_SWING": 210.0
+     },
+     "A": {
+      "stride_time": 1240.0,
+      "stance_time": 560.0,
+      "swing_time": 680.0,
+      "stance_pct": 45.16,
+      "STANCE": 360.0,
+      "PRE_SWING": 200.0,
+      "SWING": 460.0,
+      "TERMINAL_SWING": 220.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 119.74,
+     "human": {
+      "stride_time": 1210.0,
+      "stance_time": 690.0,
+      "swing_time": 520.0,
+      "stance_pct": 57.02,
+      "STANCE": 420.0,
+      "PRE_SWING": 270.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 170.0
+     },
+     "A": {
+      "stride_time": 1200.0,
+      "stance_time": 700.0,
+      "swing_time": 500.0,
+      "stance_pct": 58.33,
+      "STANCE": 410.0,
+      "PRE_SWING": 290.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 120.94,
+     "human": {
+      "stride_time": 1200.0,
+      "stance_time": 720.0,
+      "swing_time": 480.0,
+      "stance_pct": 60.0,
+      "STANCE": 370.0,
+      "PRE_SWING": 350.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1190.0,
+      "stance_time": 700.0,
+      "swing_time": 490.0,
+      "stance_pct": 58.82,
+      "STANCE": 400.0,
+      "PRE_SWING": 300.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 122.13,
+     "human": {
+      "stride_time": 1140.0,
+      "stance_time": 620.0,
+      "swing_time": 520.0,
+      "stance_pct": 54.39,
+      "STANCE": 340.0,
+      "PRE_SWING": 280.0,
+      "SWING": 370.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1160.0,
+      "stance_time": 660.0,
+      "swing_time": 500.0,
+      "stance_pct": 56.9,
+      "STANCE": 400.0,
+      "PRE_SWING": 260.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 170.0
+     }
+    },
+    {
+     "id": "w04",
+     "t_hs_A": 96.11,
+     "human": {
+      "stride_time": 1270.0,
+      "stance_time": 700.0,
+      "swing_time": 570.0,
+      "stance_pct": 55.12,
+      "STANCE": 440.0,
+      "PRE_SWING": 260.0,
+      "SWING": 390.0,
+      "TERMINAL_SWING": 180.0
+     },
+     "A": {
+      "stride_time": 1250.0,
+      "stance_time": 700.0,
+      "swing_time": 550.0,
+      "stance_pct": 56.0,
+      "STANCE": 460.0,
+      "PRE_SWING": 240.0,
+      "SWING": 380.0,
+      "TERMINAL_SWING": 170.0
+     }
+    },
+    {
+     "id": "w04",
+     "t_hs_A": 97.36,
+     "human": {
+      "stride_time": 1250.0,
+      "stance_time": 670.0,
+      "swing_time": 580.0,
+      "stance_pct": 53.6,
+      "STANCE": 380.0,
+      "PRE_SWING": 290.0,
+      "SWING": 430.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1250.0,
+      "stance_time": 690.0,
+      "swing_time": 560.0,
+      "stance_pct": 55.2,
+      "STANCE": 440.0,
+      "PRE_SWING": 250.0,
+      "SWING": 410.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w04",
+     "t_hs_A": 98.61,
+     "human": {
+      "stride_time": 1220.0,
+      "stance_time": 670.0,
+      "swing_time": 550.0,
+      "stance_pct": 54.92,
+      "STANCE": 420.0,
+      "PRE_SWING": 250.0,
+      "SWING": 390.0,
+      "TERMINAL_SWING": 160.0
+     },
+     "A": {
+      "stride_time": 1240.0,
+      "stance_time": 700.0,
+      "swing_time": 540.0,
+      "stance_pct": 56.45,
+      "STANCE": 450.0,
+      "PRE_SWING": 250.0,
+      "SWING": 370.0,
+      "TERMINAL_SWING": 170.0
+     }
+    },
+    {
+     "id": "w04",
+     "t_hs_A": 99.85,
+     "human": {
+      "stride_time": 1360.0,
+      "stance_time": 710.0,
+      "swing_time": 650.0,
+      "stance_pct": 52.21,
+      "STANCE": 440.0,
+      "PRE_SWING": 270.0,
+      "SWING": 420.0,
+      "TERMINAL_SWING": 230.0
+     },
+     "A": {
+      "stride_time": 1280.0,
+      "stance_time": 720.0,
+      "swing_time": 560.0,
+      "stance_pct": 56.25,
+      "STANCE": 430.0,
+      "PRE_SWING": 290.0,
+      "SWING": 390.0,
+      "TERMINAL_SWING": 170.0
+     }
+    },
+    {
+     "id": "w04",
+     "t_hs_A": 101.13,
+     "human": {
+      "stride_time": 1330.0,
+      "stance_time": 730.0,
+      "swing_time": 600.0,
+      "stance_pct": 54.89,
+      "STANCE": 460.0,
+      "PRE_SWING": 270.0,
+      "SWING": 420.0,
+      "TERMINAL_SWING": 180.0
+     },
+     "A": {
+      "stride_time": 1400.0,
+      "stance_time": 790.0,
+      "swing_time": 610.0,
+      "stance_pct": 56.43,
+      "STANCE": 510.0,
+      "PRE_SWING": 280.0,
+      "SWING": 430.0,
+      "TERMINAL_SWING": 180.0
+     }
+    },
+    {
+     "id": "w05",
+     "t_hs_A": 156.21,
+     "human": {
+      "stride_time": 1320.0,
+      "stance_time": 830.0,
+      "swing_time": 490.0,
+      "stance_pct": 62.88,
+      "STANCE": 510.0,
+      "PRE_SWING": 320.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 190.0
+     },
+     "A": {
+      "stride_time": 1310.0,
+      "stance_time": 810.0,
+      "swing_time": 500.0,
+      "stance_pct": 61.83,
+      "STANCE": 540.0,
+      "PRE_SWING": 270.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 200.0
+     }
+    },
+    {
+     "id": "w05",
+     "t_hs_A": 157.52,
+     "human": {
+      "stride_time": 1410.0,
+      "stance_time": 890.0,
+      "swing_time": 520.0,
+      "stance_pct": 63.12,
+      "STANCE": 530.0,
+      "PRE_SWING": 360.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 220.0
+     },
+     "A": {
+      "stride_time": 1410.0,
+      "stance_time": 900.0,
+      "swing_time": 510.0,
+      "stance_pct": 63.83,
+      "STANCE": 520.0,
+      "PRE_SWING": 380.0,
+      "SWING": 260.0,
+      "TERMINAL_SWING": 250.0
+     }
+    },
+    {
+     "id": "w05",
+     "t_hs_A": 161.67,
+     "human": {
+      "stride_time": 1350.0,
+      "stance_time": 910.0,
+      "swing_time": 440.0,
+      "stance_pct": 67.41,
+      "STANCE": 480.0,
+      "PRE_SWING": 430.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1300.0,
+      "stance_time": 860.0,
+      "swing_time": 440.0,
+      "stance_pct": 66.15,
+      "STANCE": 460.0,
+      "PRE_SWING": 400.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w06",
+     "t_hs_A": 163.41,
+     "human": {
+      "stride_time": 1450.0,
+      "stance_time": 930.0,
+      "swing_time": 520.0,
+      "stance_pct": 64.14,
+      "STANCE": 520.0,
+      "PRE_SWING": 410.0,
+      "SWING": 390.0,
+      "TERMINAL_SWING": 130.0
+     },
+     "A": {
+      "stride_time": 1440.0,
+      "stance_time": 930.0,
+      "swing_time": 510.0,
+      "stance_pct": 64.58,
+      "STANCE": 520.0,
+      "PRE_SWING": 410.0,
+      "SWING": 400.0,
+      "TERMINAL_SWING": 110.0
+     }
+    },
+    {
+     "id": "w06",
+     "t_hs_A": 166.28,
+     "human": {
+      "stride_time": 1430.0,
+      "stance_time": 860.0,
+      "swing_time": 570.0,
+      "stance_pct": 60.14,
+      "STANCE": 530.0,
+      "PRE_SWING": 330.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 230.0
+     },
+     "A": {
+      "stride_time": 1420.0,
+      "stance_time": 850.0,
+      "swing_time": 570.0,
+      "stance_pct": 59.86,
+      "STANCE": 510.0,
+      "PRE_SWING": 340.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 250.0
+     }
+    },
+    {
+     "id": "w06",
+     "t_hs_A": 167.7,
+     "human": {
+      "stride_time": 1430.0,
+      "stance_time": 870.0,
+      "swing_time": 560.0,
+      "stance_pct": 60.84,
+      "STANCE": 530.0,
+      "PRE_SWING": 340.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 250.0
+     },
+     "A": {
+      "stride_time": 1420.0,
+      "stance_time": 870.0,
+      "swing_time": 550.0,
+      "stance_pct": 61.27,
+      "STANCE": 510.0,
+      "PRE_SWING": 360.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 250.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 265.61,
+     "human": {
+      "stride_time": 1090.0,
+      "stance_time": 610.0,
+      "swing_time": 480.0,
+      "stance_pct": 55.96,
+      "STANCE": 310.0,
+      "PRE_SWING": 300.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 140.0
+     },
+     "A": {
+      "stride_time": 1090.0,
+      "stance_time": 590.0,
+      "swing_time": 500.0,
+      "stance_pct": 54.13,
+      "STANCE": 470.0,
+      "PRE_SWING": 120.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 266.7,
+     "human": {
+      "stride_time": 1100.0,
+      "stance_time": 640.0,
+      "swing_time": 460.0,
+      "stance_pct": 58.18,
+      "STANCE": 350.0,
+      "PRE_SWING": 290.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 140.0
+     },
+     "A": {
+      "stride_time": 1080.0,
+      "stance_time": 610.0,
+      "swing_time": 470.0,
+      "stance_pct": 56.48,
+      "STANCE": 480.0,
+      "PRE_SWING": 130.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 120.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 267.78,
+     "human": {
+      "stride_time": 1030.0,
+      "stance_time": 590.0,
+      "swing_time": 440.0,
+      "stance_pct": 57.28,
+      "STANCE": 310.0,
+      "PRE_SWING": 280.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 90.0
+     },
+     "A": {
+      "stride_time": 1070.0,
+      "stance_time": 590.0,
+      "swing_time": 480.0,
+      "stance_pct": 55.14,
+      "STANCE": 450.0,
+      "PRE_SWING": 140.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 268.85,
+     "human": {
+      "stride_time": 1120.0,
+      "stance_time": 640.0,
+      "swing_time": 480.0,
+      "stance_pct": 57.14,
+      "STANCE": 360.0,
+      "PRE_SWING": 280.0,
+      "SWING": 360.0,
+      "TERMINAL_SWING": 120.0
+     },
+     "A": {
+      "stride_time": 1080.0,
+      "stance_time": 630.0,
+      "swing_time": 450.0,
+      "stance_pct": 58.33,
+      "STANCE": 450.0,
+      "PRE_SWING": 180.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 110.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 269.93,
+     "human": {
+      "stride_time": 1070.0,
+      "stance_time": 610.0,
+      "swing_time": 460.0,
+      "stance_pct": 57.01,
+      "STANCE": 340.0,
+      "PRE_SWING": 270.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1070.0,
+      "stance_time": 630.0,
+      "swing_time": 440.0,
+      "stance_pct": 58.88,
+      "STANCE": 450.0,
+      "PRE_SWING": 180.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 271.0,
+     "human": {
+      "stride_time": 1160.0,
+      "stance_time": 710.0,
+      "swing_time": 450.0,
+      "stance_pct": 61.21,
+      "STANCE": 460.0,
+      "PRE_SWING": 250.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 140.0
+     },
+     "A": {
+      "stride_time": 1210.0,
+      "stance_time": 730.0,
+      "swing_time": 480.0,
+      "stance_pct": 60.33,
+      "STANCE": 570.0,
+      "PRE_SWING": 160.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 180.0
+     }
+    },
+    {
+     "id": "w08",
+     "t_hs_A": 47.19,
+     "human": {
+      "stride_time": 1460.0,
+      "stance_time": 890.0,
+      "swing_time": 570.0,
+      "stance_pct": 60.96,
+      "STANCE": 470.0,
+      "PRE_SWING": 420.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 250.0
+     },
+     "A": {
+      "stride_time": 1480.0,
+      "stance_time": 880.0,
+      "swing_time": 600.0,
+      "stance_pct": 59.46,
+      "STANCE": 450.0,
+      "PRE_SWING": 430.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 290.0
+     }
+    },
+    {
+     "id": "w08",
+     "t_hs_A": 50.08,
+     "human": {
+      "stride_time": 1440.0,
+      "stance_time": 830.0,
+      "swing_time": 610.0,
+      "stance_pct": 57.64,
+      "STANCE": 460.0,
+      "PRE_SWING": 370.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 290.0
+     },
+     "A": {
+      "stride_time": 1440.0,
+      "stance_time": 860.0,
+      "swing_time": 580.0,
+      "stance_pct": 59.72,
+      "STANCE": 520.0,
+      "PRE_SWING": 340.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 280.0
+     }
+    },
+    {
+     "id": "w08",
+     "t_hs_A": 51.52,
+     "human": {
+      "stride_time": 1510.0,
+      "stance_time": 900.0,
+      "swing_time": 610.0,
+      "stance_pct": 59.6,
+      "STANCE": 600.0,
+      "PRE_SWING": 300.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 310.0
+     },
+     "A": {
+      "stride_time": 1520.0,
+      "stance_time": 930.0,
+      "swing_time": 590.0,
+      "stance_pct": 61.18,
+      "STANCE": 630.0,
+      "PRE_SWING": 300.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 300.0
+     }
+    },
+    {
+     "id": "w08",
+     "t_hs_A": 53.04,
+     "human": {
+      "stride_time": 1460.0,
+      "stance_time": 850.0,
+      "swing_time": 610.0,
+      "stance_pct": 58.22,
+      "STANCE": 530.0,
+      "PRE_SWING": 320.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 280.0
+     },
+     "A": {
+      "stride_time": 1460.0,
+      "stance_time": 860.0,
+      "swing_time": 600.0,
+      "stance_pct": 58.9,
+      "STANCE": 530.0,
+      "PRE_SWING": 330.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 300.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 260.52,
+     "human": {
+      "stride_time": 1170.0,
+      "stance_time": 680.0,
+      "swing_time": 490.0,
+      "stance_pct": 58.12,
+      "STANCE": 320.0,
+      "PRE_SWING": 360.0,
+      "SWING": 280.0,
+      "TERMINAL_SWING": 210.0
+     },
+     "A": {
+      "stride_time": 1100.0,
+      "stance_time": 670.0,
+      "swing_time": 430.0,
+      "stance_pct": 60.91,
+      "STANCE": 300.0,
+      "PRE_SWING": 370.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 140.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 261.62,
+     "human": {
+      "stride_time": 1070.0,
+      "stance_time": 620.0,
+      "swing_time": 450.0,
+      "stance_pct": 57.94,
+      "STANCE": 250.0,
+      "PRE_SWING": 370.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1130.0,
+      "stance_time": 690.0,
+      "swing_time": 440.0,
+      "stance_pct": 61.06,
+      "STANCE": 290.0,
+      "PRE_SWING": 400.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 262.75,
+     "human": {
+      "stride_time": 1120.0,
+      "stance_time": 680.0,
+      "swing_time": 440.0,
+      "stance_pct": 60.71,
+      "STANCE": 290.0,
+      "PRE_SWING": 390.0,
+      "SWING": 270.0,
+      "TERMINAL_SWING": 170.0
+     },
+     "A": {
+      "stride_time": 1130.0,
+      "stance_time": 670.0,
+      "swing_time": 460.0,
+      "stance_pct": 59.29,
+      "STANCE": 300.0,
+      "PRE_SWING": 370.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 160.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 263.88,
+     "human": {
+      "stride_time": 1130.0,
+      "stance_time": 690.0,
+      "swing_time": 440.0,
+      "stance_pct": 61.06,
+      "STANCE": 330.0,
+      "PRE_SWING": 360.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1120.0,
+      "stance_time": 680.0,
+      "swing_time": 440.0,
+      "stance_pct": 60.71,
+      "STANCE": 330.0,
+      "PRE_SWING": 350.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 265.0,
+     "human": {
+      "stride_time": 1120.0,
+      "stance_time": 670.0,
+      "swing_time": 450.0,
+      "stance_pct": 59.82,
+      "STANCE": 290.0,
+      "PRE_SWING": 380.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 140.0
+     },
+     "A": {
+      "stride_time": 1120.0,
+      "stance_time": 660.0,
+      "swing_time": 460.0,
+      "stance_pct": 58.93,
+      "STANCE": 370.0,
+      "PRE_SWING": 290.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 160.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 266.12,
+     "human": {
+      "stride_time": 1130.0,
+      "stance_time": 710.0,
+      "swing_time": 420.0,
+      "stance_pct": 62.83,
+      "STANCE": 280.0,
+      "PRE_SWING": 430.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 120.0
+     },
+     "A": {
+      "stride_time": 1140.0,
+      "stance_time": 710.0,
+      "swing_time": 430.0,
+      "stance_pct": 62.28,
+      "STANCE": 320.0,
+      "PRE_SWING": 390.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 140.0
+     }
+    },
+    {
+     "id": "w12",
+     "t_hs_A": 197.28,
+     "human": {
+      "stride_time": 1530.0,
+      "stance_time": 910.0,
+      "swing_time": 620.0,
+      "stance_pct": 59.48,
+      "STANCE": 510.0,
+      "PRE_SWING": 400.0,
+      "SWING": 360.0,
+      "TERMINAL_SWING": 260.0
+     },
+     "A": {
+      "stride_time": 1570.0,
+      "stance_time": 950.0,
+      "swing_time": 620.0,
+      "stance_pct": 60.51,
+      "STANCE": 530.0,
+      "PRE_SWING": 420.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 310.0
+     }
+    }
+   ],
+   "breakdowns": [
+    {
+     "variant": "raw",
+     "by": "pace",
+     "group": "walk_fast",
+     "windows": 2,
+     "n_samples": 1536,
+     "percent_agree_4": 0.9023437499999999,
+     "kappa_4": 0.8668485940217098,
+     "ac1_4": 0.8708324811086429,
+     "percent_agree_3": 0.9674479166666666,
+     "kappa_3": 0.9428157864169622,
+     "ac1_3": 0.9544966210926823,
+     "kappa_4_band": "almost perfect"
+    },
+    {
+     "variant": "raw",
+     "by": "pace",
+     "group": "walk_normal",
+     "windows": 4,
+     "n_samples": 3045,
+     "percent_agree_4": 0.942200328407225,
+     "kappa_4": 0.920709237465566,
+     "ac1_4": 0.9236587377105994,
+     "percent_agree_3": 0.960919540229885,
+     "kappa_3": 0.9326045011053562,
+     "ac1_3": 0.9449679663233204,
+     "kappa_4_band": "almost perfect"
+    },
+    {
+     "variant": "raw",
+     "by": "pace",
+     "group": "walk_slow",
+     "windows": 4,
+     "n_samples": 2646,
+     "percent_agree_4": 0.9440665154950869,
+     "kappa_4": 0.9243299833224062,
+     "ac1_4": 0.9257843721871813,
+     "percent_agree_3": 0.9659863945578231,
+     "kappa_3": 0.9408286376075825,
+     "ac1_3": 0.9522682239591207,
+     "kappa_4_band": "almost perfect"
+    },
+    {
+     "variant": "raw",
+     "by": "person",
+     "group": "Amjad",
+     "windows": 3,
+     "n_samples": 2336,
+     "percent_agree_4": 0.90625,
+     "kappa_4": 0.8708638734931228,
+     "ac1_4": 0.8763928040289088,
+     "percent_agree_3": 0.9529109589041096,
+     "kappa_3": 0.9199261086506976,
+     "ac1_3": 0.9333084996430346,
+     "kappa_4_band": "almost perfect"
+    },
+    {
+     "variant": "raw",
+     "by": "person",
+     "group": "Yousef",
+     "windows": 7,
+     "n_samples": 4891,
+     "percent_agree_4": 0.9478634226129625,
+     "kappa_4": 0.9293022794425037,
+     "ac1_4": 0.930874417105099,
+     "percent_agree_3": 0.9695358822326723,
+     "kappa_3": 0.9464469860368533,
+     "ac1_3": 0.957427214177769,
+     "kappa_4_band": "almost perfect"
+    }
+   ]
+  },
+  "excl_classA_HS": {
+   "windows": 10,
+   "phase": {
+    "4phase": {
+     "percent_agree": 0.9452687569988801,
+     "kappa": 0.9255217522672465,
+     "pabak": 0.9270250093318402,
+     "ac1": 0.9275204934172931,
+     "alpha": 0.9255022736727034,
+     "n_samples": 7144,
+     "kappa_ci": [
+      0.8920942167255904,
+      0.9464989050622054
+     ],
+     "pabak_ci": [
+      0.8943796156936605,
+      0.9476339990065045
+     ],
+     "ac1_ci": [
+      0.8952599171114336,
+      0.9480075177115775
+     ],
+     "alpha_ci": [
+      0.8919915068338262,
+      0.946498166598893
+     ],
+     "kappa_band": "almost perfect",
+     "n_boot_valid": 2000,
+     "per_phase": [
+      {
+       "phase": "STANCE",
+       "kappa": 0.9120034604848781,
+       "f1": 0.9416164554332017,
+       "precision": 0.9721149721149721,
+       "recall": 0.9129734085414988,
+       "prevalence_A": 0.34742441209406494,
+       "prevalence_human": 0.32628779395296753
+      },
+      {
+       "phase": "PRE_SWING",
+       "kappa": 0.8951962815062273,
+       "f1": 0.9199881901387659,
+       "precision": 0.8797289666854884,
+       "recall": 0.9641089108910891,
+       "prevalence_A": 0.22620380739081747,
+       "prevalence_human": 0.2479003359462486
+      },
+      {
+       "phase": "SWING",
+       "kappa": 0.9602568476575541,
+       "f1": 0.9706979222163026,
+       "precision": 0.9614775725593667,
+       "recall": 0.9800968262506724,
+       "prevalence_A": 0.26021836506159013,
+       "prevalence_human": 0.2652575587905935
+      },
+      {
+       "phase": "TERMINAL_SWING",
+       "kappa": 0.9385511612761068,
+       "f1": 0.9485861182519281,
+       "precision": 0.96512641673932,
+       "recall": 0.932603201347936,
+       "prevalence_A": 0.16615341545352744,
+       "prevalence_human": 0.16055431131019038
+      }
+     ]
+    },
+    "3phase": {
+     "percent_agree": 0.9753639417693168,
+     "kappa": 0.9571493119557927,
+     "pabak": 0.9630459126539752,
+     "ac1": 0.9654251704145619,
+     "alpha": 0.9571512479262462,
+     "n_samples": 7144,
+     "kappa_ci": [
+      0.9473476913873738,
+      0.9653693197011275
+     ],
+     "pabak_ci": [
+      0.9542377555786341,
+      0.9701324466543221
+     ],
+     "ac1_ci": [
+      0.9570536104528664,
+      0.9721137561970293
+     ],
+     "alpha_ci": [
+      0.9473486864146402,
+      0.9653710103741833
+     ],
+     "kappa_band": "almost perfect",
+     "n_boot_valid": 2000,
+     "per_phase": [
+      {
+       "phase": "STANCE+PRE_SWING",
+       "kappa": 0.9650825405972436,
+       "f1": 0.9851219512195122,
+       "precision": 0.984641638225256,
+       "recall": 0.9856027330405076,
+       "prevalence_A": 0.5736282194848824,
+       "prevalence_human": 0.5741881298992161
+      },
+      {
+       "phase": "SWING",
+       "kappa": 0.9602568476575541,
+       "f1": 0.9706979222163026,
+       "precision": 0.9614775725593667,
+       "recall": 0.9800968262506724,
+       "prevalence_A": 0.26021836506159013,
+       "prevalence_human": 0.2652575587905935
+      },
+      {
+       "phase": "TERMINAL_SWING",
+       "kappa": 0.9385511612761068,
+       "f1": 0.9485861182519281,
+       "precision": 0.96512641673932,
+       "recall": 0.932603201347936,
+       "prevalence_A": 0.16615341545352744,
+       "prevalence_human": 0.16055431131019038
+      }
+     ]
+    },
+    "confusion_rows_A_cols_human": [
+     [
+      2266,
+      200,
+      0,
+      16
+     ],
+     [
+      15,
+      1558,
+      43,
+      0
+     ],
+     [
+      0,
+      13,
+      1822,
+      24
+     ],
+     [
+      50,
+      0,
+      30,
+      1107
+     ]
+    ]
+   },
+   "events": [
+    {
+     "event": "HS",
+     "n_human": 52,
+     "n_A": 52,
+     "n_pairs150": 52,
+     "bias": -7.11538461538361,
+     "sd": 17.96909530620935,
+     "loa_low": -42.334811415553936,
+     "loa_high": 28.104042184786714,
+     "within_10ms": 0.6730769230769231,
+     "within_20ms": 0.8653846153846154,
+     "within_50ms": 0.9807692307692307,
+     "f1_50ms": 0.9807692307692307,
+     "f1_150ms": 1.0
+    },
+    {
+     "event": "PO",
+     "n_human": 57,
+     "n_A": 59,
+     "n_pairs150": 56,
+     "bias": -30.892857142860382,
+     "sd": 43.95356168066345,
+     "loa_low": -117.04183803696074,
+     "loa_high": 55.25612375123998,
+     "within_10ms": 0.39285714285714285,
+     "within_20ms": 0.5,
+     "within_50ms": 0.8214285714285714,
+     "f1_50ms": 0.7931034482758621,
+     "f1_150ms": 0.9655172413793104
+    },
+    {
+     "event": "TO",
+     "n_human": 56,
+     "n_A": 58,
+     "n_pairs150": 56,
+     "bias": -5.892857142855971,
+     "sd": 13.588335333765544,
+     "loa_low": -32.525994397036435,
+     "loa_high": 20.740280111324495,
+     "within_10ms": 0.7142857142857143,
+     "within_20ms": 0.8928571428571429,
+     "within_50ms": 1.0,
+     "f1_50ms": 0.9824561403508771,
+     "f1_150ms": 0.9824561403508771
+    },
+    {
+     "event": "MS",
+     "n_human": 61,
+     "n_A": 61,
+     "n_pairs150": 61,
+     "bias": 1.4754098360655132,
+     "sd": 13.642588412005184,
+     "loa_low": -25.264063451464647,
+     "loa_high": 28.214883123595673,
+     "within_10ms": 0.7213114754098361,
+     "within_20ms": 0.9508196721311475,
+     "within_50ms": 1.0,
+     "f1_50ms": 1.0,
+     "f1_150ms": 1.0
+    },
+    {
+     "event": "all",
+     "n_human": 226,
+     "n_A": 230,
+     "n_pairs150": 225,
+     "bias": -10.4000000000003,
+     "sd": 28.178639326373702,
+     "loa_low": -65.63013307969275,
+     "loa_high": 44.83013307969216,
+     "within_10ms": 0.6266666666666667,
+     "within_20ms": 0.8044444444444444,
+     "within_50ms": 0.9511111111111111,
+     "f1_50ms": 0.9385964912280702,
+     "f1_150ms": 0.9868421052631579
+    }
+   ],
+   "gait_parameters": [
+    {
+     "parameter": "stride_time",
+     "unit": "ms",
+     "n_strides": 33,
+     "n_windows": 9,
+     "mean_human": 1262.424242424245,
+     "mean_A": 1262.1212121212116,
+     "sd_A": 154.14598550881803,
+     "icc21": 0.9857705744412745,
+     "icc21_ci": [
+      0.9602120064122078,
+      0.9923131519619366
+     ],
+     "icc21_band": "excellent",
+     "icc31": 0.9853343910324156,
+     "icc31_ci": [
+      0.9593910655829865,
+      0.992330636662304
+     ],
+     "icc31_band": "excellent",
+     "mad": 17.87878787878863,
+     "bias": 0.3030303030336723,
+     "sd": 26.39659642889888,
+     "loa_low": -51.434298697608135,
+     "loa_high": 52.04035930367548
+    },
+    {
+     "parameter": "stance_time",
+     "unit": "ms",
+     "n_strides": 33,
+     "n_windows": 9,
+     "mean_human": 744.8484848484874,
+     "mean_A": 746.9696969696988,
+     "sd_A": 115.36585414683803,
+     "icc21": 0.9779375667792912,
+     "icc21_ci": [
+      0.9453136293643909,
+      0.9866392909749047
+     ],
+     "icc21_band": "excellent",
+     "icc31": 0.9774365560983376,
+     "icc31_ci": [
+      0.9455409323696511,
+      0.9865860723281613
+     ],
+     "icc31_band": "excellent",
+     "mad": 18.48484848484718,
+     "bias": -2.121212121211484,
+     "sd": 24.3358757492877,
+     "loa_low": -49.81952858981537,
+     "loa_high": 45.5771043473924
+    },
+    {
+     "parameter": "swing_time",
+     "unit": "ms",
+     "n_strides": 33,
+     "n_windows": 9,
+     "mean_human": 517.5757575757578,
+     "mean_A": 515.1515151515126,
+     "sd_A": 63.89059066684145,
+     "icc21": 0.9483882692351606,
+     "icc21_ci": [
+      0.8923503575493511,
+      0.9664634204485391
+     ],
+     "icc21_band": "excellent",
+     "icc31": 0.9475487970948957,
+     "icc31_ci": [
+      0.8930410193037657,
+      0.9682824703265721
+     ],
+     "icc31_band": "excellent",
+     "mad": 16.3636363636316,
+     "bias": 2.42424242424517,
+     "sd": 20.92102755457302,
+     "loa_low": -38.58097158271794,
+     "loa_high": 43.42945643120829
+    },
+    {
+     "parameter": "stance_pct",
+     "unit": "% stride",
+     "n_strides": 33,
+     "n_windows": 9,
+     "mean_human": 58.87301982479224,
+     "mean_A": 59.042441661125345,
+     "sd_A": 3.650445976051435,
+     "icc21": 0.914794247789156,
+     "icc21_ci": [
+      0.7393987713288056,
+      0.959361174727215
+     ],
+     "icc21_band": "excellent",
+     "icc31": 0.9133991748697499,
+     "icc31_ci": [
+      0.7406247656155948,
+      0.9602001154406423
+     ],
+     "icc31_band": "excellent",
+     "mad": 1.2877791309247064,
+     "bias": -0.1694218363331036,
+     "sd": 1.5037694042527885,
+     "loa_low": -3.116809868668569,
+     "loa_high": 2.777966196002362
+    },
+    {
+     "parameter": "STANCE",
+     "unit": "ms",
+     "n_strides": 33,
+     "n_windows": 9,
+     "mean_human": 410.3030303030301,
+     "mean_A": 450.60606060606233,
+     "sd_A": 85.47438921759392,
+     "icc21": 0.7672219769332437,
+     "icc21_ci": [
+      0.39427882750342547,
+      0.9398342077482474
+     ],
+     "icc21_band": "good",
+     "icc31": 0.841224672932493,
+     "icc31_ci": [
+      0.5834207183696914,
+      0.9531724320983874
+     ],
+     "icc31_band": "good",
+     "mad": 47.575757575757166,
+     "bias": -40.30303030303219,
+     "sd": 50.465634871965456,
+     "loa_low": -139.2156746520845,
+     "loa_high": 58.6096140460201
+    },
+    {
+     "parameter": "PRE_SWING",
+     "unit": "ms",
+     "n_strides": 33,
+     "n_windows": 9,
+     "mean_human": 334.5454545454573,
+     "mean_A": 296.36363636363666,
+     "sd_A": 90.44398065301579,
+     "icc21": 0.6503459128833555,
+     "icc21_ci": [
+      0.4312186453949357,
+      0.8678518611919847
+     ],
+     "icc21_band": "moderate",
+     "icc31": 0.728206662677007,
+     "icc31_ci": [
+      0.5920864410786358,
+      0.8873091854208186
+     ],
+     "icc31_band": "moderate",
+     "mad": 47.272727272725405,
+     "bias": 38.1818181818207,
+     "sd": 55.647020666798035,
+     "loa_low": -70.88634232510344,
+     "loa_high": 147.24997868874485
+    },
+    {
+     "parameter": "SWING",
+     "unit": "ms",
+     "n_strides": 33,
+     "n_windows": 9,
+     "mean_human": 332.4242424242443,
+     "mean_A": 324.24242424242584,
+     "sd_A": 41.984394647764624,
+     "icc21": 0.8875388219909094,
+     "icc21_ci": [
+      0.6488065966842073,
+      0.9316997013953954
+     ],
+     "icc21_band": "good",
+     "icc31": 0.9022877084140692,
+     "icc31_ci": [
+      0.6925690564585342,
+      0.9480952752072566
+     ],
+     "icc31_band": "excellent",
+     "mad": 15.454545454550347,
+     "bias": 8.181818181818493,
+     "sd": 18.278153875351883,
+     "loa_low": -27.6433634138712,
+     "loa_high": 44.006999777508184
+    },
+    {
+     "parameter": "TERMINAL_SWING",
+     "unit": "ms",
+     "n_strides": 33,
+     "n_windows": 9,
+     "mean_human": 185.15151515151342,
+     "mean_A": 190.90909090908673,
+     "sd_A": 60.33052898220937,
+     "icc21": 0.9134991266738396,
+     "icc21_ci": [
+      0.7409179408751991,
+      0.9512592956051554
+     ],
+     "icc21_band": "excellent",
+     "icc31": 0.9156060690268031,
+     "icc31_ci": [
+      0.740362577607462,
+      0.9536536337800207
+     ],
+     "icc31_band": "excellent",
+     "mad": 17.272727272732446,
+     "bias": -5.757575757573321,
+     "sd": 23.983106428061166,
+     "loa_low": -52.76446435657321,
+     "loa_high": 41.249312841426566
+    }
+   ],
+   "strides": [
+    {
+     "id": "w02",
+     "t_hs_A": 189.07,
+     "human": {
+      "stride_time": 1430.0,
+      "stance_time": 860.0,
+      "swing_time": 570.0,
+      "stance_pct": 60.14,
+      "STANCE": 450.0,
+      "PRE_SWING": 410.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 250.0
+     },
+     "A": {
+      "stride_time": 1440.0,
+      "stance_time": 870.0,
+      "swing_time": 570.0,
+      "stance_pct": 60.42,
+      "STANCE": 490.0,
+      "PRE_SWING": 380.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 260.0
+     }
+    },
+    {
+     "id": "w02",
+     "t_hs_A": 193.33,
+     "human": {
+      "stride_time": 1440.0,
+      "stance_time": 860.0,
+      "swing_time": 580.0,
+      "stance_pct": 59.72,
+      "STANCE": 470.0,
+      "PRE_SWING": 390.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 250.0
+     },
+     "A": {
+      "stride_time": 1410.0,
+      "stance_time": 840.0,
+      "swing_time": 570.0,
+      "stance_pct": 59.57,
+      "STANCE": 570.0,
+      "PRE_SWING": 270.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 240.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 117.34,
+     "human": {
+      "stride_time": 1160.0,
+      "stance_time": 680.0,
+      "swing_time": 480.0,
+      "stance_pct": 58.62,
+      "STANCE": 370.0,
+      "PRE_SWING": 310.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 160.0
+     },
+     "A": {
+      "stride_time": 1160.0,
+      "stance_time": 670.0,
+      "swing_time": 490.0,
+      "stance_pct": 57.76,
+      "STANCE": 390.0,
+      "PRE_SWING": 280.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 170.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 118.5,
+     "human": {
+      "stride_time": 1240.0,
+      "stance_time": 590.0,
+      "swing_time": 650.0,
+      "stance_pct": 47.58,
+      "STANCE": 320.0,
+      "PRE_SWING": 270.0,
+      "SWING": 440.0,
+      "TERMINAL_SWING": 210.0
+     },
+     "A": {
+      "stride_time": 1240.0,
+      "stance_time": 560.0,
+      "swing_time": 680.0,
+      "stance_pct": 45.16,
+      "STANCE": 360.0,
+      "PRE_SWING": 200.0,
+      "SWING": 460.0,
+      "TERMINAL_SWING": 220.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 119.74,
+     "human": {
+      "stride_time": 1210.0,
+      "stance_time": 690.0,
+      "swing_time": 520.0,
+      "stance_pct": 57.02,
+      "STANCE": 420.0,
+      "PRE_SWING": 270.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 170.0
+     },
+     "A": {
+      "stride_time": 1200.0,
+      "stance_time": 700.0,
+      "swing_time": 500.0,
+      "stance_pct": 58.33,
+      "STANCE": 410.0,
+      "PRE_SWING": 290.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 120.94,
+     "human": {
+      "stride_time": 1200.0,
+      "stance_time": 720.0,
+      "swing_time": 480.0,
+      "stance_pct": 60.0,
+      "STANCE": 370.0,
+      "PRE_SWING": 350.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1190.0,
+      "stance_time": 700.0,
+      "swing_time": 490.0,
+      "stance_pct": 58.82,
+      "STANCE": 400.0,
+      "PRE_SWING": 300.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w03",
+     "t_hs_A": 122.13,
+     "human": {
+      "stride_time": 1140.0,
+      "stance_time": 620.0,
+      "swing_time": 520.0,
+      "stance_pct": 54.39,
+      "STANCE": 340.0,
+      "PRE_SWING": 280.0,
+      "SWING": 370.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1160.0,
+      "stance_time": 660.0,
+      "swing_time": 500.0,
+      "stance_pct": 56.9,
+      "STANCE": 400.0,
+      "PRE_SWING": 260.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 170.0
+     }
+    },
+    {
+     "id": "w04",
+     "t_hs_A": 96.11,
+     "human": {
+      "stride_time": 1270.0,
+      "stance_time": 700.0,
+      "swing_time": 570.0,
+      "stance_pct": 55.12,
+      "STANCE": 440.0,
+      "PRE_SWING": 260.0,
+      "SWING": 390.0,
+      "TERMINAL_SWING": 180.0
+     },
+     "A": {
+      "stride_time": 1250.0,
+      "stance_time": 700.0,
+      "swing_time": 550.0,
+      "stance_pct": 56.0,
+      "STANCE": 460.0,
+      "PRE_SWING": 240.0,
+      "SWING": 380.0,
+      "TERMINAL_SWING": 170.0
+     }
+    },
+    {
+     "id": "w04",
+     "t_hs_A": 97.36,
+     "human": {
+      "stride_time": 1250.0,
+      "stance_time": 670.0,
+      "swing_time": 580.0,
+      "stance_pct": 53.6,
+      "STANCE": 380.0,
+      "PRE_SWING": 290.0,
+      "SWING": 430.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1250.0,
+      "stance_time": 690.0,
+      "swing_time": 560.0,
+      "stance_pct": 55.2,
+      "STANCE": 440.0,
+      "PRE_SWING": 250.0,
+      "SWING": 410.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w04",
+     "t_hs_A": 98.61,
+     "human": {
+      "stride_time": 1220.0,
+      "stance_time": 670.0,
+      "swing_time": 550.0,
+      "stance_pct": 54.92,
+      "STANCE": 420.0,
+      "PRE_SWING": 250.0,
+      "SWING": 390.0,
+      "TERMINAL_SWING": 160.0
+     },
+     "A": {
+      "stride_time": 1240.0,
+      "stance_time": 700.0,
+      "swing_time": 540.0,
+      "stance_pct": 56.45,
+      "STANCE": 450.0,
+      "PRE_SWING": 250.0,
+      "SWING": 370.0,
+      "TERMINAL_SWING": 170.0
+     }
+    },
+    {
+     "id": "w05",
+     "t_hs_A": 156.21,
+     "human": {
+      "stride_time": 1320.0,
+      "stance_time": 830.0,
+      "swing_time": 490.0,
+      "stance_pct": 62.88,
+      "STANCE": 510.0,
+      "PRE_SWING": 320.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 190.0
+     },
+     "A": {
+      "stride_time": 1310.0,
+      "stance_time": 810.0,
+      "swing_time": 500.0,
+      "stance_pct": 61.83,
+      "STANCE": 540.0,
+      "PRE_SWING": 270.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 200.0
+     }
+    },
+    {
+     "id": "w05",
+     "t_hs_A": 157.52,
+     "human": {
+      "stride_time": 1410.0,
+      "stance_time": 890.0,
+      "swing_time": 520.0,
+      "stance_pct": 63.12,
+      "STANCE": 530.0,
+      "PRE_SWING": 360.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 220.0
+     },
+     "A": {
+      "stride_time": 1410.0,
+      "stance_time": 900.0,
+      "swing_time": 510.0,
+      "stance_pct": 63.83,
+      "STANCE": 520.0,
+      "PRE_SWING": 380.0,
+      "SWING": 260.0,
+      "TERMINAL_SWING": 250.0
+     }
+    },
+    {
+     "id": "w05",
+     "t_hs_A": 161.67,
+     "human": {
+      "stride_time": 1350.0,
+      "stance_time": 910.0,
+      "swing_time": 440.0,
+      "stance_pct": 67.41,
+      "STANCE": 480.0,
+      "PRE_SWING": 430.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1300.0,
+      "stance_time": 860.0,
+      "swing_time": 440.0,
+      "stance_pct": 66.15,
+      "STANCE": 460.0,
+      "PRE_SWING": 400.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w06",
+     "t_hs_A": 163.41,
+     "human": {
+      "stride_time": 1450.0,
+      "stance_time": 930.0,
+      "swing_time": 520.0,
+      "stance_pct": 64.14,
+      "STANCE": 520.0,
+      "PRE_SWING": 410.0,
+      "SWING": 390.0,
+      "TERMINAL_SWING": 130.0
+     },
+     "A": {
+      "stride_time": 1440.0,
+      "stance_time": 930.0,
+      "swing_time": 510.0,
+      "stance_pct": 64.58,
+      "STANCE": 520.0,
+      "PRE_SWING": 410.0,
+      "SWING": 400.0,
+      "TERMINAL_SWING": 110.0
+     }
+    },
+    {
+     "id": "w06",
+     "t_hs_A": 166.28,
+     "human": {
+      "stride_time": 1430.0,
+      "stance_time": 860.0,
+      "swing_time": 570.0,
+      "stance_pct": 60.14,
+      "STANCE": 530.0,
+      "PRE_SWING": 330.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 230.0
+     },
+     "A": {
+      "stride_time": 1420.0,
+      "stance_time": 850.0,
+      "swing_time": 570.0,
+      "stance_pct": 59.86,
+      "STANCE": 510.0,
+      "PRE_SWING": 340.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 250.0
+     }
+    },
+    {
+     "id": "w06",
+     "t_hs_A": 167.7,
+     "human": {
+      "stride_time": 1430.0,
+      "stance_time": 870.0,
+      "swing_time": 560.0,
+      "stance_pct": 60.84,
+      "STANCE": 530.0,
+      "PRE_SWING": 340.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 250.0
+     },
+     "A": {
+      "stride_time": 1420.0,
+      "stance_time": 870.0,
+      "swing_time": 550.0,
+      "stance_pct": 61.27,
+      "STANCE": 510.0,
+      "PRE_SWING": 360.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 250.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 265.61,
+     "human": {
+      "stride_time": 1090.0,
+      "stance_time": 610.0,
+      "swing_time": 480.0,
+      "stance_pct": 55.96,
+      "STANCE": 310.0,
+      "PRE_SWING": 300.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 140.0
+     },
+     "A": {
+      "stride_time": 1090.0,
+      "stance_time": 590.0,
+      "swing_time": 500.0,
+      "stance_pct": 54.13,
+      "STANCE": 470.0,
+      "PRE_SWING": 120.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 266.7,
+     "human": {
+      "stride_time": 1100.0,
+      "stance_time": 640.0,
+      "swing_time": 460.0,
+      "stance_pct": 58.18,
+      "STANCE": 350.0,
+      "PRE_SWING": 290.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 140.0
+     },
+     "A": {
+      "stride_time": 1080.0,
+      "stance_time": 610.0,
+      "swing_time": 470.0,
+      "stance_pct": 56.48,
+      "STANCE": 480.0,
+      "PRE_SWING": 130.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 120.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 267.78,
+     "human": {
+      "stride_time": 1030.0,
+      "stance_time": 590.0,
+      "swing_time": 440.0,
+      "stance_pct": 57.28,
+      "STANCE": 310.0,
+      "PRE_SWING": 280.0,
+      "SWING": 350.0,
+      "TERMINAL_SWING": 90.0
+     },
+     "A": {
+      "stride_time": 1070.0,
+      "stance_time": 590.0,
+      "swing_time": 480.0,
+      "stance_pct": 55.14,
+      "STANCE": 450.0,
+      "PRE_SWING": 140.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 268.85,
+     "human": {
+      "stride_time": 1120.0,
+      "stance_time": 640.0,
+      "swing_time": 480.0,
+      "stance_pct": 57.14,
+      "STANCE": 360.0,
+      "PRE_SWING": 280.0,
+      "SWING": 360.0,
+      "TERMINAL_SWING": 120.0
+     },
+     "A": {
+      "stride_time": 1080.0,
+      "stance_time": 630.0,
+      "swing_time": 450.0,
+      "stance_pct": 58.33,
+      "STANCE": 450.0,
+      "PRE_SWING": 180.0,
+      "SWING": 340.0,
+      "TERMINAL_SWING": 110.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 269.93,
+     "human": {
+      "stride_time": 1070.0,
+      "stance_time": 610.0,
+      "swing_time": 460.0,
+      "stance_pct": 57.01,
+      "STANCE": 340.0,
+      "PRE_SWING": 270.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1070.0,
+      "stance_time": 630.0,
+      "swing_time": 440.0,
+      "stance_pct": 58.88,
+      "STANCE": 450.0,
+      "PRE_SWING": 180.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w07",
+     "t_hs_A": 271.0,
+     "human": {
+      "stride_time": 1160.0,
+      "stance_time": 710.0,
+      "swing_time": 450.0,
+      "stance_pct": 61.21,
+      "STANCE": 460.0,
+      "PRE_SWING": 250.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 140.0
+     },
+     "A": {
+      "stride_time": 1210.0,
+      "stance_time": 730.0,
+      "swing_time": 480.0,
+      "stance_pct": 60.33,
+      "STANCE": 570.0,
+      "PRE_SWING": 160.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 180.0
+     }
+    },
+    {
+     "id": "w08",
+     "t_hs_A": 47.19,
+     "human": {
+      "stride_time": 1460.0,
+      "stance_time": 890.0,
+      "swing_time": 570.0,
+      "stance_pct": 60.96,
+      "STANCE": 470.0,
+      "PRE_SWING": 420.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 250.0
+     },
+     "A": {
+      "stride_time": 1480.0,
+      "stance_time": 880.0,
+      "swing_time": 600.0,
+      "stance_pct": 59.46,
+      "STANCE": 450.0,
+      "PRE_SWING": 430.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 290.0
+     }
+    },
+    {
+     "id": "w08",
+     "t_hs_A": 50.08,
+     "human": {
+      "stride_time": 1440.0,
+      "stance_time": 830.0,
+      "swing_time": 610.0,
+      "stance_pct": 57.64,
+      "STANCE": 460.0,
+      "PRE_SWING": 370.0,
+      "SWING": 320.0,
+      "TERMINAL_SWING": 290.0
+     },
+     "A": {
+      "stride_time": 1440.0,
+      "stance_time": 860.0,
+      "swing_time": 580.0,
+      "stance_pct": 59.72,
+      "STANCE": 520.0,
+      "PRE_SWING": 340.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 280.0
+     }
+    },
+    {
+     "id": "w08",
+     "t_hs_A": 51.52,
+     "human": {
+      "stride_time": 1510.0,
+      "stance_time": 900.0,
+      "swing_time": 610.0,
+      "stance_pct": 59.6,
+      "STANCE": 600.0,
+      "PRE_SWING": 300.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 310.0
+     },
+     "A": {
+      "stride_time": 1520.0,
+      "stance_time": 930.0,
+      "swing_time": 590.0,
+      "stance_pct": 61.18,
+      "STANCE": 630.0,
+      "PRE_SWING": 300.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 300.0
+     }
+    },
+    {
+     "id": "w08",
+     "t_hs_A": 53.04,
+     "human": {
+      "stride_time": 1460.0,
+      "stance_time": 850.0,
+      "swing_time": 610.0,
+      "stance_pct": 58.22,
+      "STANCE": 530.0,
+      "PRE_SWING": 320.0,
+      "SWING": 330.0,
+      "TERMINAL_SWING": 280.0
+     },
+     "A": {
+      "stride_time": 1460.0,
+      "stance_time": 860.0,
+      "swing_time": 600.0,
+      "stance_pct": 58.9,
+      "STANCE": 530.0,
+      "PRE_SWING": 330.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 300.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 260.52,
+     "human": {
+      "stride_time": 1170.0,
+      "stance_time": 680.0,
+      "swing_time": 490.0,
+      "stance_pct": 58.12,
+      "STANCE": 320.0,
+      "PRE_SWING": 360.0,
+      "SWING": 280.0,
+      "TERMINAL_SWING": 210.0
+     },
+     "A": {
+      "stride_time": 1100.0,
+      "stance_time": 670.0,
+      "swing_time": 430.0,
+      "stance_pct": 60.91,
+      "STANCE": 300.0,
+      "PRE_SWING": 370.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 140.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 261.62,
+     "human": {
+      "stride_time": 1070.0,
+      "stance_time": 620.0,
+      "swing_time": 450.0,
+      "stance_pct": 57.94,
+      "STANCE": 250.0,
+      "PRE_SWING": 370.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1130.0,
+      "stance_time": 690.0,
+      "swing_time": 440.0,
+      "stance_pct": 61.06,
+      "STANCE": 290.0,
+      "PRE_SWING": 400.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 262.75,
+     "human": {
+      "stride_time": 1120.0,
+      "stance_time": 680.0,
+      "swing_time": 440.0,
+      "stance_pct": 60.71,
+      "STANCE": 290.0,
+      "PRE_SWING": 390.0,
+      "SWING": 270.0,
+      "TERMINAL_SWING": 170.0
+     },
+     "A": {
+      "stride_time": 1130.0,
+      "stance_time": 670.0,
+      "swing_time": 460.0,
+      "stance_pct": 59.29,
+      "STANCE": 300.0,
+      "PRE_SWING": 370.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 160.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 263.88,
+     "human": {
+      "stride_time": 1130.0,
+      "stance_time": 690.0,
+      "swing_time": 440.0,
+      "stance_pct": 61.06,
+      "STANCE": 330.0,
+      "PRE_SWING": 360.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     },
+     "A": {
+      "stride_time": 1120.0,
+      "stance_time": 680.0,
+      "swing_time": 440.0,
+      "stance_pct": 60.71,
+      "STANCE": 330.0,
+      "PRE_SWING": 350.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 150.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 265.0,
+     "human": {
+      "stride_time": 1120.0,
+      "stance_time": 670.0,
+      "swing_time": 450.0,
+      "stance_pct": 59.82,
+      "STANCE": 290.0,
+      "PRE_SWING": 380.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 140.0
+     },
+     "A": {
+      "stride_time": 1120.0,
+      "stance_time": 660.0,
+      "swing_time": 460.0,
+      "stance_pct": 58.93,
+      "STANCE": 370.0,
+      "PRE_SWING": 290.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 160.0
+     }
+    },
+    {
+     "id": "w09",
+     "t_hs_A": 266.12,
+     "human": {
+      "stride_time": 1130.0,
+      "stance_time": 710.0,
+      "swing_time": 420.0,
+      "stance_pct": 62.83,
+      "STANCE": 280.0,
+      "PRE_SWING": 430.0,
+      "SWING": 300.0,
+      "TERMINAL_SWING": 120.0
+     },
+     "A": {
+      "stride_time": 1140.0,
+      "stance_time": 710.0,
+      "swing_time": 430.0,
+      "stance_pct": 62.28,
+      "STANCE": 320.0,
+      "PRE_SWING": 390.0,
+      "SWING": 290.0,
+      "TERMINAL_SWING": 140.0
+     }
+    },
+    {
+     "id": "w12",
+     "t_hs_A": 197.28,
+     "human": {
+      "stride_time": 1530.0,
+      "stance_time": 910.0,
+      "swing_time": 620.0,
+      "stance_pct": 59.48,
+      "STANCE": 510.0,
+      "PRE_SWING": 400.0,
+      "SWING": 360.0,
+      "TERMINAL_SWING": 260.0
+     },
+     "A": {
+      "stride_time": 1570.0,
+      "stance_time": 950.0,
+      "swing_time": 620.0,
+      "stance_pct": 60.51,
+      "STANCE": 530.0,
+      "PRE_SWING": 420.0,
+      "SWING": 310.0,
+      "TERMINAL_SWING": 310.0
+     }
+    }
+   ],
+   "breakdowns": [
+    {
+     "variant": "excl_classA_HS",
+     "by": "pace",
+     "group": "walk_fast",
+     "windows": 2,
+     "n_samples": 1536,
+     "percent_agree_4": 0.9023437499999999,
+     "kappa_4": 0.8668485940217098,
+     "ac1_4": 0.8708324811086429,
+     "percent_agree_3": 0.9674479166666666,
+     "kappa_3": 0.9428157864169622,
+     "ac1_3": 0.9544966210926823,
+     "kappa_4_band": "almost perfect"
+    },
+    {
+     "variant": "excl_classA_HS",
+     "by": "pace",
+     "group": "walk_normal",
+     "windows": 4,
+     "n_samples": 2990,
+     "percent_agree_4": 0.9595317725752509,
+     "kappa_4": 0.9444624901141113,
+     "ac1_4": 0.9465513501758687,
+     "percent_agree_3": 0.9785953177257526,
+     "kappa_3": 0.9629641528766069,
+     "ac1_3": 0.9698964435139863,
+     "kappa_4_band": "almost perfect"
+    },
+    {
+     "variant": "excl_classA_HS",
+     "by": "pace",
+     "group": "walk_slow",
+     "windows": 4,
+     "n_samples": 2618,
+     "percent_agree_4": 0.9541634835752482,
+     "kappa_4": 0.9379575154331073,
+     "ac1_4": 0.9391900818047861,
+     "percent_agree_3": 0.9763177998472117,
+     "kappa_3": 0.9587231949726096,
+     "ac1_3": 0.966791775135578,
+     "kappa_4_band": "almost perfect"
+    },
+    {
+     "variant": "excl_classA_HS",
+     "by": "person",
+     "group": "Amjad",
+     "windows": 3,
+     "n_samples": 2281,
+     "percent_agree_4": 0.9281017097764137,
+     "kappa_4": 0.9007117686137563,
+     "ac1_4": 0.9052551891739608,
+     "percent_agree_3": 0.9758877685225777,
+     "kappa_3": 0.9587650179576201,
+     "ac1_3": 0.965925423652395,
+     "kappa_4_band": "almost perfect"
+    },
+    {
+     "variant": "excl_classA_HS",
+     "by": "person",
+     "group": "Yousef",
+     "windows": 7,
+     "n_samples": 4863,
+     "percent_agree_4": 0.9533209952704094,
+     "kappa_4": 0.9366891985011202,
+     "ac1_4": 0.9381136671526483,
+     "percent_agree_3": 0.9751182397696896,
+     "kappa_3": 0.956214275270032,
+     "ac1_3": 0.9652429292999027,
+     "kappa_4_band": "almost perfect"
+    }
+   ]
+  }
+ },
+ "description": "Human second annotator vs annotator A (AI agents + partial human review); 10 windows x 8 s, 100 Hz, one leg. Built on human_agreement.py (same scoped marks, labels and variants).",
+ "methods": {
+  "phases": "Per-sample labels at 100 Hz over the scored samples of human_agreement.py. Confusion rows = A, cols = human. 3-phase merges STANCE and PRE_SWING.",
+  "coefficients": "Cohen's kappa (pe = sum of marginal products); PABAK = (k*po - 1)/(k - 1); Gwet's AC1 (pe = sum pi_c(1 - pi_c)/(k - 1), pi_c = mean of the two marginals); Krippendorff's alpha, nominal, 2 coders, from the coincidence matrix. Per-phase: one-vs-rest kappa and F1 (human against A as reference).",
+  "bootstrap": "Cluster bootstrap over windows: 2000 draws of 10 windows with replacement, numpy default_rng(0), percentile 95 % CI. Only 10 clusters, so the CIs are approximate and probably somewhat too narrow.",
+  "events": "Pairs matched one-to-one within +-150 ms (human_agreement.match). Bland-Altman on human - A: bias = mean, LoA = bias +- 1.96 SD (SD with ddof = 1). F1 = 2 * matched / (n_human + n_A).",
+  "gait": "Stride = HS -> PO -> TO -> MS -> next HS, complete for both annotators (exactly one PO, TO, MS in order, stride <= 2.5 s), both HS matched one-to-one within +-150 ms, no excluded span inside. Stance = HS -> TO, swing = TO -> next HS. ICC(2,1) two-way random absolute agreement and ICC(3,1) two-way mixed consistency, single rater (Shrout & Fleiss 1979); CIs by the same window cluster bootstrap. Bland-Altman on human - A.",
+  "bands": {
+   "landis_koch_kappa": "<0 poor, 0-0.20 slight, 0.21-0.40 fair, 0.41-0.60 moderate, 0.61-0.80 substantial, 0.81-1.00 almost perfect",
+   "koo_li_2016_icc": "<0.5 poor, 0.5-0.75 moderate, 0.75-0.9 good, >0.9 excellent"
+  }
+ },
+ "sanity_checks": {
+  "icc": {
+   "shrout_fleiss_table2": {
+    "icc21": 0.2898,
+    "icc31": 0.7148,
+    "expected": "0.29 / 0.71"
+   },
+   "identical": {
+    "icc21": 1.0,
+    "icc31": 1.0
+   },
+   "offset_plus1": {
+    "icc21": 0.8333,
+    "icc31": 1.0,
+    "expected": "0.8333 / 1"
+   }
+  },
+  "coefficients_2x2": {
+   "percent_agree": 0.85,
+   "kappa": 0.6995,
+   "pabak": 0.7,
+   "ac1": 0.7007,
+   "alpha": 0.7008
+  },
+  "kappa_reproduced": {
+   "raw": 0.9108,
+   "excl_classA_HS": 0.9255
+  },
+  "kappa_reference_summary_json": {
+   "raw": 0.9108,
+   "excl_classA_HS": 0.9255
+  },
+  "bootstrap_ci_contains_point": "asserted for kappa, PABAK, AC1, alpha (4- and 3-phase, both variants)"
+ },
+ "n_excluded_classA_HS_pairs": 7
+}

@@ -1,0 +1,24 @@
+id,type,t_h,t_a,class,note
+w01,HS,74.99,74.91,a,A on onset of the |acc| impact spike; human on the shank dip bottom after the spike (slippers)
+w01,HS,76.49,76.42,a,A on impact onset; human on the post-impact shank dip
+w01,HS,79.16,78.99,a,A on impact onset just after a gap; human on the deep shank dip 170 ms later
+w01,HS,80.32,80.16,a,A on impact onset; human on the deep shank dip 160 ms later
+w02,TO,,191.34,d,human left out a clear TO (dip bottom; no gap)
+w02,PO,,192.33,d,human left out a clear PO (top of the last hump; no gap)
+w02,PO,193.77,193.90,c,human on the top of the stance hump; A on the small shoulder where the fall steepens
+w03,PO,123.62,123.70,c,human on the last small bump; A on the end of the short flat after it
+w03,TO,,123.99,c,TO bottom hidden in a Wi-Fi gap; A placed it unsure at the gap edge; human left it out (no unclear span)
+w03,PO,124.80,124.86,c,human on the last bump top; A on the end of the short flat after it
+w04,HS,101.20,101.13,a,A on impact onset; human on the post-impact shank dip (Amjad)
+w06,PO,169.67,169.77,c,long gently sloping plateau; human at the start of the slope; A at the knee into the steep fall
+w07,PO,,264.97,c,PO bend hidden in a Wi-Fi gap; A placed it unsure in the gap; human left it out
+w07,PO,265.90,266.08,c,sloping plateau; human on the last bump top; A at the knee into the steep fall
+w07,PO,267.03,267.18,c,sloping plateau; human at the start of the slope; A at the knee (behind a gap)
+w07,PO,268.09,268.23,c,sloping plateau; human at the start of the slope; A at the knee into the steep fall
+w07,PO,269.17,269.30,c,human on the last bump top; A at the end of the short flat after it
+w07,PO,270.27,270.38,c,sloping plateau; human on the last bump top; A at the knee into the steep fall
+w07,PO,271.46,271.57,c,sloping plateau; human on the last bump top; A at the knee into the steep fall
+w09,HS,261.68,261.62,c,impact onset hidden in a Wi-Fi gap; A interpolated in the gap (unsure); human took the shank dip after it (the guide's fallback for gaps)
+w09,PO,265.29,265.37,c,human on the last bump top; A at the end of the short flat after it
+w12,HS,202.10,201.91,a,A on the first (small) impact spike at the zero crossing; human on a later deeper shank dip after a second |acc| bump
+w12,HS,203.69,203.60,a,A on the first impact spike onset; human on the second |acc| bump and the deeper shank dip after it
