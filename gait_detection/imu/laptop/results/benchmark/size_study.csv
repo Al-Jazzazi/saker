@@ -1,0 +1,24 @@
+study,model,history_ms,n_features,macro_f1,HS_recall,HS_false_per_100,HS_f1,HS_false_per_100_gated,memory_kB,ops_per_prediction,size,input_buffer_bytes
+input,MLP 32-16,50,40,0.8801,0.9935,71.8,0.7328,54.4,7.5,1856,1908 weights,80
+input,Gradient boosting,50,40,0.8883,0.9928,58.5,0.7704,51.1,571.9,8761,"800 trees, 48800 nodes",80
+input,MLP 32-16,100,48,0.8929,0.9986,45.7,0.8133,38.7,8.5,2112,2164 weights,160
+input,Gradient boosting,100,48,0.9019,1.0,29.5,0.8715,26.3,174.4,2716,"244 trees, 14884 nodes",160
+input,MLP 32-16,200,56,0.9008,0.9943,29.6,0.8684,25.0,9.5,2368,2420 weights,320
+input,Gradient boosting,200,56,0.9034,0.9993,22.3,0.8993,18.5,571.9,8865,"800 trees, 48800 nodes",320
+input,MLP 32-16,500,68,0.8954,0.9763,17.9,0.9058,15.0,11.0,2752,2804 weights,800
+input,Gradient boosting,500,68,0.9093,1.0,6.4,0.9691,5.0,571.9,8835,"800 trees, 48800 nodes",800
+input,MLP 32-16,1000,76,0.891,0.9799,20.7,0.8963,16.1,12.0,3008,3060 weights,1600
+input,Gradient boosting,1000,76,0.9046,1.0,16.6,0.9235,13.1,571.9,8785,"800 trees, 48800 nodes",1600
+model,MLP 8,1000,76,0.8927,0.9828,21.8,0.8931,16.6,2.5,640,652 weights,1600
+model,MLP 16,1000,76,0.8966,0.9957,22.8,0.8955,16.8,5.1,1280,1300 weights,1600
+model,MLP 16-8,1000,76,0.8949,0.9892,24.2,0.8868,16.0,5.5,1376,1404 weights,1600
+model,MLP 32-16,1000,76,0.891,0.9799,20.7,0.8963,16.1,12.0,3008,3060 weights,1600
+model,MLP 64-32,1000,76,0.884,0.9605,26.5,0.8633,18.7,27.9,7040,7140 weights,1600
+model,MLP 128-64,1000,76,0.894,0.9935,22.2,0.897,16.8,71.8,18176,18372 weights,1600
+model,"Random forest 10 trees, depth 8",1000,76,0.9006,0.9978,26.0,0.884,21.0,43.7,80,"10 trees, 3728 nodes",1600
+model,"Random forest 25 trees, depth 10",1000,76,0.8961,0.9935,23.0,0.8935,17.4,239.8,250,"25 trees, 20459 nodes",1600
+model,"Random forest 50 trees, depth 12",1000,76,0.8967,0.9706,27.5,0.8643,21.7,790.5,600,"50 trees, 67454 nodes",1600
+model,"Gradient boosting 25 rounds, 15 leaves",1000,76,0.8858,0.9548,27.5,0.8562,26.0,34.0,654,"100 trees, 2900 nodes",1600
+model,"Gradient boosting 50 rounds, 15 leaves",1000,76,0.8969,0.9986,15.4,0.9277,13.6,68.0,1477,"200 trees, 5800 nodes",1600
+model,"Gradient boosting 100 rounds, 31 leaves",1000,76,0.9023,0.9993,18.4,0.9155,13.8,285.9,4382,"400 trees, 24400 nodes",1600
+model,"Gradient boosting 200 rounds, 31 leaves",1000,76,0.9046,1.0,16.6,0.9235,13.1,571.9,8785,"800 trees, 48800 nodes",1600

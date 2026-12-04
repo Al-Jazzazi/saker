@@ -1,0 +1,361 @@
+<title>SAKER Gait Annotation</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool, used for an hour of careful clicking
+   IDEA a lab chart recorder: stacked traces on graph paper, marks pinned like flags
+   PICTURE the live three-panel IMU trace of the current window, full width
+   COLOUR white ground, black ink, signal red accent; four event colours
+   TYPE Archivo wide 800 for headings + Archivo text
+   LAYOUT title + progress strip on top, window tabs, toolbar, the plot full width, guide below */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#eee);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e6e6e6,#262626);--line2:light-dark(#c4c4c4,#3d3d3d);--panel:light-dark(#f6f6f6,#171717);--red:#e4002b;--gap:light-dark(#ffe3e8,#3a1018);--ctx:light-dark(rgba(0,0,0,.05),rgba(255,255,255,.05));--HS:#e4002b;--PO:#d98a00;--TO:#1f5fd6;--MS:#14935a;--UN:light-dark(#8a8a8a,#777)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:18px;padding-left:max(3vw,16px,env(safe-area-inset-left,0px));padding-right:max(3vw,16px,env(safe-area-inset-right,0px))}
+header.band{border-top:6px solid var(--ink);display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between}
+h1{font-stretch:112%;font-weight:800;font-size:clamp(28px,3.4vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.sub{color:var(--mute);margin:6px 0 0;font-size:15px}
+.prog{display:flex;gap:10px;align-items:baseline}
+.prog b{font-stretch:112%;font-size:40px;line-height:1;font-variant-numeric:tabular-nums}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding-top:0}
+.tab{border:1px solid var(--line2);background:var(--bg);color:var(--ink);font:600 14px Archivo,sans-serif;padding:8px 10px;border-radius:4px;cursor:pointer;min-width:58px;text-align:left}
+.tab small{display:block;font-weight:400;color:var(--mute);font-size:12px}
+.tab.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.tab.done{background:var(--ink);color:var(--bg)}.tab.done small{color:var(--bg);opacity:.75}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:10px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:3;border-bottom:1px solid var(--line)}
+.tool{border:1px solid var(--line2);background:var(--bg);color:var(--ink);font:700 15px Archivo,sans-serif;padding:9px 12px;border-radius:4px;cursor:pointer;display:flex;gap:6px;align-items:center;min-height:44px}
+.tool i{width:12px;height:12px;border-radius:2px;display:inline-block}
+.tool kbd{font:12px Archivo,sans-serif;color:var(--mute)}
+.tool.on{border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.tool:focus-visible,.tab:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.sep{width:1px;height:28px;background:var(--line2);margin:0 4px}
+.status{margin-left:auto;color:var(--mute);font-size:14px;white-space:nowrap}
+.fig{position:relative;height:min(62vh,560px);min-height:380px;margin-top:10px;user-select:none;touch-action:none}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+svg text{font:12px Archivo,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 24px;color:var(--mute);font-size:14px;margin-top:8px}
+.meta b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 40px;border-top:1px solid var(--line)}
+h2{font-stretch:112%;font-weight:800;font-size:22px;letter-spacing:-.01em;margin:4px 0 8px}
+dl{margin:0}dt{font-weight:700;margin-top:10px}dd{margin:2px 0 0;color:var(--ink)}
+dt span{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+ul{padding-left:18px;margin:6px 0}li{margin:3px 0}
+.btn{border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:700 15px Archivo,sans-serif;padding:10px 14px;border-radius:4px;cursor:pointer;min-height:44px}
+.btn.ghost{background:var(--bg);color:var(--ink)}
+.notice{background:var(--panel);border-left:3px solid var(--red);padding:10px 12px;font-size:14px;margin-top:10px}
+@media(max-width:600px){.prog b{font-size:30px}.tool kbd{display:none}.status{margin-left:0;width:100%}}
+</style>
+
+<header class="band">
+  <div>
+    <h1>Gait annotation, second annotator</h1>
+    <p class="sub">12 windows of 8 s from the 7 recordings. Mark every HS, PO, TO and MS by eye inside the white area.</p>
+  </div>
+  <div class="prog"><b id="nDone">0</b><span>of 12 windows done · <span id="nMarks">0</span> marks</span></div>
+</header>
+
+<nav class="band tabs" id="tabs" aria-label="Windows"></nav>
+
+<div class="band bar" role="toolbar" aria-label="Tools">
+  <button class="tool" data-tool="HS"><i style="background:var(--HS)"></i>HS <kbd>1</kbd></button>
+  <button class="tool" data-tool="PO"><i style="background:var(--PO)"></i>PO <kbd>2</kbd></button>
+  <button class="tool" data-tool="TO"><i style="background:var(--TO)"></i>TO <kbd>3</kbd></button>
+  <button class="tool" data-tool="MS"><i style="background:var(--MS)"></i>MS <kbd>4</kbd></button>
+  <button class="tool" data-tool="UN"><i style="background:var(--UN)"></i>Unclear span <kbd>5</kbd></button>
+  <span class="sep"></span>
+  <button class="tool" id="unsure" aria-pressed="false">Unsure <kbd>U</kbd></button>
+  <button class="tool" id="zoom" aria-pressed="false">Zoom 2.5 s <kbd>Z</kbd></button>
+  <button class="tool" id="left" aria-label="Pan left">◀ <kbd>[</kbd></button>
+  <button class="tool" id="right" aria-label="Pan right">▶ <kbd>]</kbd></button>
+  <span class="status" id="status">Loading…</span>
+</div>
+
+<main class="band" style="padding-top:0">
+  <div class="fig" id="fig"><svg id="plot" aria-label="Shank rate, thigh rate and shank acceleration for this window"></svg></div>
+  <div class="meta"><span>Cursor <b id="cur">–</b></span><span>Selected <b id="sel">none</b></span><span>Scored area <b id="core">–</b></span></div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+    <button class="btn ghost" id="prev">Previous window</button>
+    <button class="btn" id="done">Mark window done and go to next</button>
+    <button class="btn ghost" id="clear">Clear this window</button>
+    <button class="btn ghost" id="export">Download all marks (JSON)</button>
+  </div>
+  <p class="notice" id="warn" hidden></p>
+</main>
+
+<section class="band cols">
+  <div>
+    <h2>Where each mark goes</h2>
+    <dl>
+      <dt><span style="background:var(--HS)"></span>HS, heel strike</dt>
+      <dd>The start of the first sharp impact spike in the bottom panel after the swing peak: the last sample before |acc| shoots up. The shank has just fallen through zero and jolts at the same moment. A smooth shank dip 30–100 ms before the impact is not the contact. No clear spike: use the bottom of the first sharp negative shank dip and mark it unsure.</dd>
+      <dt><span style="background:var(--PO)"></span>PO, push-off</dt>
+      <dd>Late stance. The shank sits on a flat negative plateau or gentle hump, then starts its continuous fall into the big toe-off dip. PO is that bend. Usually 150–400 ms before TO. The softest landmark: use unsure freely.</dd>
+      <dt><span style="background:var(--TO)"></span>TO, toe-off</dt>
+      <dd>The bottom of the big negative dip right before the steep rise into swing. Flat bottom: take its middle.</dd>
+      <dt><span style="background:var(--MS)"></span>MS, mid-swing</dt>
+      <dd>The top of the swing peak, the largest positive shank rate of the stride. Flat or double top: take the middle.</dd>
+    </dl>
+  </div>
+  <div>
+    <h2>How to use it</h2>
+    <ul>
+      <li>Pick a tool (or press 1–4), then click on the plot. Marks snap to the 10 ms samples.</li>
+      <li>Click a mark to select it, drag to move, arrow keys nudge 10 ms, Delete removes.</li>
+      <li>Unsure (U) applies to the next mark, or toggles the selected one. Use it when you could be off by more than ~40 ms.</li>
+      <li>Unclear span (5): click its start, then its end. Use it where you can't read the leg or a gap hides a mark. Click a span to select and delete it.</li>
+      <li>Grey edges are 1 s of context: marks there are not scored. Pink bands are Wi-Fi gaps.</li>
+      <li>Zoom (Z) shows 2.5 s at a time with a 20 ms grid; [ and ] pan.</li>
+      <li>Order is HS → PO → TO → MS → HS. Never copy a neighbour's spacing: judge each stride on its own.</li>
+      <li>Marks save automatically. The other annotator's marks are hidden until you finish.</li>
+    </ul>
+  </div>
+</section>
+
+<script>
+{
+const COLORS = {HS: 'var(--HS)', PO: 'var(--PO)', TO: 'var(--TO)', MS: 'var(--MS)'};
+const FS = 100;
+let W = [], cur = 0, tool = 'HS', unsureNext = false, zoom = false, view = [0, 0];
+let state = {};            // id -> {events:[{t,type,unsure}], unclear:[[a,b]], done}
+let sel = null, pendingSpan = null, drag = null, db = null, saveTimers = {};
+const $ = id => document.getElementById(id);
+const svg = $('plot'), fig = $('fig');
+
+function st(id) { return state[id] || (state[id] = {events: [], unclear: [], done: false}); }
+function setStatus(s) { $('status').textContent = s; }
+
+function loadLocal() { try { return JSON.parse(localStorage.getItem('saker-annot') || '{}'); } catch (e) { return {}; } }
+function saveLocal() { try { localStorage.setItem('saker-annot', JSON.stringify(state)); } catch (e) {} }
+
+function save(id) {
+  saveLocal();
+  if (!db) { setStatus('Saved in this browser only'); return; }
+  setStatus('Saving…');
+  clearTimeout(saveTimers[id]);
+  saveTimers[id] = setTimeout(async () => {
+    const s = st(id);
+    try {
+      await db.doc('human/' + id).set({events: s.events, unclear: s.unclear, done: s.done, updated: new Date().toISOString()});
+      setStatus('Saved');
+    } catch (e) { setStatus('Not saved: ' + (e && e.code || 'error') + '. Kept in this browser.'); }
+  }, 500);
+}
+
+function win() { return W[cur]; }
+function tOf(i) { return win().t0 + i / FS; }
+function setView() {
+  const w = win(), a = w.t0, b = w.t0 + (w.shank.length - 1) / FS;
+  if (!zoom) view = [a, b];
+  else { const c = view[1] - view[0] < 3 && view[0] >= a && view[1] <= b ? view[0] : w.start; view = [c, c + 2.5]; clampView(); }
+}
+function clampView() {
+  const w = win(), a = w.t0, b = w.t0 + (w.shank.length - 1) / FS, len = view[1] - view[0];
+  if (view[0] < a) view = [a, a + len];
+  if (view[1] > b) view = [b - len, b];
+}
+
+function draw() {
+  if (!W.length) return;
+  const w = win(), Wd = fig.clientWidth, H = fig.clientHeight;
+  const m = {l: 44, r: 10, t: 8, b: 22};
+  const pw = Wd - m.l - m.r, ph = H - m.t - m.b;
+  const panels = [
+    {key: 'shank', name: 'Shank rate, deg/s (+ = swinging forward)', h: .58},
+    {key: 'thigh', name: 'Thigh rate, deg/s', h: .17},
+    {key: 'acc', name: 'Shank |acc| − 1 g', h: .25}];
+  let y0 = m.t; const gapPx = 8;
+  panels.forEach(p => { p.y = y0; p.hh = p.h * (ph - gapPx * 2); y0 += p.hh + gapPx; });
+  const x = t => m.l + (t - view[0]) / (view[1] - view[0]) * pw;
+  const i0 = Math.max(0, Math.floor((view[0] - w.t0) * FS) - 1), i1 = Math.min(w.shank.length - 1, Math.ceil((view[1] - w.t0) * FS) + 1);
+  let out = '';
+  // context shading and gaps
+  out += `<rect x="${x(view[0])}" y="${m.t}" width="${Math.max(0, x(w.start) - x(view[0]))}" height="${ph}" fill="var(--ctx)"/>`;
+  out += `<rect x="${x(w.end)}" y="${m.t}" width="${Math.max(0, x(view[1]) - x(w.end))}" height="${ph}" fill="var(--ctx)"/>`;
+  for (let i = i0; i <= i1; i++) if (w.shank[i] === null) {
+    let j = i; while (j + 1 <= i1 && w.shank[j + 1] === null) j++;
+    out += `<rect x="${x(tOf(i) - .005)}" y="${m.t}" width="${x(tOf(j) + .005) - x(tOf(i) - .005)}" height="${ph}" fill="var(--gap)"/>`;
+    i = j;
+  }
+  // unclear spans
+  st(w.id).unclear.forEach((s, k) => {
+    const on = sel && sel.kind === 'span' && sel.k === k;
+    out += `<rect data-span="${k}" x="${x(s[0])}" y="${m.t}" width="${x(s[1]) - x(s[0])}" height="${ph}" fill="var(--UN)" fill-opacity="${on ? .35 : .18}" stroke="${on ? 'var(--ink)' : 'none'}"/>`;
+  });
+  if (pendingSpan !== null) out += `<line x1="${x(pendingSpan)}" x2="${x(pendingSpan)}" y1="${m.t}" y2="${m.t + ph}" stroke="var(--UN)" stroke-width="2" stroke-dasharray="4 3"/>`;
+  // grid
+  const fine = view[1] - view[0] <= 3, minor = fine ? .02 : .1, major = fine ? .1 : .5;
+  for (let t = Math.ceil(view[0] / minor) * minor; t <= view[1] + 1e-9; t += minor) {
+    const isMaj = Math.abs(t / major - Math.round(t / major)) < 1e-6;
+    out += `<line x1="${x(t)}" x2="${x(t)}" y1="${m.t}" y2="${m.t + ph}" stroke="${isMaj ? 'var(--line2)' : 'var(--line)'}"/>`;
+    if (isMaj) out += `<text x="${x(t)}" y="${H - 6}" text-anchor="middle">${t.toFixed(fine ? 1 : 1)}</text>`;
+  }
+  // traces
+  panels.forEach(p => {
+    const v = w[p.key].slice(i0, i1 + 1).filter(z => z !== null);
+    let lo = Math.min(...v), hi = Math.max(...v);
+    if (p.key !== 'acc') { lo = Math.min(lo, -20); hi = Math.max(hi, 20); }
+    const pad = (hi - lo) * .06; lo -= pad; hi += pad;
+    const y = val => p.y + (hi - val) / (hi - lo) * p.hh;
+    out += `<rect x="${m.l}" y="${p.y}" width="${pw}" height="${p.hh}" fill="none" stroke="var(--line2)"/>`;
+    if (lo < 0 && hi > 0) out += `<line x1="${m.l}" x2="${m.l + pw}" y1="${y(0)}" y2="${y(0)}" stroke="var(--mute)" stroke-width=".8"/>`;
+    out += `<text x="${m.l + 6}" y="${p.y + 14}" style="fill:var(--ink)">${p.name}</text>`;
+    [hi - pad, lo + pad].forEach(val => out += `<text x="${m.l - 4}" y="${y(val) + 4}" text-anchor="end">${Math.round(p.key === 'acc' ? val * 100 : val) / (p.key === 'acc' ? 100 : 1)}</text>`);
+    let d = '', pen = false;
+    for (let i = i0; i <= i1; i++) {
+      const val = w[p.key][i];
+      if (val === null) { pen = false; continue; }
+      d += (pen ? 'L' : 'M') + x(tOf(i)).toFixed(1) + ' ' + y(val).toFixed(1); pen = true;
+    }
+    out += `<path d="${d}" fill="none" stroke="var(--ink)" stroke-width="${p.key === 'shank' ? 1.6 : 1.1}"/>`;
+    if (fine && p.key === 'shank') for (let i = i0; i <= i1; i++) if (w.shank[i] !== null) out += `<circle cx="${x(tOf(i))}" cy="${y(w.shank[i])}" r="1.6" fill="var(--ink)"/>`;
+    if (fine && p.key === 'acc') for (let i = i0; i <= i1; i++) if (w.acc[i] !== null) out += `<circle cx="${x(tOf(i))}" cy="${y(w.acc[i])}" r="1.4" fill="var(--ink)"/>`;
+  });
+  // marks
+  st(w.id).events.forEach((e, k) => {
+    const X = x(e.t), on = sel && sel.kind === 'ev' && sel.k === k;
+    if (X < m.l - 2 || X > m.l + pw + 2) return;
+    out += `<g data-ev="${k}" style="cursor:ew-resize"><line x1="${X}" x2="${X}" y1="${m.t}" y2="${m.t + ph}" stroke="${COLORS[e.type]}" stroke-width="${on ? 3 : 2}" ${e.unsure ? 'stroke-dasharray="6 4"' : ''}/>`;
+    out += `<rect x="${X - 8}" y="${m.t}" width="16" height="${ph}" fill="transparent"/>`;
+    out += `<rect x="${X - 15}" y="${m.t + 2}" width="30" height="16" rx="2" fill="${COLORS[e.type]}" ${on ? 'stroke="var(--ink)" stroke-width="2"' : ''}/><text x="${X}" y="${m.t + 14}" text-anchor="middle" style="fill:#fff;stroke:none;font-weight:700">${e.type}${e.unsure ? '?' : ''}</text></g>`;
+  });
+  svg.innerHTML = out;
+  svg._x = x; svg._inv = px => view[0] + (px - m.l) / pw * (view[1] - view[0]); svg._m = m; svg._pw = pw;
+  $('core').textContent = `${w.start.toFixed(2)}–${w.end.toFixed(2)} s`;
+  const s = sel && sel.kind === 'ev' ? st(w.id).events[sel.k] : null;
+  $('sel').textContent = s ? `${s.type} at ${s.t.toFixed(2)} s${s.unsure ? ' (unsure)' : ''}` : sel && sel.kind === 'span' ? 'unclear span' : 'none';
+}
+const ro = new ResizeObserver(draw); ro.observe(fig);
+
+function snap(t) { const w = win(); return Math.round((t - w.t0) * FS) / FS + w.t0; }
+function round2(t) { return Math.round(t * 100) / 100; }
+function pxToT(ev) { const r = svg.getBoundingClientRect(); return svg._inv(ev.clientX - r.left); }
+
+svg.addEventListener('pointerdown', ev => {
+  const w = win(), s = st(w.id), g = ev.target.closest('[data-ev]'), sp = ev.target.closest('[data-span]');
+  if (g) { sel = {kind: 'ev', k: +g.dataset.ev}; drag = {k: sel.k}; svg.setPointerCapture(ev.pointerId); draw(); return; }
+  const t = round2(snap(pxToT(ev)));
+  if (tool === 'UN') {
+    if (pendingSpan === null) { pendingSpan = t; draw(); return; }
+    const a = Math.min(pendingSpan, t), b = Math.max(pendingSpan, t); pendingSpan = null;
+    if (b - a >= .02) { s.unclear.push([a, b]); s.done = false; save(w.id); }
+    sel = null; render(); return;
+  }
+  if (sp) { sel = {kind: 'span', k: +sp.dataset.span}; draw(); return; }
+  s.events.push({t, type: tool, unsure: unsureNext});
+  s.events.sort((p, q) => p.t - q.t);
+  sel = {kind: 'ev', k: s.events.findIndex(e => e.t === t && e.type === tool)};
+  if (unsureNext) { unsureNext = false; syncButtons(); }
+  s.done = false; save(w.id); render();
+});
+svg.addEventListener('pointermove', ev => {
+  const t = pxToT(ev); $('cur').textContent = `${t.toFixed(2)} s`;
+  if (!drag) return;
+  const s = st(win().id), e = s.events[drag.k];
+  e.t = round2(snap(t)); draw();
+});
+svg.addEventListener('pointerup', () => {
+  if (!drag) return;
+  const w = win(), s = st(w.id), e = s.events[drag.k];
+  s.events.sort((p, q) => p.t - q.t); sel = {kind: 'ev', k: s.events.indexOf(e)}; drag = null; save(w.id); render();
+});
+
+function syncButtons() {
+  document.querySelectorAll('[data-tool]').forEach(b => b.classList.toggle('on', b.dataset.tool === tool));
+  $('unsure').classList.toggle('on', unsureNext); $('unsure').setAttribute('aria-pressed', unsureNext);
+  $('zoom').classList.toggle('on', zoom); $('zoom').setAttribute('aria-pressed', zoom);
+}
+function setTool(t) { tool = t; pendingSpan = null; syncButtons(); draw(); }
+document.querySelectorAll('[data-tool]').forEach(b => b.onclick = () => setTool(b.dataset.tool));
+function toggleUnsure() {
+  const s = st(win().id);
+  if (sel && sel.kind === 'ev') { const e = s.events[sel.k]; e.unsure = !e.unsure; save(win().id); draw(); }
+  else { unsureNext = !unsureNext; syncButtons(); }
+}
+$('unsure').onclick = toggleUnsure;
+function toggleZoom() { zoom = !zoom; if (zoom) view = [win().start, win().start + 2.5]; setView(); syncButtons(); draw(); }
+$('zoom').onclick = toggleZoom;
+function pan(d) { if (!zoom) return; view = [view[0] + d, view[1] + d]; clampView(); draw(); }
+$('left').onclick = () => pan(-2); $('right').onclick = () => pan(2);
+
+function del() {
+  const w = win(), s = st(w.id);
+  if (!sel) return;
+  if (sel.kind === 'ev') s.events.splice(sel.k, 1); else s.unclear.splice(sel.k, 1);
+  sel = null; s.done = false; save(w.id); render();
+}
+document.addEventListener('keydown', ev => {
+  if (ev.target.closest('input,textarea')) return;
+  const k = ev.key;
+  if ('1234'.includes(k) && k.length === 1) setTool(['HS', 'PO', 'TO', 'MS'][+k - 1]);
+  else if (k === '5') setTool('UN');
+  else if (k === 'u' || k === 'U') toggleUnsure();
+  else if (k === 'z' || k === 'Z') toggleZoom();
+  else if (k === '[') pan(-2); else if (k === ']') pan(2);
+  else if (k === 'Delete' || k === 'Backspace') { ev.preventDefault(); del(); }
+  else if (k === 'Escape') { sel = null; pendingSpan = null; draw(); }
+  else if ((k === 'ArrowLeft' || k === 'ArrowRight') && sel && sel.kind === 'ev') {
+    ev.preventDefault();
+    const w = win(), s = st(w.id), e = s.events[sel.k];
+    e.t = round2(e.t + (k === 'ArrowLeft' ? -.01 : .01)); s.events.sort((p, q) => p.t - q.t); sel.k = s.events.indexOf(e); save(w.id); draw();
+  } else return;
+});
+
+function check(w) {
+  const ev = st(w.id).events.filter(e => e.t >= w.start && e.t < w.end), order = ['HS', 'PO', 'TO', 'MS'], bad = [];
+  for (let i = 1; i < ev.length; i++) {
+    const want = order[(order.indexOf(ev[i - 1].type) + 1) % 4];
+    if (ev[i].type !== want && !st(w.id).unclear.some(s => s[0] <= ev[i].t && s[1] >= ev[i - 1].t))
+      bad.push(`${ev[i - 1].type} at ${ev[i - 1].t.toFixed(2)} is followed by ${ev[i].type} at ${ev[i].t.toFixed(2)} (expected ${want})`);
+  }
+  return bad;
+}
+
+function render() {
+  const tabs = W.map((w, i) => {
+    const s = st(w.id), n = s.events.filter(e => e.t >= w.start && e.t < w.end).length;
+    return `<button class="tab${i === cur ? ' on' : ''}${s.done ? ' done' : ''}" data-i="${i}">${i + 1}<small>${n} marks</small></button>`;
+  }).join('');
+  $('tabs').innerHTML = tabs;
+  $('tabs').querySelectorAll('.tab').forEach(b => b.onclick = () => go(+b.dataset.i));
+  $('nDone').textContent = W.filter(w => st(w.id).done).length;
+  $('nMarks').textContent = W.reduce((a, w) => a + st(w.id).events.filter(e => e.t >= w.start && e.t < w.end).length, 0);
+  const bad = check(win());
+  $('warn').hidden = !bad.length;
+  $('warn').textContent = bad.length ? 'Order check: ' + bad.slice(0, 3).join('; ') + (bad.length > 3 ? ` (+${bad.length - 3} more)` : '') + '. Fix it, or cover the stretch with an unclear span if it is deliberate.' : '';
+  draw();
+}
+function go(i) { cur = (i + W.length) % W.length; sel = null; pendingSpan = null; setView(); render(); }
+$('prev').onclick = () => go(cur - 1);
+$('done').onclick = () => { const w = win(); st(w.id).done = true; save(w.id); const nx = W.findIndex((x, i) => i > cur && !st(x.id).done); go(nx >= 0 ? nx : cur + 1); };
+let clearArmed = false;
+$('clear').onclick = () => {
+  if (!clearArmed) { clearArmed = true; $('clear').textContent = 'Click again to clear'; setTimeout(() => { clearArmed = false; $('clear').textContent = 'Clear this window'; }, 3000); return; }
+  clearArmed = false; $('clear').textContent = 'Clear this window';
+  const w = win(); state[w.id] = {events: [], unclear: [], done: false}; sel = null; save(w.id); render();
+};
+$('export').onclick = async () => {
+  const data = JSON.stringify(W.map(w => ({id: w.id, start: w.start, end: w.end, ...st(w.id)})), null, 1);
+  const dl = await claude.use('downloads');
+  if (!dl) { setStatus('Download not available here'); return; }
+  try { await dl.save({filename: 'saker_human_annotations.json', data}); } catch (e) { setStatus('Download cancelled'); }
+};
+
+async function start() {
+  try { W = await (await fetch('portal_data.json')).json(); } catch (e) { setStatus('Could not load the signals'); return; }
+  state = loadLocal();
+  setView(); syncButtons(); render(); setStatus('Connecting…');
+  const timer = setTimeout(() => { if (!db) setStatus('Saved in this browser only'); }, 10000);
+  db = await claude.use('db');
+  clearTimeout(timer);
+  if (!db) { setStatus('Saved in this browser only'); return; }
+  try {
+    const snap = await db.collection('human').get();
+    snap.docs.forEach(d => { const v = d.data(); if (v) state[d.id] = {events: v.events || [], unclear: v.unclear || [], done: !!v.done}; });
+    saveLocal(); setStatus('Saved'); render();
+  } catch (e) { setStatus('Online save unavailable: kept in this browser'); db = null; }
+}
+start();
+}
+</script>
