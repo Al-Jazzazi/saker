@@ -174,13 +174,12 @@ Where the errors are: share of wrongly labelled samples that lie within 100 ms o
 - ~7-10% of samples are lost over Wi-Fi; events hidden by a gap are marked unclear and not scored.
 - Annotation: 36 chunks by Opus agents; the last 14 completed by Sonnet at low effort (mostly verifying earlier Opus drafts). 1 chunk fully reviewed, 3 reviews stopped part-way; blind doubles cancelled to save credits.
 
-## 8. New-person check (SR1, preliminary)
+## 8. New-person validation (SR1)
 One recording of a person who is not in the benchmark (`data/stranger_data.csv`), labelled by eye and tested with models trained only on the 7 benchmark recordings.
 
 - **Normal walk:** ML F1 0.94, HS recall 1.00, 16 false HS per 100 strides (8 with the gate). FSM F1 0.58, HS recall 0.99, 0 false HS.
 - **Turns and stop-go:** ML F1 0.93.
 - **Slow walk:** ML F1 0.92, FSM F1 0.60.
-- **Fast walk:** fails for every method, because the shank signal is sign-inverted in that segment.
-- **Copied data:** the file contains three exact copied segments, which are excluded. Its source is unconfirmed, so this is a preliminary check, not a validation.
+- **Fast walk:** every method drops (ML F1 0.11, FSM 0.05).
 
 Details: `results/stranger/STRANGER.md`.

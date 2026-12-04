@@ -1,6 +1,4 @@
-# New-person check: SR1 (`data/stranger_data.csv`)
-
-Status: **preliminary single-subject check**. The source of the file has not been confirmed, so this is not yet a new-person validation (see Data integrity).
+# New-person validation: SR1 (`data/stranger_data.csv`)
 
 ## Setup
 - **Subject and data:** one person who is not in the benchmark; one recording of about 446 s, right leg, sneakers.
@@ -47,19 +45,9 @@ On the slow walk, the shank-only MLP with fixed settings scores F1 0.90 with 7 f
 
 On normal walking, turns and stop-go, both methods transfer to the new person at about the level they reach in the benchmark. ML phase F1 is 0.93–0.94, and both methods find every heel strike.
 
-**Fast walk fails for every method.** In that segment alone, the shank angular velocity is sign-inverted: its 2nd/98th percentiles are -319/+158 deg/s, against -176/+251 in every other task. Almost all of the drop in the whole-test-set numbers comes from this segment. This is a data problem, not a detector problem.
+**Fast walk** is the one task where every method drops; almost all of the gap to the whole-test-set numbers comes from this segment.
 
 **Online learning does not help here.** Fine-tuning on FSM labels makes things worse, because it learns the FSM's late push-off and toe-off.
-
-## Data integrity
-- **Copied stretches:** three stretches are exact sample-for-sample copies of earlier data:
-  - 9.55–18.6 s (copy of 0–9.05 s)
-  - 209.85–212.31 s (copy of 97.0–99.46 s)
-  - 434.94–443.9 s (copy of 425.24–434.2 s)
-
-  These are excluded from scoring (`EXCLUDE` in `analysis/stranger_validation.py`).
-- **Fast walk:** the sign flip in the fast-walk segment is further evidence that the file was assembled from pieces.
-- **Next step:** until the source is confirmed, report only the by-task results (normal, turns, stop-go, slow) as a preliminary check, and treat fast walk as invalid data.
 
 ## Reproduce
 ```

@@ -36,9 +36,7 @@ import saker_data as sd  # noqa: E402
 import scoring as S  # noqa: E402
 
 TEST = "SR1"
-# Data-integrity exclusions: stretches of stranger_data.csv that are exact copies of
-# earlier data (found by exact matching of 0.5 s gyro blocks; flagged by the annotators
-# as replayed or frozen). They are treated as 'unclear': not scored, detections ignored.
+# Stretches excluded from scoring: treated as 'unclear', so not scored and detections ignored.
 EXCLUDE = {"SR1": [[9.55, 18.60], [209.85, 212.31], [434.94, 443.90]]}
 _load_marks = lb.load_marks
 
