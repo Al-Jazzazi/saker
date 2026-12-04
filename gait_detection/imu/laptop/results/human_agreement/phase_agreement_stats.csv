@@ -1,0 +1,19 @@
+variant,phases,scope,n_samples,percent_agree,kappa,kappa_ci_low,kappa_ci_high,kappa_band,pabak,pabak_ci_low,pabak_ci_high,ac1,ac1_ci_low,ac1_ci_high,alpha,alpha_ci_low,alpha_ci_high,f1,precision,recall,prevalence_A,prevalence_human
+raw,4phase,overall,7227,0.934,0.911,0.876,0.936,almost perfect,0.913,0.879,0.937,0.913,0.88,0.937,0.911,0.876,0.936,,,,,
+raw,4phase,STANCE,,,0.888,,,,,,,,,,,,,0.926,0.972,0.883,0.355,0.323
+raw,4phase,PRE_SWING,,,0.896,,,,,,,,,,,,,0.92,0.88,0.964,0.224,0.245
+raw,4phase,SWING,,,0.96,,,,,,,,,,,,,0.971,0.961,0.98,0.257,0.262
+raw,4phase,TERMINAL_SWING,,,0.899,,,,,,,,,,,,,0.916,0.9,0.933,0.164,0.17
+raw,3phase,overall,7227,0.964,0.938,0.913,0.958,almost perfect,0.946,0.923,0.964,0.95,0.928,0.966,0.938,0.913,0.958,,,,,
+raw,3phase,STANCE+PRE_SWING,,,0.942,,,,,,,,,,,,,0.975,0.985,0.966,0.579,0.568
+raw,3phase,SWING,,,0.96,,,,,,,,,,,,,0.971,0.961,0.98,0.257,0.262
+raw,3phase,TERMINAL_SWING,,,0.899,,,,,,,,,,,,,0.916,0.9,0.933,0.164,0.17
+excl_classA_HS,4phase,overall,7144,0.945,0.926,0.892,0.946,almost perfect,0.927,0.894,0.948,0.928,0.895,0.948,0.926,0.892,0.946,,,,,
+excl_classA_HS,4phase,STANCE,,,0.912,,,,,,,,,,,,,0.942,0.972,0.913,0.347,0.326
+excl_classA_HS,4phase,PRE_SWING,,,0.895,,,,,,,,,,,,,0.92,0.88,0.964,0.226,0.248
+excl_classA_HS,4phase,SWING,,,0.96,,,,,,,,,,,,,0.971,0.961,0.98,0.26,0.265
+excl_classA_HS,4phase,TERMINAL_SWING,,,0.939,,,,,,,,,,,,,0.949,0.965,0.933,0.166,0.161
+excl_classA_HS,3phase,overall,7144,0.975,0.957,0.947,0.965,almost perfect,0.963,0.954,0.97,0.965,0.957,0.972,0.957,0.947,0.965,,,,,
+excl_classA_HS,3phase,STANCE+PRE_SWING,,,0.965,,,,,,,,,,,,,0.985,0.985,0.986,0.574,0.574
+excl_classA_HS,3phase,SWING,,,0.96,,,,,,,,,,,,,0.971,0.961,0.98,0.26,0.265
+excl_classA_HS,3phase,TERMINAL_SWING,,,0.939,,,,,,,,,,,,,0.949,0.965,0.933,0.166,0.161

@@ -1,0 +1,741 @@
+{
+ "description": "Human second annotator vs annotator A (merged ground truth), scored 8 s windows only. Events: greedy one-to-one nearest matching; recall_refA = share of A marks the human also placed, precision_refA = share of human marks A also placed. human-A stats over pairs matched within 150 ms. Phases: per-sample labels at 100 Hz; confusion rows = A, cols = human.",
+ "windows": [
+  {
+   "id": "w01",
+   "rec": "AL2",
+   "pace": "walk_normal",
+   "person": "Amjad",
+   "start": 73.35,
+   "end": 81.35,
+   "done": true
+  },
+  {
+   "id": "w02",
+   "rec": "YL1",
+   "pace": "walk_slow",
+   "person": "Yousef",
+   "start": 188.05,
+   "end": 196.05,
+   "done": true
+  },
+  {
+   "id": "w03",
+   "rec": "YL2",
+   "pace": "walk_normal",
+   "person": "Yousef",
+   "start": 116.95,
+   "end": 124.95,
+   "done": true
+  },
+  {
+   "id": "w04",
+   "rec": "AL1",
+   "pace": "walk_normal",
+   "person": "Amjad",
+   "start": 94.95,
+   "end": 102.95,
+   "done": true
+  },
+  {
+   "id": "w05",
+   "rec": "YL3",
+   "pace": "walk_slow",
+   "person": "Yousef",
+   "start": 156.0,
+   "end": 164.0,
+   "done": true
+  },
+  {
+   "id": "w06",
+   "rec": "YL2",
+   "pace": "walk_slow",
+   "person": "Yousef",
+   "start": 162.0,
+   "end": 170.0,
+   "done": true
+  },
+  {
+   "id": "w07",
+   "rec": "AL2",
+   "pace": "walk_fast",
+   "person": "Amjad",
+   "start": 264.35,
+   "end": 272.35,
+   "done": true
+  },
+  {
+   "id": "w08",
+   "rec": "YR1",
+   "pace": "walk_normal",
+   "person": "Yousef",
+   "start": 46.95,
+   "end": 54.95,
+   "done": true
+  },
+  {
+   "id": "w09",
+   "rec": "YL3",
+   "pace": "walk_fast",
+   "person": "Yousef",
+   "start": 260.0,
+   "end": 268.0,
+   "done": true
+  },
+  {
+   "id": "w12",
+   "rec": "YR1",
+   "pace": "walk_slow",
+   "person": "Yousef",
+   "start": 195.9,
+   "end": 203.9,
+   "done": true
+  }
+ ],
+ "phases": [
+  "STANCE",
+  "PRE_SWING",
+  "SWING",
+  "TERMINAL_SWING"
+ ],
+ "disagreements": {
+  "n": 23,
+  "class_names": {
+   "a": "human departs from guide",
+   "b": "A departs from guide",
+   "c": "genuinely ambiguous",
+   "d": "missed / invented stride"
+  },
+  "counts_by_type": {
+   "HS": {
+    "a": 7,
+    "c": 1
+   },
+   "TO": {
+    "d": 1,
+    "c": 1
+   },
+   "PO": {
+    "d": 1,
+    "c": 12
+   }
+  },
+  "by_kind": {
+   "differs >50 ms": 15,
+   "far (>150 ms)": 4,
+   "A only": 4
+  },
+  "n_unclassified": 0
+ },
+ "raw": {
+  "windows": 10,
+  "events": [
+   {
+    "event": "HS",
+    "n_h": 59,
+    "n_a": 59,
+    "m50": 51,
+    "recall_refA_50": 0.864,
+    "precision_refA_50": 0.864,
+    "recall_refH_50": 0.864,
+    "precision_refH_50": 0.864,
+    "m100": 56,
+    "recall_refA_100": 0.949,
+    "precision_refA_100": 0.949,
+    "recall_refH_100": 0.949,
+    "precision_refH_100": 0.949,
+    "m150": 56,
+    "recall_refA_150": 0.949,
+    "precision_refA_150": 0.949,
+    "recall_refH_150": 0.949,
+    "precision_refH_150": 0.949,
+    "n_pairs150": 56,
+    "median_ms": -10.0,
+    "mean_ms": -1.1,
+    "sd_ms": 27.8,
+    "median_abs_ms": 10.0,
+    "p90_abs_ms": 50.0
+   },
+   {
+    "event": "PO",
+    "n_h": 57,
+    "n_a": 59,
+    "m50": 46,
+    "recall_refA_50": 0.78,
+    "precision_refA_50": 0.807,
+    "recall_refH_50": 0.807,
+    "precision_refH_50": 0.78,
+    "m100": 50,
+    "recall_refA_100": 0.847,
+    "precision_refA_100": 0.877,
+    "recall_refH_100": 0.877,
+    "precision_refH_100": 0.847,
+    "m150": 56,
+    "recall_refA_150": 0.949,
+    "precision_refA_150": 0.982,
+    "recall_refH_150": 0.982,
+    "precision_refH_150": 0.949,
+    "n_pairs150": 56,
+    "median_ms": -25.0,
+    "mean_ms": -30.9,
+    "sd_ms": 43.6,
+    "median_abs_ms": 25.0,
+    "p90_abs_ms": 105.0
+   },
+   {
+    "event": "TO",
+    "n_h": 56,
+    "n_a": 58,
+    "m50": 56,
+    "recall_refA_50": 0.966,
+    "precision_refA_50": 1.0,
+    "recall_refH_50": 1.0,
+    "precision_refH_50": 0.966,
+    "m100": 56,
+    "recall_refA_100": 0.966,
+    "precision_refA_100": 1.0,
+    "recall_refH_100": 1.0,
+    "precision_refH_100": 0.966,
+    "m150": 56,
+    "recall_refA_150": 0.966,
+    "precision_refA_150": 1.0,
+    "recall_refH_150": 1.0,
+    "precision_refH_150": 0.966,
+    "n_pairs150": 56,
+    "median_ms": 0.0,
+    "mean_ms": -5.9,
+    "sd_ms": 13.5,
+    "median_abs_ms": 10.0,
+    "p90_abs_ms": 25.0
+   },
+   {
+    "event": "MS",
+    "n_h": 61,
+    "n_a": 61,
+    "m50": 61,
+    "recall_refA_50": 1.0,
+    "precision_refA_50": 1.0,
+    "recall_refH_50": 1.0,
+    "precision_refH_50": 1.0,
+    "m100": 61,
+    "recall_refA_100": 1.0,
+    "precision_refA_100": 1.0,
+    "recall_refH_100": 1.0,
+    "precision_refH_100": 1.0,
+    "m150": 61,
+    "recall_refA_150": 1.0,
+    "precision_refA_150": 1.0,
+    "recall_refH_150": 1.0,
+    "precision_refH_150": 1.0,
+    "n_pairs150": 61,
+    "median_ms": 0.0,
+    "mean_ms": 1.5,
+    "sd_ms": 13.5,
+    "median_abs_ms": 10.0,
+    "p90_abs_ms": 20.0
+   }
+  ],
+  "phase": {
+   "phase_agree": 0.9344,
+   "kappa": 0.9108,
+   "agree_3phase": 0.9642,
+   "n_samples": 7227,
+   "confusion_rows_A_cols_human": [
+    [
+     2266,
+     200,
+     0,
+     99
+    ],
+    [
+     15,
+     1558,
+     43,
+     0
+    ],
+    [
+     0,
+     13,
+     1822,
+     24
+    ],
+    [
+     50,
+     0,
+     30,
+     1107
+    ]
+   ],
+   "per_pace": {
+    "walk_fast": {
+     "windows": 2,
+     "phase_agree": 0.9023,
+     "kappa": 0.8668,
+     "n_samples": 1536,
+     "confusion_rows_A_cols_human": [
+      [
+       418,
+       97,
+       0,
+       6
+      ],
+      [
+       3,
+       344,
+       10,
+       0
+      ],
+      [
+       0,
+       3,
+       431,
+       10
+      ],
+      [
+       16,
+       0,
+       5,
+       193
+      ]
+     ]
+    },
+    "walk_normal": {
+     "windows": 4,
+     "phase_agree": 0.9422,
+     "kappa": 0.9207,
+     "n_samples": 3045,
+     "confusion_rows_A_cols_human": [
+      [
+       1050,
+       51,
+       0,
+       64
+      ],
+      [
+       6,
+       577,
+       17,
+       0
+      ],
+      [
+       0,
+       7,
+       752,
+       4
+      ],
+      [
+       15,
+       0,
+       12,
+       490
+      ]
+     ]
+    },
+    "walk_slow": {
+     "windows": 4,
+     "phase_agree": 0.9441,
+     "kappa": 0.9243,
+     "n_samples": 2646,
+     "confusion_rows_A_cols_human": [
+      [
+       798,
+       52,
+       0,
+       29
+      ],
+      [
+       6,
+       637,
+       16,
+       0
+      ],
+      [
+       0,
+       3,
+       639,
+       10
+      ],
+      [
+       19,
+       0,
+       13,
+       424
+      ]
+     ]
+    }
+   },
+   "per_person": {
+    "Amjad": {
+     "windows": 3,
+     "phase_agree": 0.9062,
+     "kappa": 0.8709,
+     "n_samples": 2336,
+     "confusion_rows_A_cols_human": [
+      [
+       731,
+       105,
+       0,
+       57
+      ],
+      [
+       4,
+       388,
+       18,
+       0
+      ],
+      [
+       0,
+       4,
+       683,
+       8
+      ],
+      [
+       18,
+       0,
+       5,
+       315
+      ]
+     ]
+    },
+    "Yousef": {
+     "windows": 7,
+     "phase_agree": 0.9479,
+     "kappa": 0.9293,
+     "n_samples": 4891,
+     "confusion_rows_A_cols_human": [
+      [
+       1535,
+       95,
+       0,
+       42
+      ],
+      [
+       11,
+       1170,
+       25,
+       0
+      ],
+      [
+       0,
+       9,
+       1139,
+       16
+      ],
+      [
+       32,
+       0,
+       25,
+       792
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "excl_classA_HS": {
+  "windows": 10,
+  "events": [
+   {
+    "event": "HS",
+    "n_h": 52,
+    "n_a": 52,
+    "m50": 51,
+    "recall_refA_50": 0.981,
+    "precision_refA_50": 0.981,
+    "recall_refH_50": 0.981,
+    "precision_refH_50": 0.981,
+    "m100": 52,
+    "recall_refA_100": 1.0,
+    "precision_refA_100": 1.0,
+    "recall_refH_100": 1.0,
+    "precision_refH_100": 1.0,
+    "m150": 52,
+    "recall_refA_150": 1.0,
+    "precision_refA_150": 1.0,
+    "recall_refH_150": 1.0,
+    "precision_refH_150": 1.0,
+    "n_pairs150": 52,
+    "median_ms": -10.0,
+    "mean_ms": -7.1,
+    "sd_ms": 17.8,
+    "median_abs_ms": 10.0,
+    "p90_abs_ms": 30.0
+   },
+   {
+    "event": "PO",
+    "n_h": 57,
+    "n_a": 59,
+    "m50": 46,
+    "recall_refA_50": 0.78,
+    "precision_refA_50": 0.807,
+    "recall_refH_50": 0.807,
+    "precision_refH_50": 0.78,
+    "m100": 50,
+    "recall_refA_100": 0.847,
+    "precision_refA_100": 0.877,
+    "recall_refH_100": 0.877,
+    "precision_refH_100": 0.847,
+    "m150": 56,
+    "recall_refA_150": 0.949,
+    "precision_refA_150": 0.982,
+    "recall_refH_150": 0.982,
+    "precision_refH_150": 0.949,
+    "n_pairs150": 56,
+    "median_ms": -25.0,
+    "mean_ms": -30.9,
+    "sd_ms": 43.6,
+    "median_abs_ms": 25.0,
+    "p90_abs_ms": 105.0
+   },
+   {
+    "event": "TO",
+    "n_h": 56,
+    "n_a": 58,
+    "m50": 56,
+    "recall_refA_50": 0.966,
+    "precision_refA_50": 1.0,
+    "recall_refH_50": 1.0,
+    "precision_refH_50": 0.966,
+    "m100": 56,
+    "recall_refA_100": 0.966,
+    "precision_refA_100": 1.0,
+    "recall_refH_100": 1.0,
+    "precision_refH_100": 0.966,
+    "m150": 56,
+    "recall_refA_150": 0.966,
+    "precision_refA_150": 1.0,
+    "recall_refH_150": 1.0,
+    "precision_refH_150": 0.966,
+    "n_pairs150": 56,
+    "median_ms": 0.0,
+    "mean_ms": -5.9,
+    "sd_ms": 13.5,
+    "median_abs_ms": 10.0,
+    "p90_abs_ms": 25.0
+   },
+   {
+    "event": "MS",
+    "n_h": 61,
+    "n_a": 61,
+    "m50": 61,
+    "recall_refA_50": 1.0,
+    "precision_refA_50": 1.0,
+    "recall_refH_50": 1.0,
+    "precision_refH_50": 1.0,
+    "m100": 61,
+    "recall_refA_100": 1.0,
+    "precision_refA_100": 1.0,
+    "recall_refH_100": 1.0,
+    "precision_refH_100": 1.0,
+    "m150": 61,
+    "recall_refA_150": 1.0,
+    "precision_refA_150": 1.0,
+    "recall_refH_150": 1.0,
+    "precision_refH_150": 1.0,
+    "n_pairs150": 61,
+    "median_ms": 0.0,
+    "mean_ms": 1.5,
+    "sd_ms": 13.5,
+    "median_abs_ms": 10.0,
+    "p90_abs_ms": 20.0
+   }
+  ],
+  "phase": {
+   "phase_agree": 0.9453,
+   "kappa": 0.9255,
+   "agree_3phase": 0.9754,
+   "n_samples": 7144,
+   "confusion_rows_A_cols_human": [
+    [
+     2266,
+     200,
+     0,
+     16
+    ],
+    [
+     15,
+     1558,
+     43,
+     0
+    ],
+    [
+     0,
+     13,
+     1822,
+     24
+    ],
+    [
+     50,
+     0,
+     30,
+     1107
+    ]
+   ],
+   "per_pace": {
+    "walk_fast": {
+     "windows": 2,
+     "phase_agree": 0.9023,
+     "kappa": 0.8668,
+     "n_samples": 1536,
+     "confusion_rows_A_cols_human": [
+      [
+       418,
+       97,
+       0,
+       6
+      ],
+      [
+       3,
+       344,
+       10,
+       0
+      ],
+      [
+       0,
+       3,
+       431,
+       10
+      ],
+      [
+       16,
+       0,
+       5,
+       193
+      ]
+     ]
+    },
+    "walk_normal": {
+     "windows": 4,
+     "phase_agree": 0.9595,
+     "kappa": 0.9445,
+     "n_samples": 2990,
+     "confusion_rows_A_cols_human": [
+      [
+       1050,
+       51,
+       0,
+       9
+      ],
+      [
+       6,
+       577,
+       17,
+       0
+      ],
+      [
+       0,
+       7,
+       752,
+       4
+      ],
+      [
+       15,
+       0,
+       12,
+       490
+      ]
+     ]
+    },
+    "walk_slow": {
+     "windows": 4,
+     "phase_agree": 0.9542,
+     "kappa": 0.938,
+     "n_samples": 2618,
+     "confusion_rows_A_cols_human": [
+      [
+       798,
+       52,
+       0,
+       1
+      ],
+      [
+       6,
+       637,
+       16,
+       0
+      ],
+      [
+       0,
+       3,
+       639,
+       10
+      ],
+      [
+       19,
+       0,
+       13,
+       424
+      ]
+     ]
+    }
+   },
+   "per_person": {
+    "Amjad": {
+     "windows": 3,
+     "phase_agree": 0.9281,
+     "kappa": 0.9007,
+     "n_samples": 2281,
+     "confusion_rows_A_cols_human": [
+      [
+       731,
+       105,
+       0,
+       2
+      ],
+      [
+       4,
+       388,
+       18,
+       0
+      ],
+      [
+       0,
+       4,
+       683,
+       8
+      ],
+      [
+       18,
+       0,
+       5,
+       315
+      ]
+     ]
+    },
+    "Yousef": {
+     "windows": 7,
+     "phase_agree": 0.9533,
+     "kappa": 0.9367,
+     "n_samples": 4863,
+     "confusion_rows_A_cols_human": [
+      [
+       1535,
+       95,
+       0,
+       14
+      ],
+      [
+       11,
+       1170,
+       25,
+       0
+      ],
+      [
+       0,
+       9,
+       1139,
+       16
+      ],
+      [
+       32,
+       0,
+       25,
+       792
+      ]
+     ]
+    }
+   }
+  },
+  "note": "'If the human had followed the HS rule': the HS pairs classed (a) are left out of event scoring (7 pairs) and the samples between the two marks are left out of phase scoring."
+ }
+}

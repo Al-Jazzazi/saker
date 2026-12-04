@@ -1,0 +1,24 @@
+id,rec,pace,person,type,t_h,t_a,diff_ms,kind,class,note
+w01,AL2,walk_normal,Amjad,HS,74.99,74.91,80,differs >50 ms,a,A on onset of the |acc| impact spike; human on the shank dip bottom after the spike (slippers)
+w01,AL2,walk_normal,Amjad,HS,76.49,76.42,70,differs >50 ms,a,A on impact onset; human on the post-impact shank dip
+w01,AL2,walk_normal,Amjad,HS,79.16,78.99,170,far (>150 ms),a,A on impact onset just after a gap; human on the deep shank dip 170 ms later
+w01,AL2,walk_normal,Amjad,HS,80.32,80.16,160,far (>150 ms),a,A on impact onset; human on the deep shank dip 160 ms later
+w02,YL1,walk_slow,Yousef,TO,,191.34,,A only,d,human left out a clear TO (dip bottom; no gap)
+w02,YL1,walk_slow,Yousef,PO,,192.33,,A only,d,human left out a clear PO (top of the last hump; no gap)
+w02,YL1,walk_slow,Yousef,PO,193.77,193.90,-130,differs >50 ms,c,human on the top of the stance hump; A on the small shoulder where the fall steepens
+w03,YL2,walk_normal,Yousef,PO,123.62,123.70,-80,differs >50 ms,c,human on the last small bump; A on the end of the short flat after it
+w03,YL2,walk_normal,Yousef,TO,,123.99,,A only,c,TO bottom hidden in a Wi-Fi gap; A placed it unsure at the gap edge; human left it out (no unclear span)
+w03,YL2,walk_normal,Yousef,PO,124.80,124.86,-60,differs >50 ms,c,human on the last bump top; A on the end of the short flat after it
+w04,AL1,walk_normal,Amjad,HS,101.20,101.13,70,differs >50 ms,a,A on impact onset; human on the post-impact shank dip (Amjad)
+w06,YL2,walk_slow,Yousef,PO,169.67,169.77,-100,differs >50 ms,c,long gently sloping plateau; human at the start of the slope; A at the knee into the steep fall
+w07,AL2,walk_fast,Amjad,PO,,264.97,,A only,c,PO bend hidden in a Wi-Fi gap; A placed it unsure in the gap; human left it out
+w07,AL2,walk_fast,Amjad,PO,265.90,266.08,-180,far (>150 ms),c,sloping plateau; human on the last bump top; A at the knee into the steep fall
+w07,AL2,walk_fast,Amjad,PO,267.03,267.18,-150,differs >50 ms,c,sloping plateau; human at the start of the slope; A at the knee (behind a gap)
+w07,AL2,walk_fast,Amjad,PO,268.09,268.23,-140,differs >50 ms,c,sloping plateau; human at the start of the slope; A at the knee into the steep fall
+w07,AL2,walk_fast,Amjad,PO,269.17,269.30,-130,differs >50 ms,c,human on the last bump top; A at the end of the short flat after it
+w07,AL2,walk_fast,Amjad,PO,270.27,270.38,-110,differs >50 ms,c,sloping plateau; human on the last bump top; A at the knee into the steep fall
+w07,AL2,walk_fast,Amjad,PO,271.46,271.57,-110,differs >50 ms,c,sloping plateau; human on the last bump top; A at the knee into the steep fall
+w09,YL3,walk_fast,Yousef,HS,261.68,261.62,60,differs >50 ms,c,impact onset hidden in a Wi-Fi gap; A interpolated in the gap (unsure); human took the shank dip after it (the guide's fallback for gaps)
+w09,YL3,walk_fast,Yousef,PO,265.29,265.37,-80,differs >50 ms,c,human on the last bump top; A at the end of the short flat after it
+w12,YR1,walk_slow,Yousef,HS,202.10,201.91,190,far (>150 ms),a,A on the first (small) impact spike at the zero crossing; human on a later deeper shank dip after a second |acc| bump
+w12,YR1,walk_slow,Yousef,HS,203.69,203.60,90,differs >50 ms,a,A on the first impact spike onset; human on the second |acc| bump and the deeper shank dip after it
