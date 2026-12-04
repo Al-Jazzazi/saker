@@ -12,13 +12,14 @@ are left as gaps here; `grid()` fills them on a regular 100 Hz grid for the
 methods that need a continuous stream (the board itself never sees a gap).
 """
 import csv
+import os
 from pathlib import Path
 
 import numpy as np
 
 LAPTOP = Path(__file__).resolve().parents[1]
 DATA = LAPTOP / "data"
-ANNOT = LAPTOP / "annotations"
+ANNOT = Path(os.environ.get("SAKER_ANNOT", LAPTOP / "annotations"))
 FS = 100
 CAL_S = 12.0      # FSM walk calibration: first 12 s of walk_normal
 SETUP_S = 30.0    # first 30 s of walk_normal (and the opening stand) are never scored
@@ -32,7 +33,12 @@ RECORDINGS = {
     "YL2": "20261124-213924_yousef_left-leg_sneakers_take2",
     "YL3": "20261124-214729_yousef_left-leg_sneakers_take3",
 }
-PERSON = {k: "amjad" if k.startswith("A") else "yousef" for k in RECORDINGS}
+# Held-out validation recording(s): never used for training, tuning or the main benchmark folds.
+EXTERNAL = {
+    "SR1": "stranger_data",
+}
+ALL = {**RECORDINGS, **EXTERNAL}
+PERSON = {k: "amjad" if k.startswith("A") else "stranger" if k.startswith("S") else "yousef" for k in ALL}
 AXES = "XYZ"
 
 
@@ -48,7 +54,7 @@ def _walk_cal_axis(name):
 
 def load(rec):
     """One recording as a dict of arrays over the received samples."""
-    name = RECORDINGS[rec]
+    name = ALL[rec]
     with open(DATA / (name + ".csv")) as f:
         rows = list(csv.DictReader(f))
     col = lambda k: np.array([float(r[k]) for r in rows])
