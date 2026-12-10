@@ -1,0 +1,13 @@
+window,recording,pace,start_s,end_s,completed
+w01,AL2,walk_normal,73.35,81.35,1
+w02,YL1,walk_slow,188.05,196.05,1
+w03,YL2,walk_normal,116.95,124.95,1
+w04,AL1,walk_normal,94.95,102.95,1
+w05,YL3,walk_slow,156.0,164.0,1
+w06,YL2,walk_slow,162.0,170.0,1
+w07,AL2,walk_fast,264.35,272.35,1
+w08,YR1,walk_normal,46.95,54.95,1
+w09,YL3,walk_fast,260.0,268.0,1
+w10,YR2,walk_fast,236.0,244.0,0
+w11,AL1,walk_fast,234.0,242.0,0
+w12,YR1,walk_slow,195.9,203.9,1

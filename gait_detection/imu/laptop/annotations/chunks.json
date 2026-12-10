@@ -10077,201 +10077,201 @@
   "start": 0.0,
   "end": 56.25,
   "tasks": [
-   "stand 0.0-24.8",
-   "walk_slow 25.1-56.2"
+   "stand 0.0-10.0",
+   "walk_normal 10.1-56.2"
   ],
   "windows": [
    {
     "start": -0.5,
     "end": 4.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w00.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w00.png"
    },
    {
     "start": 3.5,
     "end": 8.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w01.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w01.png"
    },
    {
     "start": 7.5,
     "end": 12.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w02.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w02.png"
    },
    {
     "start": 11.5,
     "end": 16.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w03.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w03.png"
    },
    {
     "start": 15.5,
     "end": 20.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w04.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w04.png"
    },
    {
     "start": 19.5,
     "end": 24.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w05.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w05.png"
    },
    {
     "start": 23.5,
     "end": 28.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w06.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w06.png"
    },
    {
     "start": 27.5,
     "end": 32.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w07.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w07.png"
    },
    {
     "start": 31.5,
     "end": 36.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w08.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w08.png"
    },
    {
     "start": 35.5,
     "end": 40.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w09.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w09.png"
    },
    {
     "start": 39.5,
     "end": 44.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w10.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w10.png"
    },
    {
     "start": 43.5,
     "end": 48.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w11.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w11.png"
    },
    {
     "start": 47.5,
     "end": 52.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w12.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w12.png"
    },
    {
     "start": 51.5,
     "end": 56.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w13.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w13.png"
    },
    {
     "start": 55.5,
     "end": 60.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_w14.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_w14.png"
    }
   ],
   "fine": [
    {
     "start": -0.25,
     "end": 2.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f00.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f00.png"
    },
    {
     "start": 2.25,
     "end": 5.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f01.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f01.png"
    },
    {
     "start": 4.75,
     "end": 7.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f02.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f02.png"
    },
    {
     "start": 7.25,
     "end": 10.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f03.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f03.png"
    },
    {
     "start": 9.75,
     "end": 12.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f04.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f04.png"
    },
    {
     "start": 12.25,
     "end": 15.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f05.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f05.png"
    },
    {
     "start": 14.75,
     "end": 17.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f06.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f06.png"
    },
    {
     "start": 17.25,
     "end": 20.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f07.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f07.png"
    },
    {
     "start": 19.75,
     "end": 22.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f08.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f08.png"
    },
    {
     "start": 22.25,
     "end": 25.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f09.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f09.png"
    },
    {
     "start": 24.75,
     "end": 27.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f10.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f10.png"
    },
    {
     "start": 27.25,
     "end": 30.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f11.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f11.png"
    },
    {
     "start": 29.75,
     "end": 32.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f12.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f12.png"
    },
    {
     "start": 32.25,
     "end": 35.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f13.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f13.png"
    },
    {
     "start": 34.75,
     "end": 37.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f14.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f14.png"
    },
    {
     "start": 37.25,
     "end": 40.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f15.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f15.png"
    },
    {
     "start": 39.75,
     "end": 42.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f16.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f16.png"
    },
    {
     "start": 42.25,
     "end": 45.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f17.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f17.png"
    },
    {
     "start": 44.75,
     "end": 47.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f18.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f18.png"
    },
    {
     "start": 47.25,
     "end": 50.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f19.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f19.png"
    },
    {
     "start": 49.75,
     "end": 52.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f20.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f20.png"
    },
    {
     "start": 52.25,
     "end": 55.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f21.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f21.png"
    },
    {
     "start": 54.75,
     "end": 57.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c00_f22.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c00_f22.png"
    }
   ]
  },
@@ -10279,1426 +10279,1426 @@
   "id": "SR1_c01",
   "rec": "SR1",
   "start": 56.25,
-  "end": 112.5,
+  "end": 112.51,
   "tasks": [
-   "walk_slow 56.2-97.0",
-   "walk_normal 97.0-112.5"
+   "walk_normal 56.2-112.5"
   ],
   "windows": [
    {
     "start": 55.75,
     "end": 60.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w00.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w00.png"
    },
    {
     "start": 59.75,
     "end": 64.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w01.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w01.png"
    },
    {
     "start": 63.75,
     "end": 68.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w02.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w02.png"
    },
    {
     "start": 67.75,
     "end": 72.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w03.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w03.png"
    },
    {
     "start": 71.75,
     "end": 76.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w04.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w04.png"
    },
    {
     "start": 75.75,
     "end": 80.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w05.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w05.png"
    },
    {
     "start": 79.75,
     "end": 84.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w06.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w06.png"
    },
    {
     "start": 83.75,
     "end": 88.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w07.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w07.png"
    },
    {
     "start": 87.75,
     "end": 92.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w08.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w08.png"
    },
    {
     "start": 91.75,
     "end": 96.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w09.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w09.png"
    },
    {
     "start": 95.75,
     "end": 100.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w10.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w10.png"
    },
    {
     "start": 99.75,
     "end": 104.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w11.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w11.png"
    },
    {
     "start": 103.75,
     "end": 108.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w12.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w12.png"
    },
    {
     "start": 107.75,
     "end": 112.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w13.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w13.png"
    },
    {
     "start": 111.75,
     "end": 116.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_w14.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_w14.png"
    }
   ],
   "fine": [
    {
     "start": 56.0,
     "end": 59.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f00.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f00.png"
    },
    {
     "start": 58.5,
     "end": 61.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f01.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f01.png"
    },
    {
     "start": 61.0,
     "end": 64.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f02.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f02.png"
    },
    {
     "start": 63.5,
     "end": 66.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f03.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f03.png"
    },
    {
     "start": 66.0,
     "end": 69.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f04.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f04.png"
    },
    {
     "start": 68.5,
     "end": 71.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f05.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f05.png"
    },
    {
     "start": 71.0,
     "end": 74.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f06.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f06.png"
    },
    {
     "start": 73.5,
     "end": 76.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f07.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f07.png"
    },
    {
     "start": 76.0,
     "end": 79.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f08.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f08.png"
    },
    {
     "start": 78.5,
     "end": 81.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f09.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f09.png"
    },
    {
     "start": 81.0,
     "end": 84.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f10.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f10.png"
    },
    {
     "start": 83.5,
     "end": 86.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f11.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f11.png"
    },
    {
     "start": 86.0,
     "end": 89.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f12.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f12.png"
    },
    {
     "start": 88.5,
     "end": 91.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f13.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f13.png"
    },
    {
     "start": 91.0,
     "end": 94.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f14.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f14.png"
    },
    {
     "start": 93.5,
     "end": 96.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f15.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f15.png"
    },
    {
     "start": 96.0,
     "end": 99.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f16.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f16.png"
    },
    {
     "start": 98.5,
     "end": 101.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f17.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f17.png"
    },
    {
     "start": 101.0,
     "end": 104.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f18.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f18.png"
    },
    {
     "start": 103.5,
     "end": 106.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f19.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f19.png"
    },
    {
     "start": 106.0,
     "end": 109.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f20.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f20.png"
    },
    {
     "start": 108.5,
     "end": 111.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f21.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f21.png"
    },
    {
     "start": 111.0,
     "end": 114.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c01_f22.png"
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c01_f22.png"
    }
   ]
  },
  {
   "id": "SR1_c02",
   "rec": "SR1",
-  "start": 112.5,
-  "end": 168.75,
+  "start": 112.51,
+  "end": 168.76,
   "tasks": [
-   "walk_normal 112.5-168.8"
+   "walk_normal 112.5-130.0",
+   "stand 130.1-140.0",
+   "walk_slow 140.1-168.8"
   ],
   "windows": [
    {
-    "start": 112.0,
-    "end": 117.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w00.png"
+    "start": 112.01,
+    "end": 117.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w00.png"
    },
    {
-    "start": 116.0,
-    "end": 121.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w01.png"
+    "start": 116.01,
+    "end": 121.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w01.png"
    },
    {
-    "start": 120.0,
-    "end": 125.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w02.png"
+    "start": 120.01,
+    "end": 125.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w02.png"
    },
    {
-    "start": 124.0,
-    "end": 129.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w03.png"
+    "start": 124.01,
+    "end": 129.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w03.png"
    },
    {
-    "start": 128.0,
-    "end": 133.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w04.png"
+    "start": 128.01,
+    "end": 133.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w04.png"
    },
    {
-    "start": 132.0,
-    "end": 137.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w05.png"
+    "start": 132.01,
+    "end": 137.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w05.png"
    },
    {
-    "start": 136.0,
-    "end": 141.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w06.png"
+    "start": 136.01,
+    "end": 141.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w06.png"
    },
    {
-    "start": 140.0,
-    "end": 145.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w07.png"
+    "start": 140.01,
+    "end": 145.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w07.png"
    },
    {
-    "start": 144.0,
-    "end": 149.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w08.png"
+    "start": 144.01,
+    "end": 149.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w08.png"
    },
    {
-    "start": 148.0,
-    "end": 153.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w09.png"
+    "start": 148.01,
+    "end": 153.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w09.png"
    },
    {
-    "start": 152.0,
-    "end": 157.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w10.png"
+    "start": 152.01,
+    "end": 157.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w10.png"
    },
    {
-    "start": 156.0,
-    "end": 161.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w11.png"
+    "start": 156.01,
+    "end": 161.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w11.png"
    },
    {
-    "start": 160.0,
-    "end": 165.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w12.png"
+    "start": 160.01,
+    "end": 165.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w12.png"
    },
    {
-    "start": 164.0,
-    "end": 169.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w13.png"
+    "start": 164.01,
+    "end": 169.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w13.png"
    },
    {
-    "start": 168.0,
-    "end": 173.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_w14.png"
+    "start": 168.01,
+    "end": 173.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_w14.png"
    }
   ],
   "fine": [
    {
-    "start": 112.25,
-    "end": 115.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f00.png"
+    "start": 112.26,
+    "end": 115.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f00.png"
    },
    {
-    "start": 114.75,
-    "end": 117.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f01.png"
+    "start": 114.76,
+    "end": 117.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f01.png"
    },
    {
-    "start": 117.25,
-    "end": 120.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f02.png"
+    "start": 117.26,
+    "end": 120.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f02.png"
    },
    {
-    "start": 119.75,
-    "end": 122.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f03.png"
+    "start": 119.76,
+    "end": 122.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f03.png"
    },
    {
-    "start": 122.25,
-    "end": 125.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f04.png"
+    "start": 122.26,
+    "end": 125.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f04.png"
    },
    {
-    "start": 124.75,
-    "end": 127.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f05.png"
+    "start": 124.76,
+    "end": 127.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f05.png"
    },
    {
-    "start": 127.25,
-    "end": 130.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f06.png"
+    "start": 127.26,
+    "end": 130.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f06.png"
    },
    {
-    "start": 129.75,
-    "end": 132.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f07.png"
+    "start": 129.76,
+    "end": 132.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f07.png"
    },
    {
-    "start": 132.25,
-    "end": 135.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f08.png"
+    "start": 132.26,
+    "end": 135.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f08.png"
    },
    {
-    "start": 134.75,
-    "end": 137.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f09.png"
+    "start": 134.76,
+    "end": 137.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f09.png"
    },
    {
-    "start": 137.25,
-    "end": 140.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f10.png"
+    "start": 137.26,
+    "end": 140.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f10.png"
    },
    {
-    "start": 139.75,
-    "end": 142.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f11.png"
+    "start": 139.76,
+    "end": 142.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f11.png"
    },
    {
-    "start": 142.25,
-    "end": 145.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f12.png"
+    "start": 142.26,
+    "end": 145.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f12.png"
    },
    {
-    "start": 144.75,
-    "end": 147.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f13.png"
+    "start": 144.76,
+    "end": 147.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f13.png"
    },
    {
-    "start": 147.25,
-    "end": 150.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f14.png"
+    "start": 147.26,
+    "end": 150.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f14.png"
    },
    {
-    "start": 149.75,
-    "end": 152.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f15.png"
+    "start": 149.76,
+    "end": 152.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f15.png"
    },
    {
-    "start": 152.25,
-    "end": 155.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f16.png"
+    "start": 152.26,
+    "end": 155.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f16.png"
    },
    {
-    "start": 154.75,
-    "end": 157.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f17.png"
+    "start": 154.76,
+    "end": 157.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f17.png"
    },
    {
-    "start": 157.25,
-    "end": 160.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f18.png"
+    "start": 157.26,
+    "end": 160.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f18.png"
    },
    {
-    "start": 159.75,
-    "end": 162.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f19.png"
+    "start": 159.76,
+    "end": 162.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f19.png"
    },
    {
-    "start": 162.25,
-    "end": 165.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f20.png"
+    "start": 162.26,
+    "end": 165.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f20.png"
    },
    {
-    "start": 164.75,
-    "end": 167.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f21.png"
+    "start": 164.76,
+    "end": 167.76,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f21.png"
    },
    {
-    "start": 167.25,
-    "end": 170.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c02_f22.png"
+    "start": 167.26,
+    "end": 170.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c02_f22.png"
    }
   ]
  },
  {
   "id": "SR1_c03",
   "rec": "SR1",
-  "start": 168.75,
-  "end": 225.0,
+  "start": 168.76,
+  "end": 225.02,
   "tasks": [
-   "walk_normal 168.8-213.0",
-   "turns 213.0-225.0"
+   "walk_slow 168.8-225.0"
   ],
   "windows": [
    {
-    "start": 168.25,
-    "end": 173.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w00.png"
+    "start": 168.26,
+    "end": 173.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w00.png"
    },
    {
-    "start": 172.25,
-    "end": 177.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w01.png"
+    "start": 172.26,
+    "end": 177.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w01.png"
    },
    {
-    "start": 176.25,
-    "end": 181.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w02.png"
+    "start": 176.26,
+    "end": 181.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w02.png"
    },
    {
-    "start": 180.25,
-    "end": 185.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w03.png"
+    "start": 180.26,
+    "end": 185.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w03.png"
    },
    {
-    "start": 184.25,
-    "end": 189.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w04.png"
+    "start": 184.26,
+    "end": 189.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w04.png"
    },
    {
-    "start": 188.25,
-    "end": 193.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w05.png"
+    "start": 188.26,
+    "end": 193.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w05.png"
    },
    {
-    "start": 192.25,
-    "end": 197.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w06.png"
+    "start": 192.26,
+    "end": 197.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w06.png"
    },
    {
-    "start": 196.25,
-    "end": 201.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w07.png"
+    "start": 196.26,
+    "end": 201.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w07.png"
    },
    {
-    "start": 200.25,
-    "end": 205.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w08.png"
+    "start": 200.26,
+    "end": 205.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w08.png"
    },
    {
-    "start": 204.25,
-    "end": 209.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w09.png"
+    "start": 204.26,
+    "end": 209.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w09.png"
    },
    {
-    "start": 208.25,
-    "end": 213.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w10.png"
+    "start": 208.26,
+    "end": 213.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w10.png"
    },
    {
-    "start": 212.25,
-    "end": 217.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w11.png"
+    "start": 212.26,
+    "end": 217.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w11.png"
    },
    {
-    "start": 216.25,
-    "end": 221.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w12.png"
+    "start": 216.26,
+    "end": 221.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w12.png"
    },
    {
-    "start": 220.25,
-    "end": 225.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w13.png"
+    "start": 220.26,
+    "end": 225.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w13.png"
    },
    {
-    "start": 224.25,
-    "end": 229.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_w14.png"
+    "start": 224.26,
+    "end": 229.26,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_w14.png"
    }
   ],
   "fine": [
    {
-    "start": 168.5,
-    "end": 171.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f00.png"
+    "start": 168.51,
+    "end": 171.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f00.png"
    },
    {
-    "start": 171.0,
-    "end": 174.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f01.png"
+    "start": 171.01,
+    "end": 174.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f01.png"
    },
    {
-    "start": 173.5,
-    "end": 176.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f02.png"
+    "start": 173.51,
+    "end": 176.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f02.png"
    },
    {
-    "start": 176.0,
-    "end": 179.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f03.png"
+    "start": 176.01,
+    "end": 179.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f03.png"
    },
    {
-    "start": 178.5,
-    "end": 181.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f04.png"
+    "start": 178.51,
+    "end": 181.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f04.png"
    },
    {
-    "start": 181.0,
-    "end": 184.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f05.png"
+    "start": 181.01,
+    "end": 184.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f05.png"
    },
    {
-    "start": 183.5,
-    "end": 186.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f06.png"
+    "start": 183.51,
+    "end": 186.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f06.png"
    },
    {
-    "start": 186.0,
-    "end": 189.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f07.png"
+    "start": 186.01,
+    "end": 189.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f07.png"
    },
    {
-    "start": 188.5,
-    "end": 191.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f08.png"
+    "start": 188.51,
+    "end": 191.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f08.png"
    },
    {
-    "start": 191.0,
-    "end": 194.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f09.png"
+    "start": 191.01,
+    "end": 194.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f09.png"
    },
    {
-    "start": 193.5,
-    "end": 196.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f10.png"
+    "start": 193.51,
+    "end": 196.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f10.png"
    },
    {
-    "start": 196.0,
-    "end": 199.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f11.png"
+    "start": 196.01,
+    "end": 199.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f11.png"
    },
    {
-    "start": 198.5,
-    "end": 201.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f12.png"
+    "start": 198.51,
+    "end": 201.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f12.png"
    },
    {
-    "start": 201.0,
-    "end": 204.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f13.png"
+    "start": 201.01,
+    "end": 204.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f13.png"
    },
    {
-    "start": 203.5,
-    "end": 206.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f14.png"
+    "start": 203.51,
+    "end": 206.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f14.png"
    },
    {
-    "start": 206.0,
-    "end": 209.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f15.png"
+    "start": 206.01,
+    "end": 209.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f15.png"
    },
    {
-    "start": 208.5,
-    "end": 211.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f16.png"
+    "start": 208.51,
+    "end": 211.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f16.png"
    },
    {
-    "start": 211.0,
-    "end": 214.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f17.png"
+    "start": 211.01,
+    "end": 214.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f17.png"
    },
    {
-    "start": 213.5,
-    "end": 216.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f18.png"
+    "start": 213.51,
+    "end": 216.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f18.png"
    },
    {
-    "start": 216.0,
-    "end": 219.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f19.png"
+    "start": 216.01,
+    "end": 219.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f19.png"
    },
    {
-    "start": 218.5,
-    "end": 221.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f20.png"
+    "start": 218.51,
+    "end": 221.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f20.png"
    },
    {
-    "start": 221.0,
-    "end": 224.0,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f21.png"
+    "start": 221.01,
+    "end": 224.01,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f21.png"
    },
    {
-    "start": 223.5,
-    "end": 226.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c03_f22.png"
+    "start": 223.51,
+    "end": 226.51,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c03_f22.png"
    }
   ]
  },
  {
   "id": "SR1_c04",
   "rec": "SR1",
-  "start": 225.0,
-  "end": 281.24,
+  "start": 225.02,
+  "end": 281.27,
   "tasks": [
-   "turns 225.0-269.0",
-   "walk_fast 269.0-281.2"
+   "walk_slow 225.0-230.0",
+   "walk_fast 230.1-281.3"
   ],
   "windows": [
    {
-    "start": 224.5,
-    "end": 229.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w00.png"
+    "start": 224.52,
+    "end": 229.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w00.png"
    },
    {
-    "start": 228.5,
-    "end": 233.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w01.png"
+    "start": 228.52,
+    "end": 233.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w01.png"
    },
    {
-    "start": 232.5,
-    "end": 237.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w02.png"
+    "start": 232.52,
+    "end": 237.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w02.png"
    },
    {
-    "start": 236.5,
-    "end": 241.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w03.png"
+    "start": 236.52,
+    "end": 241.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w03.png"
    },
    {
-    "start": 240.5,
-    "end": 245.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w04.png"
+    "start": 240.52,
+    "end": 245.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w04.png"
    },
    {
-    "start": 244.5,
-    "end": 249.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w05.png"
+    "start": 244.52,
+    "end": 249.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w05.png"
    },
    {
-    "start": 248.5,
-    "end": 253.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w06.png"
+    "start": 248.52,
+    "end": 253.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w06.png"
    },
    {
-    "start": 252.5,
-    "end": 257.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w07.png"
+    "start": 252.52,
+    "end": 257.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w07.png"
    },
    {
-    "start": 256.5,
-    "end": 261.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w08.png"
+    "start": 256.52,
+    "end": 261.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w08.png"
    },
    {
-    "start": 260.5,
-    "end": 265.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w09.png"
+    "start": 260.52,
+    "end": 265.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w09.png"
    },
    {
-    "start": 264.5,
-    "end": 269.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w10.png"
+    "start": 264.52,
+    "end": 269.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w10.png"
    },
    {
-    "start": 268.5,
-    "end": 273.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w11.png"
+    "start": 268.52,
+    "end": 273.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w11.png"
    },
    {
-    "start": 272.5,
-    "end": 277.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w12.png"
+    "start": 272.52,
+    "end": 277.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w12.png"
    },
    {
-    "start": 276.5,
-    "end": 281.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w13.png"
+    "start": 276.52,
+    "end": 281.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w13.png"
    },
    {
-    "start": 280.5,
-    "end": 285.5,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_w14.png"
+    "start": 280.52,
+    "end": 285.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_w14.png"
    }
   ],
   "fine": [
    {
-    "start": 224.75,
-    "end": 227.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f00.png"
+    "start": 224.77,
+    "end": 227.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f00.png"
    },
    {
-    "start": 227.25,
-    "end": 230.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f01.png"
+    "start": 227.27,
+    "end": 230.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f01.png"
    },
    {
-    "start": 229.75,
-    "end": 232.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f02.png"
+    "start": 229.77,
+    "end": 232.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f02.png"
    },
    {
-    "start": 232.25,
-    "end": 235.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f03.png"
+    "start": 232.27,
+    "end": 235.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f03.png"
    },
    {
-    "start": 234.75,
-    "end": 237.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f04.png"
+    "start": 234.77,
+    "end": 237.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f04.png"
    },
    {
-    "start": 237.25,
-    "end": 240.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f05.png"
+    "start": 237.27,
+    "end": 240.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f05.png"
    },
    {
-    "start": 239.75,
-    "end": 242.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f06.png"
+    "start": 239.77,
+    "end": 242.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f06.png"
    },
    {
-    "start": 242.25,
-    "end": 245.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f07.png"
+    "start": 242.27,
+    "end": 245.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f07.png"
    },
    {
-    "start": 244.75,
-    "end": 247.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f08.png"
+    "start": 244.77,
+    "end": 247.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f08.png"
    },
    {
-    "start": 247.25,
-    "end": 250.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f09.png"
+    "start": 247.27,
+    "end": 250.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f09.png"
    },
    {
-    "start": 249.75,
-    "end": 252.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f10.png"
+    "start": 249.77,
+    "end": 252.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f10.png"
    },
    {
-    "start": 252.25,
-    "end": 255.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f11.png"
+    "start": 252.27,
+    "end": 255.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f11.png"
    },
    {
-    "start": 254.75,
-    "end": 257.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f12.png"
+    "start": 254.77,
+    "end": 257.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f12.png"
    },
    {
-    "start": 257.25,
-    "end": 260.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f13.png"
+    "start": 257.27,
+    "end": 260.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f13.png"
    },
    {
-    "start": 259.75,
-    "end": 262.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f14.png"
+    "start": 259.77,
+    "end": 262.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f14.png"
    },
    {
-    "start": 262.25,
-    "end": 265.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f15.png"
+    "start": 262.27,
+    "end": 265.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f15.png"
    },
    {
-    "start": 264.75,
-    "end": 267.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f16.png"
+    "start": 264.77,
+    "end": 267.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f16.png"
    },
    {
-    "start": 267.25,
-    "end": 270.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f17.png"
+    "start": 267.27,
+    "end": 270.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f17.png"
    },
    {
-    "start": 269.75,
-    "end": 272.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f18.png"
+    "start": 269.77,
+    "end": 272.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f18.png"
    },
    {
-    "start": 272.25,
-    "end": 275.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f19.png"
+    "start": 272.27,
+    "end": 275.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f19.png"
    },
    {
-    "start": 274.75,
-    "end": 277.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f20.png"
+    "start": 274.77,
+    "end": 277.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f20.png"
    },
    {
-    "start": 277.25,
-    "end": 280.25,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f21.png"
+    "start": 277.27,
+    "end": 280.27,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f21.png"
    },
    {
-    "start": 279.75,
-    "end": 282.75,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c04_f22.png"
+    "start": 279.77,
+    "end": 282.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c04_f22.png"
    }
   ]
  },
  {
   "id": "SR1_c05",
   "rec": "SR1",
-  "start": 281.24,
-  "end": 337.49,
+  "start": 281.27,
+  "end": 337.53,
   "tasks": [
-   "walk_fast 281.2-337.5"
+   "walk_fast 281.3-320.0",
+   "turns 320.0-337.5"
   ],
   "windows": [
    {
-    "start": 280.74,
-    "end": 285.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w00.png"
+    "start": 280.77,
+    "end": 285.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w00.png"
    },
    {
-    "start": 284.74,
-    "end": 289.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w01.png"
+    "start": 284.77,
+    "end": 289.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w01.png"
    },
    {
-    "start": 288.74,
-    "end": 293.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w02.png"
+    "start": 288.77,
+    "end": 293.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w02.png"
    },
    {
-    "start": 292.74,
-    "end": 297.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w03.png"
+    "start": 292.77,
+    "end": 297.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w03.png"
    },
    {
-    "start": 296.74,
-    "end": 301.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w04.png"
+    "start": 296.77,
+    "end": 301.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w04.png"
    },
    {
-    "start": 300.74,
-    "end": 305.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w05.png"
+    "start": 300.77,
+    "end": 305.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w05.png"
    },
    {
-    "start": 304.74,
-    "end": 309.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w06.png"
+    "start": 304.77,
+    "end": 309.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w06.png"
    },
    {
-    "start": 308.74,
-    "end": 313.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w07.png"
+    "start": 308.77,
+    "end": 313.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w07.png"
    },
    {
-    "start": 312.74,
-    "end": 317.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w08.png"
+    "start": 312.77,
+    "end": 317.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w08.png"
    },
    {
-    "start": 316.74,
-    "end": 321.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w09.png"
+    "start": 316.77,
+    "end": 321.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w09.png"
    },
    {
-    "start": 320.74,
-    "end": 325.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w10.png"
+    "start": 320.77,
+    "end": 325.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w10.png"
    },
    {
-    "start": 324.74,
-    "end": 329.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w11.png"
+    "start": 324.77,
+    "end": 329.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w11.png"
    },
    {
-    "start": 328.74,
-    "end": 333.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w12.png"
+    "start": 328.77,
+    "end": 333.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w12.png"
    },
    {
-    "start": 332.74,
-    "end": 337.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w13.png"
+    "start": 332.77,
+    "end": 337.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w13.png"
    },
    {
-    "start": 336.74,
-    "end": 341.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_w14.png"
+    "start": 336.77,
+    "end": 341.77,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_w14.png"
    }
   ],
   "fine": [
    {
-    "start": 280.99,
-    "end": 283.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f00.png"
+    "start": 281.02,
+    "end": 284.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f00.png"
    },
    {
-    "start": 283.49,
-    "end": 286.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f01.png"
+    "start": 283.52,
+    "end": 286.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f01.png"
    },
    {
-    "start": 285.99,
-    "end": 288.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f02.png"
+    "start": 286.02,
+    "end": 289.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f02.png"
    },
    {
-    "start": 288.49,
-    "end": 291.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f03.png"
+    "start": 288.52,
+    "end": 291.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f03.png"
    },
    {
-    "start": 290.99,
-    "end": 293.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f04.png"
+    "start": 291.02,
+    "end": 294.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f04.png"
    },
    {
-    "start": 293.49,
-    "end": 296.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f05.png"
+    "start": 293.52,
+    "end": 296.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f05.png"
    },
    {
-    "start": 295.99,
-    "end": 298.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f06.png"
+    "start": 296.02,
+    "end": 299.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f06.png"
    },
    {
-    "start": 298.49,
-    "end": 301.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f07.png"
+    "start": 298.52,
+    "end": 301.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f07.png"
    },
    {
-    "start": 300.99,
-    "end": 303.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f08.png"
+    "start": 301.02,
+    "end": 304.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f08.png"
    },
    {
-    "start": 303.49,
-    "end": 306.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f09.png"
+    "start": 303.52,
+    "end": 306.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f09.png"
    },
    {
-    "start": 305.99,
-    "end": 308.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f10.png"
+    "start": 306.02,
+    "end": 309.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f10.png"
    },
    {
-    "start": 308.49,
-    "end": 311.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f11.png"
+    "start": 308.52,
+    "end": 311.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f11.png"
    },
    {
-    "start": 310.99,
-    "end": 313.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f12.png"
+    "start": 311.02,
+    "end": 314.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f12.png"
    },
    {
-    "start": 313.49,
-    "end": 316.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f13.png"
+    "start": 313.52,
+    "end": 316.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f13.png"
    },
    {
-    "start": 315.99,
-    "end": 318.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f14.png"
+    "start": 316.02,
+    "end": 319.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f14.png"
    },
    {
-    "start": 318.49,
-    "end": 321.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f15.png"
+    "start": 318.52,
+    "end": 321.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f15.png"
    },
    {
-    "start": 320.99,
-    "end": 323.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f16.png"
+    "start": 321.02,
+    "end": 324.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f16.png"
    },
    {
-    "start": 323.49,
-    "end": 326.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f17.png"
+    "start": 323.52,
+    "end": 326.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f17.png"
    },
    {
-    "start": 325.99,
-    "end": 328.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f18.png"
+    "start": 326.02,
+    "end": 329.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f18.png"
    },
    {
-    "start": 328.49,
-    "end": 331.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f19.png"
+    "start": 328.52,
+    "end": 331.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f19.png"
    },
    {
-    "start": 330.99,
-    "end": 333.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f20.png"
+    "start": 331.02,
+    "end": 334.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f20.png"
    },
    {
-    "start": 333.49,
-    "end": 336.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f21.png"
+    "start": 333.52,
+    "end": 336.52,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f21.png"
    },
    {
-    "start": 335.99,
-    "end": 338.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c05_f22.png"
+    "start": 336.02,
+    "end": 339.02,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c05_f22.png"
    }
   ]
  },
  {
   "id": "SR1_c06",
   "rec": "SR1",
-  "start": 337.49,
-  "end": 393.74,
+  "start": 337.53,
+  "end": 393.78,
   "tasks": [
-   "walk_fast 337.5-341.0",
-   "stop_go 341.0-389.0",
-   "walk_normal 389.0-393.7"
+   "turns 337.5-380.0",
+   "stop_go 380.0-393.8"
   ],
   "windows": [
    {
-    "start": 336.99,
-    "end": 341.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w00.png"
+    "start": 337.03,
+    "end": 342.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w00.png"
    },
    {
-    "start": 340.99,
-    "end": 345.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w01.png"
+    "start": 341.03,
+    "end": 346.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w01.png"
    },
    {
-    "start": 344.99,
-    "end": 349.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w02.png"
+    "start": 345.03,
+    "end": 350.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w02.png"
    },
    {
-    "start": 348.99,
-    "end": 353.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w03.png"
+    "start": 349.03,
+    "end": 354.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w03.png"
    },
    {
-    "start": 352.99,
-    "end": 357.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w04.png"
+    "start": 353.03,
+    "end": 358.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w04.png"
    },
    {
-    "start": 356.99,
-    "end": 361.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w05.png"
+    "start": 357.03,
+    "end": 362.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w05.png"
    },
    {
-    "start": 360.99,
-    "end": 365.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w06.png"
+    "start": 361.03,
+    "end": 366.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w06.png"
    },
    {
-    "start": 364.99,
-    "end": 369.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w07.png"
+    "start": 365.03,
+    "end": 370.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w07.png"
    },
    {
-    "start": 368.99,
-    "end": 373.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w08.png"
+    "start": 369.03,
+    "end": 374.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w08.png"
    },
    {
-    "start": 372.99,
-    "end": 377.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w09.png"
+    "start": 373.03,
+    "end": 378.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w09.png"
    },
    {
-    "start": 376.99,
-    "end": 381.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w10.png"
+    "start": 377.03,
+    "end": 382.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w10.png"
    },
    {
-    "start": 380.99,
-    "end": 385.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w11.png"
+    "start": 381.03,
+    "end": 386.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w11.png"
    },
    {
-    "start": 384.99,
-    "end": 389.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w12.png"
+    "start": 385.03,
+    "end": 390.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w12.png"
    },
    {
-    "start": 388.99,
-    "end": 393.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w13.png"
+    "start": 389.03,
+    "end": 394.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w13.png"
    },
    {
-    "start": 392.99,
-    "end": 397.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_w14.png"
+    "start": 393.03,
+    "end": 398.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_w14.png"
    }
   ],
   "fine": [
    {
-    "start": 337.24,
-    "end": 340.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f00.png"
+    "start": 337.28,
+    "end": 340.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f00.png"
    },
    {
-    "start": 339.74,
-    "end": 342.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f01.png"
+    "start": 339.78,
+    "end": 342.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f01.png"
    },
    {
-    "start": 342.24,
-    "end": 345.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f02.png"
+    "start": 342.28,
+    "end": 345.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f02.png"
    },
    {
-    "start": 344.74,
-    "end": 347.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f03.png"
+    "start": 344.78,
+    "end": 347.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f03.png"
    },
    {
-    "start": 347.24,
-    "end": 350.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f04.png"
+    "start": 347.28,
+    "end": 350.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f04.png"
    },
    {
-    "start": 349.74,
-    "end": 352.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f05.png"
+    "start": 349.78,
+    "end": 352.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f05.png"
    },
    {
-    "start": 352.24,
-    "end": 355.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f06.png"
+    "start": 352.28,
+    "end": 355.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f06.png"
    },
    {
-    "start": 354.74,
-    "end": 357.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f07.png"
+    "start": 354.78,
+    "end": 357.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f07.png"
    },
    {
-    "start": 357.24,
-    "end": 360.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f08.png"
+    "start": 357.28,
+    "end": 360.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f08.png"
    },
    {
-    "start": 359.74,
-    "end": 362.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f09.png"
+    "start": 359.78,
+    "end": 362.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f09.png"
    },
    {
-    "start": 362.24,
-    "end": 365.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f10.png"
+    "start": 362.28,
+    "end": 365.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f10.png"
    },
    {
-    "start": 364.74,
-    "end": 367.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f11.png"
+    "start": 364.78,
+    "end": 367.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f11.png"
    },
    {
-    "start": 367.24,
-    "end": 370.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f12.png"
+    "start": 367.28,
+    "end": 370.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f12.png"
    },
    {
-    "start": 369.74,
-    "end": 372.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f13.png"
+    "start": 369.78,
+    "end": 372.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f13.png"
    },
    {
-    "start": 372.24,
-    "end": 375.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f14.png"
+    "start": 372.28,
+    "end": 375.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f14.png"
    },
    {
-    "start": 374.74,
-    "end": 377.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f15.png"
+    "start": 374.78,
+    "end": 377.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f15.png"
    },
    {
-    "start": 377.24,
-    "end": 380.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f16.png"
+    "start": 377.28,
+    "end": 380.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f16.png"
    },
    {
-    "start": 379.74,
-    "end": 382.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f17.png"
+    "start": 379.78,
+    "end": 382.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f17.png"
    },
    {
-    "start": 382.24,
-    "end": 385.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f18.png"
+    "start": 382.28,
+    "end": 385.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f18.png"
    },
    {
-    "start": 384.74,
-    "end": 387.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f19.png"
+    "start": 384.78,
+    "end": 387.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f19.png"
    },
    {
-    "start": 387.24,
-    "end": 390.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f20.png"
+    "start": 387.28,
+    "end": 390.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f20.png"
    },
    {
-    "start": 389.74,
-    "end": 392.74,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f21.png"
+    "start": 389.78,
+    "end": 392.78,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f21.png"
    },
    {
-    "start": 392.24,
-    "end": 395.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c06_f22.png"
+    "start": 392.28,
+    "end": 395.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c06_f22.png"
    }
   ]
  },
  {
   "id": "SR1_c07",
   "rec": "SR1",
-  "start": 393.74,
-  "end": 450.0,
+  "start": 393.78,
+  "end": 450.05,
   "tasks": [
-   "walk_normal 393.7-425.0",
-   "stand 425.0-450.0"
+   "stop_go 393.8-440.0",
+   "stand 440.0-450.0"
   ],
   "windows": [
    {
-    "start": 393.24,
-    "end": 398.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w00.png"
+    "start": 393.28,
+    "end": 398.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w00.png"
    },
    {
-    "start": 397.24,
-    "end": 402.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w01.png"
+    "start": 397.28,
+    "end": 402.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w01.png"
    },
    {
-    "start": 401.24,
-    "end": 406.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w02.png"
+    "start": 401.28,
+    "end": 406.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w02.png"
    },
    {
-    "start": 405.24,
-    "end": 410.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w03.png"
+    "start": 405.28,
+    "end": 410.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w03.png"
    },
    {
-    "start": 409.24,
-    "end": 414.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w04.png"
+    "start": 409.28,
+    "end": 414.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w04.png"
    },
    {
-    "start": 413.24,
-    "end": 418.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w05.png"
+    "start": 413.28,
+    "end": 418.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w05.png"
    },
    {
-    "start": 417.24,
-    "end": 422.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w06.png"
+    "start": 417.28,
+    "end": 422.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w06.png"
    },
    {
-    "start": 421.24,
-    "end": 426.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w07.png"
+    "start": 421.28,
+    "end": 426.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w07.png"
    },
    {
-    "start": 425.24,
-    "end": 430.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w08.png"
+    "start": 425.28,
+    "end": 430.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w08.png"
    },
    {
-    "start": 429.24,
-    "end": 434.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w09.png"
+    "start": 429.28,
+    "end": 434.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w09.png"
    },
    {
-    "start": 433.24,
-    "end": 438.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w10.png"
+    "start": 433.28,
+    "end": 438.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w10.png"
    },
    {
-    "start": 437.24,
-    "end": 442.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w11.png"
+    "start": 437.28,
+    "end": 442.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w11.png"
    },
    {
-    "start": 441.24,
-    "end": 446.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w12.png"
+    "start": 441.28,
+    "end": 446.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w12.png"
    },
    {
-    "start": 445.24,
-    "end": 450.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w13.png"
+    "start": 445.28,
+    "end": 450.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w13.png"
    },
    {
-    "start": 449.24,
-    "end": 454.24,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_w14.png"
+    "start": 449.28,
+    "end": 454.28,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_w14.png"
    }
   ],
   "fine": [
    {
-    "start": 393.49,
-    "end": 396.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f00.png"
+    "start": 393.53,
+    "end": 396.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f00.png"
    },
    {
-    "start": 395.99,
-    "end": 398.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f01.png"
+    "start": 396.03,
+    "end": 399.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f01.png"
    },
    {
-    "start": 398.49,
-    "end": 401.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f02.png"
+    "start": 398.53,
+    "end": 401.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f02.png"
    },
    {
-    "start": 400.99,
-    "end": 403.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f03.png"
+    "start": 401.03,
+    "end": 404.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f03.png"
    },
    {
-    "start": 403.49,
-    "end": 406.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f04.png"
+    "start": 403.53,
+    "end": 406.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f04.png"
    },
    {
-    "start": 405.99,
-    "end": 408.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f05.png"
+    "start": 406.03,
+    "end": 409.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f05.png"
    },
    {
-    "start": 408.49,
-    "end": 411.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f06.png"
+    "start": 408.53,
+    "end": 411.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f06.png"
    },
    {
-    "start": 410.99,
-    "end": 413.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f07.png"
+    "start": 411.03,
+    "end": 414.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f07.png"
    },
    {
-    "start": 413.49,
-    "end": 416.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f08.png"
+    "start": 413.53,
+    "end": 416.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f08.png"
    },
    {
-    "start": 415.99,
-    "end": 418.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f09.png"
+    "start": 416.03,
+    "end": 419.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f09.png"
    },
    {
-    "start": 418.49,
-    "end": 421.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f10.png"
+    "start": 418.53,
+    "end": 421.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f10.png"
    },
    {
-    "start": 420.99,
-    "end": 423.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f11.png"
+    "start": 421.03,
+    "end": 424.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f11.png"
    },
    {
-    "start": 423.49,
-    "end": 426.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f12.png"
+    "start": 423.53,
+    "end": 426.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f12.png"
    },
    {
-    "start": 425.99,
-    "end": 428.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f13.png"
+    "start": 426.03,
+    "end": 429.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f13.png"
    },
    {
-    "start": 428.49,
-    "end": 431.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f14.png"
+    "start": 428.53,
+    "end": 431.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f14.png"
    },
    {
-    "start": 430.99,
-    "end": 433.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f15.png"
+    "start": 431.03,
+    "end": 434.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f15.png"
    },
    {
-    "start": 433.49,
-    "end": 436.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f16.png"
+    "start": 433.53,
+    "end": 436.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f16.png"
    },
    {
-    "start": 435.99,
-    "end": 438.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f17.png"
+    "start": 436.03,
+    "end": 439.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f17.png"
    },
    {
-    "start": 438.49,
-    "end": 441.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f18.png"
+    "start": 438.53,
+    "end": 441.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f18.png"
    },
    {
-    "start": 440.99,
-    "end": 443.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f19.png"
+    "start": 441.03,
+    "end": 444.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f19.png"
    },
    {
-    "start": 443.49,
-    "end": 446.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f20.png"
+    "start": 443.53,
+    "end": 446.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f20.png"
    },
    {
-    "start": 445.99,
-    "end": 448.99,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f21.png"
+    "start": 446.03,
+    "end": 449.03,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f21.png"
    },
    {
-    "start": 448.49,
-    "end": 451.49,
-    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/0112aea8-f666-4a2b-9534-b39f8b3c4350/scratchpad/annot_img/SR1_c07_f22.png"
+    "start": 448.53,
+    "end": 451.53,
+    "png": "/private/tmp/claude-501/-Users-yousef-aljazzazi/d539a1e5-553d-4101-9668-ff4ea3f80334/scratchpad/annot_img_sr1/SR1_c07_f22.png"
    }
   ]
  }

@@ -1,94 +1,603 @@
-{"rec": "SR1", "start": 168.75, "end": 225, "annotator": "A", "reviewer": "R",
+{
+ "rec": "SR1",
+ "start": 168.76,
+ "end": 225.02,
+ "annotator": "A",
+ "reviewer": "R",
  "events": [
-  {"t": 168.90, "type": "HS"},
-  {"t": 169.34, "type": "PO", "conf": "unsure"}, {"t": 169.72, "type": "TO"}, {"t": 169.97, "type": "MS"},
-  {"t": 170.07, "type": "HS", "conf": "unsure"},
-  {"t": 170.50, "type": "PO", "conf": "unsure"}, {"t": 170.78, "type": "TO", "conf": "unsure"}, {"t": 171.11, "type": "MS"},
-  {"t": 171.30, "type": "HS"},
-  {"t": 171.68, "type": "PO", "conf": "unsure"}, {"t": 171.99, "type": "TO"}, {"t": 172.22, "type": "MS"},
-  {"t": 172.50, "type": "HS"},
-  {"t": 172.76, "type": "PO", "conf": "unsure"}, {"t": 173.17, "type": "TO"}, {"t": 173.35, "type": "MS"},
-  {"t": 173.64, "type": "HS"},
-  {"t": 174.27, "type": "PO", "conf": "unsure"}, {"t": 174.40, "type": "TO"}, {"t": 174.69, "type": "MS"},
-  {"t": 174.87, "type": "HS"},
-  {"t": 175.17, "type": "PO"}, {"t": 175.51, "type": "TO"}, {"t": 175.78, "type": "MS"},
-  {"t": 175.97, "type": "HS"},
-  {"t": 176.35, "type": "PO", "conf": "unsure"}, {"t": 176.62, "type": "TO"}, {"t": 176.81, "type": "MS"},
-  {"t": 176.92, "type": "HS"},
-  {"t": 177.96, "type": "MS"},
-  {"t": 178.16, "type": "HS"},
-  {"t": 178.57, "type": "PO"}, {"t": 178.79, "type": "TO"}, {"t": 179.05, "type": "MS"},
-  {"t": 179.22, "type": "HS"},
-  {"t": 179.61, "type": "PO"}, {"t": 179.92, "type": "TO"}, {"t": 180.22, "type": "MS"},
-  {"t": 180.36, "type": "HS"},
-  {"t": 181.09, "type": "TO"}, {"t": 181.34, "type": "MS"},
-  {"t": 181.46, "type": "HS", "conf": "unsure"},
-  {"t": 182.01, "type": "PO", "conf": "unsure"}, {"t": 182.22, "type": "TO", "conf": "unsure"}, {"t": 182.71, "type": "MS", "conf": "unsure"},
-  {"t": 182.79, "type": "HS"},
-  {"t": 183.20, "type": "PO"}, {"t": 183.50, "type": "TO"}, {"t": 183.76, "type": "MS"},
-  {"t": 183.94, "type": "HS"},
-  {"t": 184.31, "type": "PO", "conf": "unsure"}, {"t": 184.65, "type": "TO"}, {"t": 184.87, "type": "MS"},
-  {"t": 185.06, "type": "HS"},
-  {"t": 185.49, "type": "PO"}, {"t": 185.72, "type": "TO"}, {"t": 185.90, "type": "MS"},
-  {"t": 186.10, "type": "HS"},
-  {"t": 186.51, "type": "PO"}, {"t": 186.82, "type": "TO"}, {"t": 187.07, "type": "MS"},
-  {"t": 187.19, "type": "HS"},
-  {"t": 187.51, "type": "PO"}, {"t": 187.80, "type": "TO"}, {"t": 188.00, "type": "MS"},
-  {"t": 188.20, "type": "HS"},
-  {"t": 188.64, "type": "PO"}, {"t": 188.90, "type": "TO"}, {"t": 189.13, "type": "MS"},
-  {"t": 189.28, "type": "HS", "conf": "unsure"},
-  {"t": 189.99, "type": "TO"}, {"t": 190.22, "type": "MS"},
-  {"t": 190.42, "type": "HS"},
-  {"t": 190.81, "type": "PO"}, {"t": 191.14, "type": "TO"}, {"t": 191.39, "type": "MS"},
-  {"t": 191.54, "type": "HS"},
-  {"t": 191.93, "type": "PO", "conf": "unsure"}, {"t": 192.25, "type": "TO", "conf": "unsure"}, {"t": 192.43, "type": "MS"},
-  {"t": 192.60, "type": "HS", "conf": "unsure"},
-  {"t": 193.99, "type": "PO", "conf": "unsure"}, {"t": 194.47, "type": "TO"}, {"t": 194.65, "type": "MS"},
-  {"t": 194.74, "type": "HS"},
-  {"t": 195.11, "type": "PO"}, {"t": 195.50, "type": "TO"}, {"t": 195.79, "type": "MS"},
-  {"t": 195.93, "type": "HS"},
-  {"t": 196.42, "type": "PO", "conf": "unsure"}, {"t": 196.77, "type": "TO"}, {"t": 197.00, "type": "MS", "conf": "unsure"},
-  {"t": 197.23, "type": "HS"},
-  {"t": 198.66, "type": "PO", "conf": "unsure"}, {"t": 199.17, "type": "TO"}, {"t": 199.44, "type": "MS"},
-  {"t": 199.57, "type": "HS"},
-  {"t": 199.91, "type": "PO"}, {"t": 200.21, "type": "TO"},
-  {"t": 200.68, "type": "HS"},
-  {"t": 201.06, "type": "PO", "conf": "unsure"}, {"t": 201.36, "type": "TO"}, {"t": 201.65, "type": "MS"},
-  {"t": 201.84, "type": "HS"},
-  {"t": 202.24, "type": "PO"}, {"t": 202.54, "type": "TO"}, {"t": 202.79, "type": "MS"},
-  {"t": 202.97, "type": "HS"},
-  {"t": 203.35, "type": "PO"}, {"t": 203.57, "type": "TO"}, {"t": 203.87, "type": "MS"},
-  {"t": 204.06, "type": "HS"},
-  {"t": 204.42, "type": "PO"}, {"t": 204.80, "type": "TO"}, {"t": 205.09, "type": "MS"},
-  {"t": 205.31, "type": "HS"},
-  {"t": 206.84, "type": "PO", "conf": "unsure"}, {"t": 207.37, "type": "TO"}, {"t": 207.68, "type": "MS"},
-  {"t": 207.84, "type": "HS"},
-  {"t": 208.16, "type": "PO"}, {"t": 208.57, "type": "TO"}, {"t": 208.87, "type": "MS"},
-  {"t": 209.07, "type": "HS"},
-  {"t": 209.39, "type": "PO"}, {"t": 209.80, "type": "TO"},
-  {"t": 211.95, "type": "PO", "conf": "unsure"}, {"t": 212.39, "type": "TO", "conf": "unsure"}, {"t": 212.62, "type": "MS"},
-  {"t": 212.85, "type": "HS"},
-  {"t": 212.98, "type": "PO", "conf": "unsure"}, {"t": 213.18, "type": "TO"}, {"t": 213.53, "type": "MS"},
-  {"t": 213.65, "type": "HS", "conf": "unsure"},
-  {"t": 214.04, "type": "PO", "conf": "unsure"}, {"t": 214.54, "type": "MS"},
-  {"t": 214.69, "type": "HS", "conf": "unsure"},
-  {"t": 215.29, "type": "PO", "conf": "unsure"}, {"t": 215.53, "type": "TO"}, {"t": 215.89, "type": "MS"},
-  {"t": 216.04, "type": "HS", "conf": "unsure"},
-  {"t": 216.43, "type": "PO", "conf": "unsure"}, {"t": 216.73, "type": "TO"}, {"t": 217.07, "type": "MS"},
-  {"t": 217.23, "type": "HS"},
-  {"t": 217.70, "type": "PO"}, {"t": 217.98, "type": "TO"}, {"t": 218.23, "type": "MS"},
-  {"t": 218.43, "type": "HS", "conf": "unsure"},
-  {"t": 218.86, "type": "PO", "conf": "unsure"}, {"t": 219.02, "type": "TO"}, {"t": 219.25, "type": "MS"},
-  {"t": 219.46, "type": "HS", "conf": "unsure"},
-  {"t": 220.07, "type": "PO", "conf": "unsure"}, {"t": 220.24, "type": "TO"}, {"t": 220.51, "type": "MS"},
-  {"t": 220.66, "type": "HS"},
-  {"t": 221.15, "type": "PO"}, {"t": 221.45, "type": "TO"}, {"t": 221.79, "type": "MS"},
-  {"t": 221.90, "type": "HS"},
-  {"t": 222.69, "type": "TO"}, {"t": 223.03, "type": "MS"},
-  {"t": 223.10, "type": "HS"},
-  {"t": 223.73, "type": "PO", "conf": "unsure"}, {"t": 223.96, "type": "TO"}, {"t": 224.25, "type": "MS"},
-  {"t": 224.44, "type": "HS"},
-  {"t": 224.96, "type": "PO", "conf": "unsure"}
+  {
+   "t": 169.01,
+   "type": "HS"
+  },
+  {
+   "t": 169.64,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 170.04,
+   "type": "TO"
+  },
+  {
+   "t": 170.79,
+   "type": "HS"
+  },
+  {
+   "t": 171.44,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 171.76,
+   "type": "TO"
+  },
+  {
+   "t": 172.11,
+   "type": "MS"
+  },
+  {
+   "t": 172.46,
+   "type": "HS"
+  },
+  {
+   "t": 173.09,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 173.53,
+   "type": "TO"
+  },
+  {
+   "t": 173.82,
+   "type": "MS"
+  },
+  {
+   "t": 174.19,
+   "type": "HS"
+  },
+  {
+   "t": 174.86,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 175.24,
+   "type": "TO"
+  },
+  {
+   "t": 175.55,
+   "type": "MS"
+  },
+  {
+   "t": 175.9,
+   "type": "HS"
+  },
+  {
+   "t": 176.66,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 177.0,
+   "type": "TO"
+  },
+  {
+   "t": 177.3,
+   "type": "MS"
+  },
+  {
+   "t": 177.68,
+   "type": "HS"
+  },
+  {
+   "t": 178.48,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 178.77,
+   "type": "TO"
+  },
+  {
+   "t": 179.04,
+   "type": "MS"
+  },
+  {
+   "t": 179.48,
+   "type": "HS"
+  },
+  {
+   "t": 180.05,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 180.5,
+   "type": "TO"
+  },
+  {
+   "t": 180.79,
+   "type": "MS"
+  },
+  {
+   "t": 181.2,
+   "type": "HS"
+  },
+  {
+   "t": 181.9,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 182.24,
+   "type": "TO"
+  },
+  {
+   "t": 182.55,
+   "type": "MS"
+  },
+  {
+   "t": 183.06,
+   "type": "HS"
+  },
+  {
+   "t": 183.62,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 184.04,
+   "type": "TO"
+  },
+  {
+   "t": 184.43,
+   "type": "MS"
+  },
+  {
+   "t": 184.8,
+   "type": "HS"
+  },
+  {
+   "t": 185.33,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 185.89,
+   "type": "TO"
+  },
+  {
+   "t": 186.16,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 186.51,
+   "type": "HS"
+  },
+  {
+   "t": 187.91,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 188.62,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 189.01,
+   "type": "TO"
+  },
+  {
+   "t": 189.31,
+   "type": "MS"
+  },
+  {
+   "t": 189.65,
+   "type": "HS"
+  },
+  {
+   "t": 190.46,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 190.71,
+   "type": "TO"
+  },
+  {
+   "t": 190.98,
+   "type": "MS"
+  },
+  {
+   "t": 191.33,
+   "type": "HS"
+  },
+  {
+   "t": 192.08,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 192.38,
+   "type": "TO"
+  },
+  {
+   "t": 192.67,
+   "type": "MS"
+  },
+  {
+   "t": 193.1,
+   "type": "HS"
+  },
+  {
+   "t": 193.8,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 194.12,
+   "type": "TO"
+  },
+  {
+   "t": 194.4,
+   "type": "MS"
+  },
+  {
+   "t": 194.82,
+   "type": "HS"
+  },
+  {
+   "t": 195.46,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 195.78,
+   "type": "TO"
+  },
+  {
+   "t": 196.06,
+   "type": "MS"
+  },
+  {
+   "t": 196.43,
+   "type": "HS"
+  },
+  {
+   "t": 197.08,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 197.4,
+   "type": "TO"
+  },
+  {
+   "t": 197.7,
+   "type": "MS"
+  },
+  {
+   "t": 198.16,
+   "type": "HS"
+  },
+  {
+   "t": 198.64,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 199.09,
+   "type": "TO"
+  },
+  {
+   "t": 199.37,
+   "type": "MS"
+  },
+  {
+   "t": 199.82,
+   "type": "HS"
+  },
+  {
+   "t": 200.49,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 200.86,
+   "type": "TO"
+  },
+  {
+   "t": 201.21,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 201.49,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 202.11,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 202.47,
+   "type": "TO"
+  },
+  {
+   "t": 202.8,
+   "type": "MS"
+  },
+  {
+   "t": 203.08,
+   "type": "HS"
+  },
+  {
+   "t": 203.67,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 204.04,
+   "type": "TO"
+  },
+  {
+   "t": 204.31,
+   "type": "MS"
+  },
+  {
+   "t": 204.69,
+   "type": "HS"
+  },
+  {
+   "t": 205.37,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 205.66,
+   "type": "TO"
+  },
+  {
+   "t": 205.93,
+   "type": "MS"
+  },
+  {
+   "t": 206.31,
+   "type": "HS"
+  },
+  {
+   "t": 206.79,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 207.08,
+   "type": "TO"
+  },
+  {
+   "t": 207.35,
+   "type": "MS"
+  },
+  {
+   "t": 207.73,
+   "type": "HS"
+  },
+  {
+   "t": 208.52,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 208.85,
+   "type": "TO"
+  },
+  {
+   "t": 209.15,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 209.5,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 210.48,
+   "type": "TO",
+   "conf": "unsure"
+  },
+  {
+   "t": 210.8,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 211.01,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 211.77,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 212.04,
+   "type": "TO"
+  },
+  {
+   "t": 212.33,
+   "type": "MS"
+  },
+  {
+   "t": 212.66,
+   "type": "HS"
+  },
+  {
+   "t": 213.37,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 213.63,
+   "type": "TO"
+  },
+  {
+   "t": 213.92,
+   "type": "MS"
+  },
+  {
+   "t": 214.27,
+   "type": "HS"
+  },
+  {
+   "t": 214.85,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 215.17,
+   "type": "TO"
+  },
+  {
+   "t": 215.46,
+   "type": "MS"
+  },
+  {
+   "t": 215.75,
+   "type": "HS"
+  },
+  {
+   "t": 216.3,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 216.65,
+   "type": "TO"
+  },
+  {
+   "t": 216.89,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 217.36,
+   "type": "HS"
+  },
+  {
+   "t": 217.94,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 218.49,
+   "type": "MS"
+  },
+  {
+   "t": 218.86,
+   "type": "HS"
+  },
+  {
+   "t": 219.61,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 219.86,
+   "type": "TO"
+  },
+  {
+   "t": 220.18,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 220.61,
+   "type": "HS"
+  },
+  {
+   "t": 221.17,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 221.53,
+   "type": "TO"
+  },
+  {
+   "t": 221.81,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 222.15,
+   "type": "HS"
+  },
+  {
+   "t": 222.73,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 223.0,
+   "type": "TO"
+  },
+  {
+   "t": 223.28,
+   "type": "MS"
+  },
+  {
+   "t": 223.67,
+   "type": "HS"
+  },
+  {
+   "t": 224.38,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 224.64,
+   "type": "TO"
+  },
+  {
+   "t": 224.95,
+   "type": "MS"
+  }
  ],
- "still": [], "unclear": [[177.30, 177.82], [180.60, 180.76], [189.45, 189.85], [192.75, 193.90], [197.55, 198.60], [200.23, 200.65], [205.45, 206.75], [209.82, 211.90], [214.10, 214.45], [222.10, 222.60]], "irregular": [[181.40, 182.80], [192.00, 193.95], [197.45, 198.90], [205.40, 206.80], [213.55, 214.85], [221.95, 222.65]],
- "notes": "Stranger SR1, right leg. 168.9-171.3 slow-walk tail (soft landing at 170.07, odd jump at 170.79 -> unsure). Turnarounds at 181.4-182.8, 192.0-193.95 (small swing 155 then shuffle), 197.45-198.9 (gaps), 205.4-206.8 (shuffle bump at 206.57). 209.85-211.9: shank/thigh/acc go perfectly flat (jump from -85 to -3 mid toe-off), looks like frozen data not real standing -> unclear. 213.55-214.85 turn pivot with gap; HS 213.65/214.72 unsure. PO/TO hidden in gaps at 177.4, 180.7, 189.6, 214.2, 222.3; MS hidden at 200.4. Soft impacts in turns (216.04, 218.43, 219.46) unsure. Review R: HS 214.72->214.69 (acc rise and shank dip bottom at 214.69; 214.72 sat between two acc peaks); MS 173.36->173.35, MS 221.77->221.79 (middle of flat top), HS 221.91->221.90; added irregular 221.95-222.65 (pivot dip -100 at 222.06 before gap)."}
+ "still": [],
+ "unclear": [
+  [
+   170.38,
+   170.47
+  ],
+  [
+   187.05,
+   187.7
+  ],
+  [
+   209.58,
+   210.46
+  ],
+  [
+   218.13,
+   218.27
+  ]
+ ],
+ "irregular": [
+  [
+   187.0,
+   187.98
+  ],
+  [
+   209.55,
+   211.45
+  ]
+ ],
+ "notes": "walk_slow, continuous walking, no still spans. Two turnarounds marked irregular: 187.0-187.98 (small pivot step after HS 186.51: swing peak only ~+50 deg/s and partly inside Wi-Fi gap 187.54-187.60, so its PO/TO/MS are covered by unclear 187.05-187.70; its impact HS 187.91 is visible, marked unsure) and 209.55-211.45 (pivot after HS 209.50: thigh rotates hard, stance 209.6-210.45 is unreadable -> unclear 209.58-210.46; then a slow small step, swing peak ~+40: TO 210.48, MS 210.80, HS 211.01 all unsure). Other unclear spans: 170.38-170.47 (swing peak falls inside a Wi-Fi gap, MS left out) and 218.13-218.27 (TO dip bottom inside a 110 ms gap, TO left out). MS inside/next to gaps marked unsure (216.89, 220.18, 221.81); two-hump swing tops 186.16 and 201.21 unsure. HS 201.49 unsure (soft landing, gradual acc rise). HS placed at the last baseline |acc| sample before the impact rise (usually the shank minimum). All PO unsure: placed at the end of the last flat plateau/shelf or top of the last small bump before the continuous fall to TO; stance often declines gently for 300-500 ms so PO is soft. Review R: no marks moved, added or removed. Every fine and coarse window was checked, with zooms at the 187.0-188.1 turnaround and at PO 205.37 and PO 222.73. All HS are within about 10 ms of the last flat |acc| sample before the impact rise, and every TO and MS is on its landmark. At 187.0-187.7 the two equal dips (187.27, 187.43) make a TO there ambiguous, so the unclear span is kept. MS 209.15 sits on a broad rippled top (209.09-209.31); it is kept at the largest value and stays unsure."
+}

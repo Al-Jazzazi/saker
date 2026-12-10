@@ -1,0 +1,10 @@
+recording,set,t_s,stride_s,swing_peak,swingEnter,heelStrike,hs_dip,gap_ms,fsm_path,swing_ms,swing_max_at_ms,peak_after_ms,term_swing_ms,first_below_hs_s,cause
+AL1,benchmark walk_slow,149.84,3.62,155,72,-15.4,-27.4,200,SWING@-0.65 > TERMINAL_SWING@-0.54 > STANCE@-0.13,110,102,155,410,0.06,premature MID_SWING (drop rule on toe-off bump) -> TERMINAL_SWING timeout
+AL1,benchmark walk_slow,182.12,1.98,140,72,-15.4,-37.2,400,SWING@-0.82 > TERMINAL_SWING@-0.74 > STANCE@-0.33,80,140,133,410,0.08,premature MID_SWING (drop rule on toe-off bump) -> TERMINAL_SWING timeout
+AL1,benchmark walk_slow,195.74,1.77,204,72,-15.4,-42.6,50,SWING@-0.57 > TERMINAL_SWING@-0.49 > STANCE@-0.08,80,132,204,410,-0.01,premature MID_SWING (drop rule on toe-off bump) -> TERMINAL_SWING timeout
+YL1,benchmark walk_slow,142.75,9.37,122,79,-15.4,-9.8,0,SWING@-0.34 > TERMINAL_SWING@-0.17 > STANCE@+0.24,170,122,94,410,nan,shallow HS dip (never below heelStrike) -> TERMINAL_SWING timeout
+YL1,benchmark walk_slow,158.49,3.21,228,79,-15.4,-8.3,210,SWING@-0.44 > TERMINAL_SWING@-0.23 > STANCE@+0.16,210,228,177,390,0.16,HS detected +160 ms (outside +-150 ms)
+YL1,benchmark walk_slow,160.21,1.72,196,79,-15.4,-24.9,50,SWING@-0.47 > TERMINAL_SWING@-0.28 > STANCE@+0.13,190,196,154,410,0.15,HS dip came after the 400 ms TERMINAL_SWING timeout
+YL1,benchmark walk_slow,163.64,1.71,235,79,-15.4,-13.6,100,SWING@-0.47 > TERMINAL_SWING@-0.27 > STANCE@+0.14,200,235,184,410,0.17,shallow HS dip (never below heelStrike) -> TERMINAL_SWING timeout
+YL3,benchmark walk_slow,147.76,1.45,139,66,-15.2,-12.3,100,SWING@-0.41 > TERMINAL_SWING@-0.09 > STANCE@+0.32,320,139,97,410,nan,shallow HS dip (never below heelStrike) -> TERMINAL_SWING timeout
+SR1,SR1 slow walk,154.04,2.55,304,65,-12.8,-75.3,0,SWING@-0.67 > TERMINAL_SWING@-0.42 > STANCE@-0.15,250,304,236,270,-0.15,HS detected -150 ms (outside +-150 ms)

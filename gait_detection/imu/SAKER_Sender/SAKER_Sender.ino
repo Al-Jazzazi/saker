@@ -13,6 +13,10 @@
 //
 // Flow: CAL (still 3 s) -> WALK (12 s of steps) -> TRACK (phases only) or
 // START (phases + motor). STOP at any time.
+//
+// Bench timing: each ESP-NOW command prints a "LAT,..." line on Serial (Radio.h).
+// DROP toggles a bench-only test that skips the first send of every ASSIST, to
+// measure what one lost packet costs (off after every reset).
 #include <Arduino.h>
 #include <WiFi.h>
 #include <ESPmDNS.h>
@@ -49,6 +53,7 @@ uint32_t lastImuRetryMs = 0, lastSampleMs = 0, lastWiFiTryMs = 0;
 bool gyroReady = false;   // stationary CAL done
 bool walkReady = false;   // WALK done: sagittal axes and thresholds known
 uint32_t heelStrikes = 0, assistsSent = 0, assistBusyUntilMs = 0;
+uint32_t sampleStartUs = 0;  // micros() when the current sample's IMU read began
 WalkCalResult walkResult;
 
 bool gaitActive() { return mode == TRACKING || mode == RUNNING; }
@@ -62,9 +67,12 @@ void stopAll() {
   assistBusyUntilMs = millis() + 1000;  // receiver needs ~0.8 s to ease back to rest
 }
 
-bool sendAssist(uint32_t now) {
+// sampleUs / eventUs: timing of the gait event behind the assist (0 for TEST).
+bool sendAssist(uint32_t now, uint32_t sampleUs = 0, uint32_t eventUs = 0) {
   if ((int32_t)(now - assistBusyUntilMs) < 0) return false;  // previous assist still moving
-  if (!radioSendCommand(CMD_ASSIST, REST_ANGLE + ASSIST_DELTA_DEG, ASSIST_MOVE_MS)) return false;
+  if (!radioSendCommand(CMD_ASSIST, REST_ANGLE + ASSIST_DELTA_DEG, ASSIST_MOVE_MS, sampleUs, eventUs)) {
+    return false;
+  }
   assistBusyUntilMs = now + 2u * ASSIST_MOVE_MS + 200;  // out + back + margin
   assistsSent++;
   return true;
@@ -204,9 +212,10 @@ void startGait(bool withMotor) {
 bool gaitSample(uint32_t now, GaitEvent &event) {
   event = fsm.update(shank.sagittalRate(), thigh.gyroMag, now);
   if (event == EVENT_NONE) return false;
+  const uint32_t eventUs = micros();
   if (event == EVENT_HEEL_STRIKE) heelStrikes++;
   if (mode != RUNNING || event != ASSIST_TRIGGER_EVENT) return false;
-  if (!sendAssist(now)) return false;
+  if (!sendAssist(now, sampleStartUs, eventUs)) return false;
   logMsg("Assist #" + String(assistsSent) + " at " + gaitEventName(event));
   return true;
 }
@@ -231,6 +240,7 @@ void onSample(uint32_t now) {
     logMsg("IMUs connected");
     return;
   }
+  sampleStartUs = micros();
   if (!imuRead(thigh) || !imuRead(shank)) {
     if (++imuFailStreak >= IMU_FAILS_BEFORE_LOST) onImuLost(now);
     return;  // skip one bad sample, keep going
@@ -263,6 +273,13 @@ String runCommand(String cmd) {
   }
   if (cmd == "UNSUB") {
     stream.serial = false;
+    return lastMessage;
+  }
+  if (cmd == "DROP") {  // bench only: simulate losing the first send of every ASSIST
+    radio.dropFirstTry = !radio.dropFirstTry;
+    Serial.printf("CFG,drop,%d\n", radio.dropFirstTry ? 1 : 0);
+    logMsg(radio.dropFirstTry ? "DROP on: first send of each ASSIST is skipped (bench test)"
+                              : "DROP off: normal sending");
     return lastMessage;
   }
   if (cmd == "STOP") {

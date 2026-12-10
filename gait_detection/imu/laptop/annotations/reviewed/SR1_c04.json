@@ -1,99 +1,568 @@
-{"rec": "SR1", "start": 225, "end": 281.24, "annotator": "A", "reviewer": "R",
+{
+ "rec": "SR1",
+ "start": 225.02,
+ "end": 281.27,
+ "annotator": "A",
  "events": [
-  {"t": 225.27, "type": "TO"}, {"t": 225.52, "type": "MS"},
-  {"t": 225.75, "type": "HS"},
-  {"t": 226.31, "type": "PO"}, {"t": 226.58, "type": "TO"}, {"t": 226.95, "type": "MS"},
-  {"t": 227.12, "type": "HS"},
-  {"t": 227.79, "type": "PO", "conf": "unsure"}, {"t": 227.88, "type": "TO"},
-  {"t": 228.61, "type": "HS"},
-  {"t": 229.22, "type": "PO"}, {"t": 229.33, "type": "TO"}, {"t": 229.77, "type": "MS"},
-  {"t": 229.89, "type": "HS"},
-  {"t": 230.35, "type": "PO", "conf": "unsure"}, {"t": 230.64, "type": "TO"}, {"t": 231.05, "type": "MS"},
-  {"t": 231.24, "type": "HS"},
-  {"t": 231.81, "type": "PO"}, {"t": 231.98, "type": "TO"}, {"t": 232.36, "type": "MS"},
-  {"t": 232.57, "type": "HS"},
-  {"t": 233.08, "type": "PO", "conf": "unsure"}, {"t": 233.38, "type": "TO"}, {"t": 233.79, "type": "MS"},
-  {"t": 233.9, "type": "HS"},
-  {"t": 234.4, "type": "PO", "conf": "unsure"}, {"t": 234.63, "type": "TO"}, {"t": 234.98, "type": "MS"},
-  {"t": 235.11, "type": "HS"},
-  {"t": 235.54, "type": "PO", "conf": "unsure"}, {"t": 235.86, "type": "TO", "conf": "unsure"}, {"t": 236.27, "type": "MS"},
-  {"t": 236.35, "type": "HS"},
-  {"t": 236.82, "type": "PO"}, {"t": 237.1, "type": "TO"}, {"t": 237.51, "type": "MS"},
-  {"t": 237.65, "type": "HS"},
-  {"t": 238.14, "type": "PO"}, {"t": 238.43, "type": "TO"}, {"t": 238.84, "type": "MS"},
-  {"t": 238.97, "type": "HS"},
-  {"t": 239.47, "type": "PO"}, {"t": 240.1, "type": "MS"},
-  {"t": 240.26, "type": "HS"},
-  {"t": 240.76, "type": "PO", "conf": "unsure"}, {"t": 240.94, "type": "TO"}, {"t": 241.37, "type": "MS"},
-  {"t": 241.57, "type": "HS"},
-  {"t": 242.34, "type": "PO", "conf": "unsure"}, {"t": 242.6, "type": "TO"}, {"t": 242.8, "type": "MS", "conf": "unsure"},
-  {"t": 242.97, "type": "HS", "conf": "unsure"},
-  {"t": 243.66, "type": "PO", "conf": "unsure"}, {"t": 243.9, "type": "TO"}, {"t": 244.25, "type": "MS"},
-  {"t": 244.41, "type": "HS"},
-  {"t": 244.92, "type": "PO"}, {"t": 245.25, "type": "TO"}, {"t": 245.5, "type": "MS"},
-  {"t": 245.75, "type": "HS"},
-  {"t": 246.28, "type": "PO", "conf": "unsure"}, {"t": 246.6, "type": "TO"}, {"t": 246.9, "type": "MS"},
-  {"t": 247.12, "type": "HS"},
-  {"t": 247.65, "type": "PO"}, {"t": 247.99, "type": "TO"}, {"t": 248.28, "type": "MS"},
-  {"t": 248.48, "type": "HS"},
-  {"t": 248.95, "type": "PO"}, {"t": 249.3, "type": "TO"}, {"t": 249.6, "type": "MS", "conf": "unsure"},
-  {"t": 249.8, "type": "HS"},
-  {"t": 250.36, "type": "PO"}, {"t": 250.62, "type": "TO"}, {"t": 250.96, "type": "MS"},
-  {"t": 251.13, "type": "HS"},
-  {"t": 251.6, "type": "PO"},
-  {"t": 252.34, "type": "HS"},
-  {"t": 252.86, "type": "PO", "conf": "unsure"}, {"t": 253.2, "type": "TO"}, {"t": 253.5, "type": "MS"},
-  {"t": 253.67, "type": "HS"},
-  {"t": 254.12, "type": "PO", "conf": "unsure"}, {"t": 254.49, "type": "TO"}, {"t": 254.75, "type": "MS"},
-  {"t": 254.94, "type": "HS"},
-  {"t": 255.82, "type": "TO"},
-  {"t": 256.81, "type": "PO"}, {"t": 257.17, "type": "TO"}, {"t": 257.44, "type": "MS"},
-  {"t": 258.52, "type": "TO"}, {"t": 258.8, "type": "MS"},
-  {"t": 259.07, "type": "HS"},
-  {"t": 259.65, "type": "PO", "conf": "unsure"}, {"t": 259.98, "type": "TO"}, {"t": 260.29, "type": "MS"},
-  {"t": 260.51, "type": "HS"},
-  {"t": 260.97, "type": "PO"}, {"t": 261.28, "type": "TO"}, {"t": 261.56, "type": "MS"},
-  {"t": 261.8, "type": "HS"},
-  {"t": 262.29, "type": "PO"}, {"t": 262.6, "type": "TO"}, {"t": 262.93, "type": "MS"},
-  {"t": 263.13, "type": "HS"},
-  {"t": 263.56, "type": "PO"}, {"t": 263.89, "type": "TO"}, {"t": 264.22, "type": "MS"},
-  {"t": 264.38, "type": "HS"},
-  {"t": 264.87, "type": "PO"}, {"t": 265.16, "type": "TO"}, {"t": 265.4, "type": "MS"},
-  {"t": 265.6, "type": "HS"},
-  {"t": 266.05, "type": "PO"}, {"t": 266.39, "type": "TO"}, {"t": 266.63, "type": "MS"},
-  {"t": 266.84, "type": "HS"},
-  {"t": 267.27, "type": "PO"}, {"t": 267.64, "type": "TO"}, {"t": 267.92, "type": "MS"},
-  {"t": 268.08, "type": "HS"},
-  {"t": 268.47, "type": "PO"}, {"t": 268.72, "type": "TO"}, {"t": 268.93, "type": "MS"},
-  {"t": 269.43, "type": "MS", "conf": "unsure"},
-  {"t": 269.66, "type": "HS", "conf": "unsure"},
-  {"t": 270.38, "type": "TO", "conf": "unsure"}, {"t": 270.65, "type": "MS", "conf": "unsure"},
-  {"t": 270.88, "type": "HS"},
-  {"t": 271.49, "type": "TO", "conf": "unsure"}, {"t": 271.8, "type": "MS", "conf": "unsure"},
-  {"t": 271.93, "type": "HS", "conf": "unsure"},
-  {"t": 272.27, "type": "PO", "conf": "unsure"}, {"t": 272.53, "type": "TO", "conf": "unsure"}, {"t": 272.8, "type": "MS", "conf": "unsure"},
-  {"t": 272.98, "type": "HS"},
-  {"t": 273.34, "type": "PO", "conf": "unsure"}, {"t": 273.56, "type": "TO", "conf": "unsure"}, {"t": 273.82, "type": "MS", "conf": "unsure"},
-  {"t": 274.03, "type": "HS"},
-  {"t": 274.36, "type": "PO", "conf": "unsure"}, {"t": 274.57, "type": "TO", "conf": "unsure"}, {"t": 274.85, "type": "MS", "conf": "unsure"},
-  {"t": 275.07, "type": "HS"},
-  {"t": 275.41, "type": "PO", "conf": "unsure"}, {"t": 275.67, "type": "TO", "conf": "unsure"}, {"t": 275.96, "type": "MS", "conf": "unsure"},
-  {"t": 276.08, "type": "HS", "conf": "unsure"},
-  {"t": 276.4, "type": "PO", "conf": "unsure"}, {"t": 276.65, "type": "TO", "conf": "unsure"}, {"t": 276.86, "type": "MS", "conf": "unsure"},
-  {"t": 277.09, "type": "HS"},
-  {"t": 277.48, "type": "TO", "conf": "unsure"}, {"t": 277.78, "type": "MS", "conf": "unsure"},
-  {"t": 278.07, "type": "HS"},
-  {"t": 278.42, "type": "PO", "conf": "unsure"}, {"t": 278.95, "type": "MS", "conf": "unsure"},
-  {"t": 279.16, "type": "HS"},
-  {"t": 279.44, "type": "PO", "conf": "unsure"}, {"t": 279.72, "type": "TO", "conf": "unsure"}, {"t": 279.96, "type": "MS", "conf": "unsure"},
-  {"t": 280.17, "type": "HS"},
-  {"t": 280.44, "type": "PO", "conf": "unsure"}, {"t": 280.71, "type": "TO", "conf": "unsure"},
-  {"t": 281.17, "type": "HS"}
+  {
+   "t": 225.27,
+   "type": "HS"
+  },
+  {
+   "t": 225.96,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 226.29,
+   "type": "TO"
+  },
+  {
+   "t": 226.61,
+   "type": "MS"
+  },
+  {
+   "t": 226.91,
+   "type": "HS"
+  },
+  {
+   "t": 227.46,
+   "type": "PO"
+  },
+  {
+   "t": 227.78,
+   "type": "TO"
+  },
+  {
+   "t": 228.13,
+   "type": "MS"
+  },
+  {
+   "t": 228.49,
+   "type": "HS"
+  },
+  {
+   "t": 229.57,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 229.74,
+   "type": "TO",
+   "conf": "unsure"
+  },
+  {
+   "t": 230.13,
+   "type": "MS"
+  },
+  {
+   "t": 230.38,
+   "type": "HS"
+  },
+  {
+   "t": 231.02,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 231.37,
+   "type": "TO"
+  },
+  {
+   "t": 231.67,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 232.07,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 232.7,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 233.07,
+   "type": "TO"
+  },
+  {
+   "t": 233.37,
+   "type": "MS"
+  },
+  {
+   "t": 233.74,
+   "type": "HS"
+  },
+  {
+   "t": 234.73,
+   "type": "TO",
+   "conf": "unsure"
+  },
+  {
+   "t": 235.1,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 235.3,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 235.75,
+   "type": "PO"
+  },
+  {
+   "t": 236.03,
+   "type": "TO"
+  },
+  {
+   "t": 236.32,
+   "type": "MS"
+  },
+  {
+   "t": 236.59,
+   "type": "HS"
+  },
+  {
+   "t": 236.98,
+   "type": "PO"
+  },
+  {
+   "t": 237.32,
+   "type": "TO"
+  },
+  {
+   "t": 237.6,
+   "type": "MS"
+  },
+  {
+   "t": 237.86,
+   "type": "HS"
+  },
+  {
+   "t": 238.32,
+   "type": "PO"
+  },
+  {
+   "t": 238.62,
+   "type": "TO"
+  },
+  {
+   "t": 238.89,
+   "type": "MS"
+  },
+  {
+   "t": 239.15,
+   "type": "HS"
+  },
+  {
+   "t": 239.56,
+   "type": "PO"
+  },
+  {
+   "t": 239.87,
+   "type": "TO"
+  },
+  {
+   "t": 240.15,
+   "type": "MS"
+  },
+  {
+   "t": 240.46,
+   "type": "HS"
+  },
+  {
+   "t": 240.91,
+   "type": "PO"
+  },
+  {
+   "t": 241.2,
+   "type": "TO"
+  },
+  {
+   "t": 241.49,
+   "type": "MS"
+  },
+  {
+   "t": 241.79,
+   "type": "HS"
+  },
+  {
+   "t": 242.26,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 242.61,
+   "type": "TO"
+  },
+  {
+   "t": 242.87,
+   "type": "MS"
+  },
+  {
+   "t": 243.16,
+   "type": "HS"
+  },
+  {
+   "t": 243.61,
+   "type": "PO"
+  },
+  {
+   "t": 243.97,
+   "type": "TO"
+  },
+  {
+   "t": 244.29,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 244.5,
+   "type": "HS"
+  },
+  {
+   "t": 244.98,
+   "type": "PO"
+  },
+  {
+   "t": 245.33,
+   "type": "TO"
+  },
+  {
+   "t": 245.63,
+   "type": "MS"
+  },
+  {
+   "t": 245.89,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 246.34,
+   "type": "PO"
+  },
+  {
+   "t": 246.65,
+   "type": "TO"
+  },
+  {
+   "t": 246.98,
+   "type": "MS"
+  },
+  {
+   "t": 247.18,
+   "type": "HS"
+  },
+  {
+   "t": 247.66,
+   "type": "PO"
+  },
+  {
+   "t": 247.95,
+   "type": "TO"
+  },
+  {
+   "t": 248.27,
+   "type": "MS"
+  },
+  {
+   "t": 248.48,
+   "type": "HS"
+  },
+  {
+   "t": 248.91,
+   "type": "PO"
+  },
+  {
+   "t": 249.26,
+   "type": "TO"
+  },
+  {
+   "t": 249.55,
+   "type": "MS"
+  },
+  {
+   "t": 249.76,
+   "type": "HS"
+  },
+  {
+   "t": 251.59,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 251.94,
+   "type": "TO"
+  },
+  {
+   "t": 252.25,
+   "type": "MS"
+  },
+  {
+   "t": 252.5,
+   "type": "HS"
+  },
+  {
+   "t": 252.97,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 253.33,
+   "type": "TO"
+  },
+  {
+   "t": 253.6,
+   "type": "MS"
+  },
+  {
+   "t": 253.88,
+   "type": "HS"
+  },
+  {
+   "t": 254.35,
+   "type": "PO"
+  },
+  {
+   "t": 254.63,
+   "type": "TO"
+  },
+  {
+   "t": 254.9,
+   "type": "MS"
+  },
+  {
+   "t": 255.18,
+   "type": "HS"
+  },
+  {
+   "t": 255.62,
+   "type": "PO"
+  },
+  {
+   "t": 255.92,
+   "type": "TO"
+  },
+  {
+   "t": 256.22,
+   "type": "MS"
+  },
+  {
+   "t": 256.46,
+   "type": "HS"
+  },
+  {
+   "t": 256.91,
+   "type": "PO"
+  },
+  {
+   "t": 257.23,
+   "type": "TO"
+  },
+  {
+   "t": 257.5,
+   "type": "MS"
+  },
+  {
+   "t": 257.74,
+   "type": "HS"
+  },
+  {
+   "t": 258.22,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 258.5,
+   "type": "TO"
+  },
+  {
+   "t": 258.8,
+   "type": "MS"
+  },
+  {
+   "t": 259.03,
+   "type": "HS"
+  },
+  {
+   "t": 259.47,
+   "type": "PO"
+  },
+  {
+   "t": 259.78,
+   "type": "TO"
+  },
+  {
+   "t": 260.05,
+   "type": "MS"
+  },
+  {
+   "t": 260.29,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 270.69,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 270.85,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 271.45,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 271.73,
+   "type": "TO",
+   "conf": "unsure"
+  },
+  {
+   "t": 272.0,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 272.24,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 272.62,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 273.04,
+   "type": "TO",
+   "conf": "unsure"
+  },
+  {
+   "t": 273.33,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 273.61,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 274.27,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 274.4,
+   "type": "TO",
+   "conf": "unsure"
+  },
+  {
+   "t": 274.73,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 275.0,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 276.38,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 276.88,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 277.21,
+   "type": "TO",
+   "conf": "unsure"
+  },
+  {
+   "t": 277.52,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 277.82,
+   "type": "HS",
+   "conf": "unsure"
+  },
+  {
+   "t": 278.53,
+   "type": "PO",
+   "conf": "unsure"
+  },
+  {
+   "t": 278.7,
+   "type": "TO",
+   "conf": "unsure"
+  },
+  {
+   "t": 278.85,
+   "type": "MS",
+   "conf": "unsure"
+  },
+  {
+   "t": 279.2,
+   "type": "HS",
+   "conf": "unsure"
+  }
  ],
- "still": [],
- "unclear": [[227.98, 228.48], [239.68, 239.93], [251.84, 252.2],
-             [255.48, 255.79], [255.99, 256.42], [257.6, 258.04], [258.27, 258.51],
-             [268.95, 269.22], [269.95, 270.36], [271.16, 271.32], [277.2, 277.46],
-             [278.67, 278.94], [280.78, 280.95]],
- "irregular": [[242.4, 243.2], [269.0, 270.95], [277.2, 278.2]],
- "notes": "Turns part (225-269): normal sign, strides clear; turn step 242.4-243.2 (swing peak only +17, small impact). Wi-Fi gaps hide marks at 228.0-228.5, 239.7-239.9, 251.8-252.2, 255.5-256.3, 257.6-258.5 (unclear). PO is the softest mark; where the fall into TO pauses midway I took the earlier hump (unsure). WALK_FAST (from 269.0): at 269.0 both shank and thigh jump together and from there on BOTH gyro traces look SIGN-INVERTED (stance sits positive, swing is a big NEGATIVE dip to -330, impacts come as the trace rises through zero after that dip, thigh peaks also flipped). I annotated 269-281.24 reading the traces inverted: MS = bottom of big negative dip, TO = top of positive hump before the plunge, PO = bottom of the last stance trough before the rise, HS = impact spike onset (as usual). Timing then gives ~61% stance, ~1.05 s strides, which is physiological; the non-inverted reading would give 70% swing. All walk_fast PO/TO/MS marked unsure because of this; HS normal where the impact is clear. Please verify the sign flip at 269.0 in the data pipeline. 269.0-270.95 = gait start after the flip (irregular); 277.3-278.2 = turnaround (small inverted swing ~90 deg/s). REVIEWER R: agree with the inverted reading of walk_fast (impacts sit at the end of the big negative dip, thigh is flipped too, ~62% stance). Annotator A tended to put TO on the first rising sample; moved TOs to the dip bottom (238.46->238.43, 240.97->240.94, several 10-20 ms). MS 277.82->277.78 (middle of flat inverted bottom), PO 276.43->276.40, HS 276.09->276.08, 280.18->280.17, 231.23->231.24. TO 227.88 is a clear bottom (unsure cleared). Unclear after the 256.0-256.3 gap extended to 256.42 (HS could be in the gap or at the 256.40 jolt). Irregular turnaround starts at 277.2."}
+ "still": [
+  [
+   228.72,
+   229.5
+  ]
+ ],
+ "unclear": [
+  [
+   233.85,
+   234.68
+  ],
+  [
+   250.2,
+   251.55
+  ],
+  [
+   260.4,
+   270.5
+  ],
+  [
+   275.1,
+   276.36
+  ],
+  [
+   279.25,
+   281.27
+  ]
+ ],
+ "irregular": [
+  [
+   233.4,
+   235.4
+  ],
+  [
+   250.1,
+   251.95
+  ],
+  [
+   275.05,
+   276.5
+  ]
+ ],
+ "notes": "225-228.5 walk_slow is clean. still 228.72-229.50 (pause before walk_fast); first walk_fast stride 229.5-230.4 has a small odd PO/TO (unsure). 233.40-235.40 = turn (sustained +100..+290 thigh, shank never dips before the 234.73 swing) -> unclear 233.85-234.68, HS 235.30 sits in a Wi-Fi gap. 250.10-251.95 = turn/pivot (thigh -250, shank wobble, small bump+impact 251.13) -> unclear 250.20-251.55. Steady walk_fast 235.4-250.1 and 252-260.3 marked normally; HS 245.89 and 260.29 unsure (soft/2-stage impact). UNCLEAR 260.40-270.50: from 260.67 shank saturates +-500 deg/s with 4-6 g spikes while the thigh barely moves (shank IMU apparently knocked loose / handled), 262.8-268 person standing with shank IMU being handled, then the board restart gap 267.99-270.35. AFTER THE RESTART THE SHANK RATE LOOKS SIGN-FLIPPED (IMU likely remounted rotated): impact spikes in |a| land on positive shank jumps, the broad TO-type |a| humps land on positive shank peaks, and thigh swing peaks line up with shank negative peaks. Marks 270.69-279.20 are placed on the inverted reading (TO = positive peak, MS = negative peak, HS = impact on the rise) and ALL are unsure; this needs a second look and the board/FSM will see an inverted shank here. 275.05-276.50 = turn (thigh -200 sustained) -> unclear 275.10-276.36. Unclear 279.25-281.27: gappy, shank +490/-220 swings that fit neither sign reading (end of walk_fast / stopping). Review R: checked all 15 coarse and 23 fine overlays plus 0.3-1.0 s zooms; agree with the restart/unclear coverage and with the mirrored (sign-inverted shank) reading after 270.35 s (thigh swing peaks line up with shank troughs, |a| TO humps with shank positive peaks), so those marks keep A's landmarks and stay unsure. Moved 3 marks: TO 231.42 -> 231.37 (dip bottom is 231.36-231.37, A's mark sat on the rise toward the gap); HS 277.86 -> 277.82 (|a| climb and shank kink start at 277.81-277.82, A's mark was mid-rise; still unsure, soft rounded impact); MS 278.83 -> 278.85 (trough minimum -140 is at 278.85). Nothing added or removed; spans unchanged.",
+ "reviewer": "R"
+}

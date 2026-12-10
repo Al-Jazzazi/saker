@@ -17,7 +17,7 @@ def rows(rec):
     name = sd.ALL[rec]
     with open(sd.DATA / (name + ".csv")) as f:
         r = list(csv.DictReader(f))
-    t = np.array([float(x["t_ms"]) for x in r]) / 1000
+    t = sd.board_ms(rec, [float(x["t_ms"]) for x in r]) / 1000
     task = np.array([x["task"] for x in r])
     g = {k: np.stack([np.array([float(x[f"{k}_g{a}"]) for x in r]) for a in "xyz"], 1) for k in ("shank", "thigh")}
     stand = np.flatnonzero(task == "stand")[:300]

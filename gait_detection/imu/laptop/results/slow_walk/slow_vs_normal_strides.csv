@@ -1,0 +1,5 @@
+set,task,strides,stride_s_median,swing_peak_median,annotated_term_swing_ms_median,hs_dip_median,hs_dip_shallowest10pct,fsm_term_swing_ms_median,fsm_term_swing_ms_p95,fsm_term_swing_over_300ms
+benchmark,walk_normal,330,1.24,282,170,-79.5,-59.7,90,180,0.006
+benchmark,walk_slow,257,1.47,221,260,-57.0,-36.8,140,270,0.038
+SR1,walk_normal,45,1.48,252,280,-71.4,-62.8,140,190,0.0
+SR1,walk_slow,36,1.71,230,380,-66.5,-56.4,200,330,0.128

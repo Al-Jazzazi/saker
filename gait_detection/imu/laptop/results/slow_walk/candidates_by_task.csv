@@ -1,0 +1,193 @@
+candidate,set,task,HS_n,HS_hits,HS_recall,false_HS_per100,HS_median_ms
+baseline (published),bench,walk_normal,390,387,0.9923,1.03,-39.99999999999204
+baseline (published),bench,walk_slow,319,311,0.9749,1.88,-30.000000000001137
+baseline (published),bench,walk_fast,351,350,0.9972,0.28,-39.99999999996362
+baseline (published),bench,turns,180,180,1.0,1.67,-29.999999999972715
+baseline (published),bench,stop_go,137,132,0.9635,2.92,-29.999999999972715
+baseline (published),bench,stand,17,15,0.8824,0.0,-30.000000000001137
+baseline (published),SR1test,walk_normal,52,52,1.0,0.0,-45.000000000001705
+baseline (published),SR1test,walk_slow,44,43,0.9773,4.55,-40.000000000020464
+baseline (published),SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+baseline (published),SR1test,turns,0,0,nan,nan,nan
+baseline (published),SR1test,stop_go,0,0,nan,nan,nan
+baseline (published),SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+swingEnter 0.25,bench,walk_normal,390,387,0.9923,1.03,-39.99999999999204
+swingEnter 0.25,bench,walk_slow,319,309,0.9687,2.19,-30.000000000001137
+swingEnter 0.25,bench,walk_fast,351,351,1.0,0.28,-39.99999999996362
+swingEnter 0.25,bench,turns,180,180,1.0,1.67,-29.999999999972715
+swingEnter 0.25,bench,stop_go,137,132,0.9635,2.92,-30.000000000001137
+swingEnter 0.25,bench,stand,17,15,0.8824,0.0,-30.000000000001137
+swingEnter 0.25,SR1test,walk_normal,52,52,1.0,0.0,-45.000000000001705
+swingEnter 0.25,SR1test,walk_slow,44,43,0.9773,4.55,-40.000000000020464
+swingEnter 0.25,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+swingEnter 0.25,SR1test,turns,0,0,nan,nan,nan
+swingEnter 0.25,SR1test,stop_go,0,0,nan,nan,nan
+swingEnter 0.25,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+swingEnter 0.20,bench,walk_normal,390,388,0.9949,1.54,-39.99999999999204
+swingEnter 0.20,bench,walk_slow,319,309,0.9687,2.19,-30.000000000001137
+swingEnter 0.20,bench,walk_fast,351,351,1.0,0.57,-39.99999999996362
+swingEnter 0.20,bench,turns,180,180,1.0,1.67,-29.999999999972715
+swingEnter 0.20,bench,stop_go,137,133,0.9708,2.92,-29.999999999972715
+swingEnter 0.20,bench,stand,17,15,0.8824,5.88,-30.000000000001137
+swingEnter 0.20,SR1test,walk_normal,52,52,1.0,0.0,-45.000000000001705
+swingEnter 0.20,SR1test,walk_slow,44,43,0.9773,4.55,-40.000000000020464
+swingEnter 0.20,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+swingEnter 0.20,SR1test,turns,0,0,nan,nan,nan
+swingEnter 0.20,SR1test,stop_go,0,0,nan,nan,nan
+swingEnter 0.20,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+calibrate on slow walk,bench,walk_normal,390,389,0.9974,1.03,-39.99999999999915
+calibrate on slow walk,bench,walk_slow,319,311,0.9749,1.57,-39.99999999999204
+calibrate on slow walk,bench,walk_fast,351,351,1.0,0.57,-39.99999999996362
+calibrate on slow walk,bench,turns,180,180,1.0,1.67,-30.00000000002956
+calibrate on slow walk,bench,stop_go,137,134,0.9781,1.46,-30.00000000002956
+calibrate on slow walk,bench,stand,17,15,0.8824,0.0,-30.00000000002956
+calibrate on slow walk,SR1test,walk_normal,52,52,1.0,0.0,-49.99999999999716
+calibrate on slow walk,SR1test,walk_slow,44,42,0.9545,6.82,-49.99999999998295
+calibrate on slow walk,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+calibrate on slow walk,SR1test,turns,0,0,nan,nan,nan
+calibrate on slow walk,SR1test,stop_go,0,0,nan,nan,nan
+calibrate on slow walk,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+minSwing 150 ms,bench,walk_normal,390,389,0.9974,1.03,-39.99999999999204
+minSwing 150 ms,bench,walk_slow,319,312,0.9781,1.88,-30.000000000001137
+minSwing 150 ms,bench,walk_fast,351,350,0.9972,0.85,-34.99999999999659
+minSwing 150 ms,bench,turns,180,180,1.0,1.67,-29.999999999972715
+minSwing 150 ms,bench,stop_go,137,132,0.9635,3.65,-29.999999999972715
+minSwing 150 ms,bench,stand,17,16,0.9412,0.0,-30.000000000001137
+minSwing 150 ms,SR1test,walk_normal,52,52,1.0,0.0,-45.000000000001705
+minSwing 150 ms,SR1test,walk_slow,44,42,0.9545,6.82,-40.000000000020464
+minSwing 150 ms,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+minSwing 150 ms,SR1test,turns,0,0,nan,nan,nan
+minSwing 150 ms,SR1test,stop_go,0,0,nan,nan,nan
+minSwing 150 ms,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+midSwingDrop 0.6,bench,walk_normal,390,388,0.9949,1.03,-39.99999999999204
+midSwingDrop 0.6,bench,walk_slow,319,313,0.9812,2.51,-30.000000000001137
+midSwingDrop 0.6,bench,walk_fast,351,350,0.9972,0.28,-39.99999999996362
+midSwingDrop 0.6,bench,turns,180,180,1.0,1.67,-29.999999999972715
+midSwingDrop 0.6,bench,stop_go,137,133,0.9708,2.92,-29.999999999972715
+midSwingDrop 0.6,bench,stand,17,15,0.8824,0.0,-30.000000000001137
+midSwingDrop 0.6,SR1test,walk_normal,52,52,1.0,0.0,-45.000000000001705
+midSwingDrop 0.6,SR1test,walk_slow,44,43,0.9773,4.55,-40.000000000020464
+midSwingDrop 0.6,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+midSwingDrop 0.6,SR1test,turns,0,0,nan,nan,nan
+midSwingDrop 0.6,SR1test,stop_go,0,0,nan,nan,nan
+midSwingDrop 0.6,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+maxTermSwing 500 ms,bench,walk_normal,390,388,0.9949,1.03,-39.99999999999204
+maxTermSwing 500 ms,bench,walk_slow,319,312,0.9781,2.51,-30.000000000001137
+maxTermSwing 500 ms,bench,walk_fast,351,350,0.9972,0.28,-39.99999999996362
+maxTermSwing 500 ms,bench,turns,180,180,1.0,1.67,-29.999999999972715
+maxTermSwing 500 ms,bench,stop_go,137,132,0.9635,2.92,-29.999999999972715
+maxTermSwing 500 ms,bench,stand,17,16,0.9412,0.0,-30.000000000001137
+maxTermSwing 500 ms,SR1test,walk_normal,52,52,1.0,0.0,-45.000000000001705
+maxTermSwing 500 ms,SR1test,walk_slow,44,43,0.9773,4.55,-40.000000000020464
+maxTermSwing 500 ms,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+maxTermSwing 500 ms,SR1test,turns,0,0,nan,nan,nan
+maxTermSwing 500 ms,SR1test,stop_go,0,0,nan,nan,nan
+maxTermSwing 500 ms,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+maxTermSwing 600 ms,bench,walk_normal,390,389,0.9974,1.79,-39.99999999999204
+maxTermSwing 600 ms,bench,walk_slow,319,313,0.9812,2.82,-30.000000000001137
+maxTermSwing 600 ms,bench,walk_fast,351,350,0.9972,0.28,-39.99999999996362
+maxTermSwing 600 ms,bench,turns,180,180,1.0,2.22,-29.999999999972715
+maxTermSwing 600 ms,bench,stop_go,137,133,0.9708,3.65,-29.999999999972715
+maxTermSwing 600 ms,bench,stand,17,16,0.9412,0.0,-30.000000000001137
+maxTermSwing 600 ms,SR1test,walk_normal,52,52,1.0,0.0,-45.000000000001705
+maxTermSwing 600 ms,SR1test,walk_slow,44,43,0.9773,4.55,-40.000000000020464
+maxTermSwing 600 ms,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+maxTermSwing 600 ms,SR1test,turns,0,0,nan,nan,nan
+maxTermSwing 600 ms,SR1test,stop_go,0,0,nan,nan,nan
+maxTermSwing 600 ms,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+maxTermSwing 800 ms,bench,walk_normal,390,389,0.9974,3.08,-39.99999999999204
+maxTermSwing 800 ms,bench,walk_slow,319,313,0.9812,3.76,-30.000000000001137
+maxTermSwing 800 ms,bench,walk_fast,351,350,0.9972,0.28,-39.99999999996362
+maxTermSwing 800 ms,bench,turns,180,180,1.0,2.22,-29.999999999972715
+maxTermSwing 800 ms,bench,stop_go,137,134,0.9781,3.65,-29.999999999972715
+maxTermSwing 800 ms,bench,stand,17,16,0.9412,0.0,-30.000000000001137
+maxTermSwing 800 ms,SR1test,walk_normal,52,52,1.0,0.0,-45.000000000001705
+maxTermSwing 800 ms,SR1test,walk_slow,44,43,0.9773,4.55,-40.000000000020464
+maxTermSwing 800 ms,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+maxTermSwing 800 ms,SR1test,turns,0,0,nan,nan,nan
+maxTermSwing 800 ms,SR1test,stop_go,0,0,nan,nan,nan
+maxTermSwing 800 ms,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+maxTermSwing 0.35 x last stride,bench,walk_normal,390,388,0.9949,1.03,-39.99999999999204
+maxTermSwing 0.35 x last stride,bench,walk_slow,319,312,0.9781,2.19,-30.000000000001137
+maxTermSwing 0.35 x last stride,bench,walk_fast,351,350,0.9972,0.28,-39.99999999996362
+maxTermSwing 0.35 x last stride,bench,turns,180,180,1.0,1.67,-29.999999999972715
+maxTermSwing 0.35 x last stride,bench,stop_go,137,133,0.9708,2.92,-29.999999999972715
+maxTermSwing 0.35 x last stride,bench,stand,17,15,0.8824,0.0,-30.000000000001137
+maxTermSwing 0.35 x last stride,SR1test,walk_normal,52,52,1.0,0.0,-45.000000000001705
+maxTermSwing 0.35 x last stride,SR1test,walk_slow,44,43,0.9773,4.55,-40.000000000020464
+maxTermSwing 0.35 x last stride,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+maxTermSwing 0.35 x last stride,SR1test,turns,0,0,nan,nan,nan
+maxTermSwing 0.35 x last stride,SR1test,stop_go,0,0,nan,nan,nan
+maxTermSwing 0.35 x last stride,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+heelStrike 0.05,bench,walk_normal,390,388,0.9949,1.03,-39.99999999999915
+heelStrike 0.05,bench,walk_slow,319,315,0.9875,1.25,-39.99999999999204
+heelStrike 0.05,bench,walk_fast,351,350,0.9972,0.57,-39.99999999996362
+heelStrike 0.05,bench,turns,180,180,1.0,1.67,-30.00000000002956
+heelStrike 0.05,bench,stop_go,137,134,0.9781,0.73,-30.00000000002956
+heelStrike 0.05,bench,stand,17,15,0.8824,5.88,-30.00000000002956
+heelStrike 0.05,SR1test,walk_normal,52,52,1.0,0.0,-49.99999999999716
+heelStrike 0.05,SR1test,walk_slow,44,42,0.9545,6.82,-50.00000000001137
+heelStrike 0.05,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+heelStrike 0.05,SR1test,turns,0,0,nan,nan,nan
+heelStrike 0.05,SR1test,stop_go,0,0,nan,nan,nan
+heelStrike 0.05,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+heelStrike 0 (zero crossing),bench,walk_normal,390,388,0.9949,1.28,-40.00000000000625
+heelStrike 0 (zero crossing),bench,walk_slow,319,316,0.9906,1.57,-40.000000000020464
+heelStrike 0 (zero crossing),bench,walk_fast,351,350,0.9972,0.28,-39.99999999999204
+heelStrike 0 (zero crossing),bench,turns,180,180,1.0,1.67,-39.99999999996362
+heelStrike 0 (zero crossing),bench,stop_go,137,134,0.9781,0.73,-30.00000000002956
+heelStrike 0 (zero crossing),bench,stand,17,15,0.8824,0.0,-39.99999999999204
+heelStrike 0 (zero crossing),SR1test,walk_normal,52,52,1.0,0.0,-50.00000000000426
+heelStrike 0 (zero crossing),SR1test,walk_slow,44,43,0.9773,6.82,-50.00000000001137
+heelStrike 0 (zero crossing),SR1test,walk_fast,18,18,1.0,0.0,-44.999999999987494
+heelStrike 0 (zero crossing),SR1test,turns,0,0,nan,nan,nan
+heelStrike 0 (zero crossing),SR1test,stop_go,0,0,nan,nan,nan
+heelStrike 0 (zero crossing),SR1test,stand,1,1,1.0,0.0,-30.000000000001137
+heelStrike 0.05 + midSwingDrop 0.6,bench,walk_normal,390,388,0.9949,1.03,-39.99999999999915
+heelStrike 0.05 + midSwingDrop 0.6,bench,walk_slow,319,318,0.9969,1.25,-39.99999999999204
+heelStrike 0.05 + midSwingDrop 0.6,bench,walk_fast,351,350,0.9972,0.57,-39.99999999996362
+heelStrike 0.05 + midSwingDrop 0.6,bench,turns,180,180,1.0,1.67,-30.00000000002956
+heelStrike 0.05 + midSwingDrop 0.6,bench,stop_go,137,135,0.9854,0.73,-30.00000000002956
+heelStrike 0.05 + midSwingDrop 0.6,bench,stand,17,15,0.8824,5.88,-30.00000000002956
+heelStrike 0.05 + midSwingDrop 0.6,SR1test,walk_normal,52,52,1.0,0.0,-49.99999999999716
+heelStrike 0.05 + midSwingDrop 0.6,SR1test,walk_slow,44,42,0.9545,6.82,-50.00000000001137
+heelStrike 0.05 + midSwingDrop 0.6,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+heelStrike 0.05 + midSwingDrop 0.6,SR1test,turns,0,0,nan,nan,nan
+heelStrike 0.05 + midSwingDrop 0.6,SR1test,stop_go,0,0,nan,nan,nan
+heelStrike 0.05 + midSwingDrop 0.6,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+heelStrike 0.05 + minSwing 150 ms,bench,walk_normal,390,389,0.9974,1.03,-39.99999999999915
+heelStrike 0.05 + minSwing 150 ms,bench,walk_slow,319,316,0.9906,1.25,-39.99999999999204
+heelStrike 0.05 + minSwing 150 ms,bench,walk_fast,351,350,0.9972,1.14,-39.99999999996362
+heelStrike 0.05 + minSwing 150 ms,bench,turns,180,180,1.0,1.67,-30.00000000002956
+heelStrike 0.05 + minSwing 150 ms,bench,stop_go,137,134,0.9781,1.46,-30.00000000002956
+heelStrike 0.05 + minSwing 150 ms,bench,stand,17,16,0.9412,5.88,-30.000000000015348
+heelStrike 0.05 + minSwing 150 ms,SR1test,walk_normal,52,52,1.0,0.0,-49.99999999999716
+heelStrike 0.05 + minSwing 150 ms,SR1test,walk_slow,44,41,0.9318,9.09,-50.00000000001137
+heelStrike 0.05 + minSwing 150 ms,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+heelStrike 0.05 + minSwing 150 ms,SR1test,turns,0,0,nan,nan,nan
+heelStrike 0.05 + minSwing 150 ms,SR1test,stop_go,0,0,nan,nan,nan
+heelStrike 0.05 + minSwing 150 ms,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+heelStrike 0.05 + maxTermSwing 600 ms,bench,walk_normal,390,389,0.9974,2.05,-39.99999999999915
+heelStrike 0.05 + maxTermSwing 600 ms,bench,walk_slow,319,318,0.9969,1.25,-39.99999999999204
+heelStrike 0.05 + maxTermSwing 600 ms,bench,walk_fast,351,350,0.9972,0.57,-39.99999999996362
+heelStrike 0.05 + maxTermSwing 600 ms,bench,turns,180,180,1.0,1.67,-30.00000000002956
+heelStrike 0.05 + maxTermSwing 600 ms,bench,stop_go,137,135,0.9854,0.73,-30.00000000002956
+heelStrike 0.05 + maxTermSwing 600 ms,bench,stand,17,16,0.9412,5.88,-30.000000000015348
+heelStrike 0.05 + maxTermSwing 600 ms,SR1test,walk_normal,52,52,1.0,0.0,-49.99999999999716
+heelStrike 0.05 + maxTermSwing 600 ms,SR1test,walk_slow,44,42,0.9545,6.82,-50.00000000001137
+heelStrike 0.05 + maxTermSwing 600 ms,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+heelStrike 0.05 + maxTermSwing 600 ms,SR1test,turns,0,0,nan,nan,nan
+heelStrike 0.05 + maxTermSwing 600 ms,SR1test,stop_go,0,0,nan,nan,nan
+heelStrike 0.05 + maxTermSwing 600 ms,SR1test,stand,1,1,1.0,0.0,-19.99999999998181
+heelStrike 0.05 + maxTermSwing 500 ms,bench,walk_normal,390,389,0.9974,1.54,-39.99999999999915
+heelStrike 0.05 + maxTermSwing 500 ms,bench,walk_slow,319,318,0.9969,1.25,-39.99999999999204
+heelStrike 0.05 + maxTermSwing 500 ms,bench,walk_fast,351,350,0.9972,0.57,-39.99999999996362
+heelStrike 0.05 + maxTermSwing 500 ms,bench,turns,180,180,1.0,1.67,-30.00000000002956
+heelStrike 0.05 + maxTermSwing 500 ms,bench,stop_go,137,134,0.9781,0.73,-30.00000000002956
+heelStrike 0.05 + maxTermSwing 500 ms,bench,stand,17,16,0.9412,5.88,-30.000000000015348
+heelStrike 0.05 + maxTermSwing 500 ms,SR1test,walk_normal,52,52,1.0,0.0,-49.99999999999716
+heelStrike 0.05 + maxTermSwing 500 ms,SR1test,walk_slow,44,42,0.9545,6.82,-50.00000000001137
+heelStrike 0.05 + maxTermSwing 500 ms,SR1test,walk_fast,18,18,1.0,0.0,-39.99999999996362
+heelStrike 0.05 + maxTermSwing 500 ms,SR1test,turns,0,0,nan,nan,nan
+heelStrike 0.05 + maxTermSwing 500 ms,SR1test,stop_go,0,0,nan,nan,nan
+heelStrike 0.05 + maxTermSwing 500 ms,SR1test,stand,1,1,1.0,0.0,-19.99999999998181

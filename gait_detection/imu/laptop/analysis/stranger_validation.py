@@ -12,9 +12,10 @@ built exactly as in benchmark.py, with all 7 benchmark recordings as training da
     neural nets) of SR1's walk_normal, labels from the hand marks, the FSM or
     the offline rule.
 Test set: the benchmark rule, everything after walk_normal start + 30 s.
-SR1 walks slowly BEFORE its walk_normal, so that stretch is scored separately for
-the methods that do not adapt (online-learning runs would be scored on data that
-came before their fine-tuning window).
+If the recording has a slow walk BEFORE its walk_normal (the first SR1 did), that
+stretch is scored separately for the methods that do not adapt (online-learning runs
+would be scored on data that came before their fine-tuning window). The current SR1
+follows the standard order, so its walk_slow is part of the test set (per-task scores).
 Usage: stranger_validation.py run    -> results/stranger/raw_results.npz
        stranger_validation.py score  -> results/stranger/*.csv, summary.json
 SMOKE=1 makes a fast, low-quality run for testing the code only.
@@ -37,14 +38,24 @@ import scoring as S  # noqa: E402
 
 TEST = "SR1"
 # Stretches excluded from scoring: treated as 'unclear', so not scored and detections ignored.
-EXCLUDE = {"SR1": [[9.55, 18.60], [209.85, 212.31], [434.94, 443.90]]}
+# SR1 (2026-12-10): during walk_fast the IMUs were handled and refitted (from 260.40 s) and the
+# sender restarted (no samples 267.99-270.35 s); afterwards the shank sensor sits reversed on the
+# leg (gravity direction changed, shank rate anti-correlated with the thigh), and the board's own
+# WALK axis detection on the walking after the restart keeps the old sign (it counts 17 "steps" in
+# 12 s). So everything from 260.40 s to the end (rest of walk_fast, turns, stop_go, final stand)
+# is left out of scoring.
+EXCLUDE = {"SR1": [[260.40, 450.10]]}
 _load_marks = lb.load_marks
 
 
 def _marks_with_exclusions(rec, kind="merged"):
     m = _load_marks(rec, kind)
     if rec in EXCLUDE:
-        m = dict(m, unclear=sorted(m.get("unclear", []) + EXCLUDE[rec]))
+        # unclear: detections there are ignored and samples unlabelled; marks there are dropped,
+        # so they are not scored either
+        inside = lambda t: any(a <= t < b for a, b in EXCLUDE[rec])
+        m = dict(m, unclear=sorted(m.get("unclear", []) + EXCLUDE[rec]),
+                 events=[e for e in m["events"] if not inside(e["t"])])
     return m
 
 
@@ -70,10 +81,11 @@ def run():
     OUT.mkdir(parents=True, exist_ok=True)
     R = B.prep(TEST)
     results = {"fsm": {TEST: B.run_fsm_all(R)}, "folds": []}
-    # FSM on the slow walk that precedes walk_normal, with the same (walk_normal) calibration
-    t_slow = R.tg[np.flatnonzero(R.task == "walk_slow")[0]]
-    ph, ev = M.run_fsm(R, results["fsm"][TEST]["thr"], t_slow, R.walk0)
-    results["fsm_slow"] = {TEST: dict(phase=ph.astype(np.int8), ev=ev)}
+    if slow_before_setup(R.task, R.tg):
+        # FSM on the slow walk that precedes walk_normal, with the same (walk_normal) calibration
+        t_slow = R.tg[np.flatnonzero(R.task == "walk_slow")[0]]
+        ph, ev = M.run_fsm(R, results["fsm"][TEST]["thr"], t_slow, R.walk0)
+        results["fsm_slow"] = {TEST: dict(phase=ph.astype(np.int8), ev=ev)}
     with ProcessPoolExecutor(len(JOBS)) as ex:
         for res in ex.map(fold, JOBS):
             np.save(OUT / f"fold_{res['scheme']}.npy", res, allow_pickle=True)
@@ -81,6 +93,12 @@ def run():
             results["folds"].append(res)
     np.savez_compressed(OUT / "raw_results.npz", results=np.array([results], dtype=object))
     print("saved", OUT / "raw_results.npz")
+
+
+def slow_before_setup(task, tg):
+    """True if a walk_slow stretch starts before walk_normal."""
+    slow = np.flatnonzero(task == "walk_slow")
+    return len(slow) > 0 and tg[slow[0]] < tg[np.flatnonzero(task == "walk_normal")[0]]
 
 
 class SlowLite(A.Lite):
@@ -98,7 +116,8 @@ class SlowLite(A.Lite):
 def score():
     raw = np.load(OUT / "raw_results.npz", allow_pickle=True)["results"][0]
     runs = A.method_runs(raw)
-    L, Ls_ = A.Lite(TEST), SlowLite(TEST)
+    L = A.Lite(TEST)
+    Ls_ = SlowLite(TEST) if "fsm_slow" in raw else None
     rows, task_rows, slow_rows, summary = [], [], [], {"methods": {}, "per_task": {}, "slow_walk": {}}
     for name, rm in runs.items():
         p = A.pooled(rm, {TEST: L})
@@ -109,7 +128,7 @@ def score():
                 pt = A.pooled(rm, {TEST: L}, task)
                 summary["per_task"].setdefault(name, {})[task] = pt
                 task_rows.append(A.flat(name, task, pt))
-        if "online" not in name and Ls_.test_mask.any():
+        if Ls_ is not None and "online" not in name and Ls_.test_mask.any():
             src = raw["fsm_slow"] if name == "fsm" else rm
             try:
                 ps = A.pooled(src, {TEST: Ls_})
@@ -119,7 +138,8 @@ def score():
             slow_rows.append(A.flat(name, "walk_slow_before_setup", ps))
     A.write_table(OUT / "stranger_scores.csv", rows)
     A.write_table(OUT / "stranger_scores_by_task.csv", task_rows)
-    A.write_table(OUT / "stranger_slow_walk.csv", slow_rows)
+    if slow_rows:
+        A.write_table(OUT / "stranger_slow_walk.csv", slow_rows)
     key = [m for m in ["fsm", "ml@tuned", "rf@tuned", "hgb@tuned", "mlp_shank@tuned", "ml+gate@tuned", "rf+gate@tuned",
                        "rf_online_manual_30@tuned", "online_manual_30@tuned", "online_manual_30+gate@tuned",
                        "ml@fixed", "rf@fixed", "hgb@fixed"] if m in runs]
@@ -147,8 +167,9 @@ def score():
     summary["fsm_thresholds"] = raw["fsm"][TEST]["thr"]
     summary["test_set"] = dict(setup_end=float(L.setup_end), test_samples=int(L.test_mask.sum()),
                                labelled=int((L.test_mask & (L.lab >= 0)).sum()),
-                               **{f"sure_{k}": int(len(L.ev["sure"][k])) for k in S.TYPES},
-                               slow_samples=int(Ls_.test_mask.sum()), slow_sure_HS=int(len(Ls_.ev["sure"]["HS"])))
+                               **{f"sure_{k}": int(len(L.ev["sure"][k])) for k in S.TYPES})
+    if Ls_ is not None:
+        summary["test_set"].update(slow_samples=int(Ls_.test_mask.sum()), slow_sure_HS=int(len(Ls_.ev["sure"]["HS"])))
 
     def clean(o):
         if isinstance(o, dict):

@@ -19,6 +19,6 @@ recording,part,swingEnter,pushOffEnter,heelStrike,swingPeak,pushOffPeak,steps,sh
 20261124-214729_yousef_left-leg_sneakers_take3.csv,walk_normal,66,-91,-15,221,152,8,X-,X-,ok
 20261124-214729_yousef_left-leg_sneakers_take3.csv,walk_slow,56,-76,-13,188,127,8,X-,X-,ok
 20261124-214729_yousef_left-leg_sneakers_take3.csv,walk_fast,84,-108,-18,280,180,10,X-,X-,ok
-stranger_data.csv,walk_normal,67,-96,-16,224,160,8,X-,X-,ok
-stranger_data.csv,walk_slow,57,-73,-12,190,122,8,X-,Y+,ok
-stranger_data.csv,walk_fast,94,-96,-16,315,160,11,X+,Y-,ok
+20261210-170524_session.csv,walk_normal,65,-78,-13,216,130,6,X+,Y-,ok
+20261210-170524_session.csv,walk_slow,43,-46,-8,144,78,5,X+,X+,ok
+20261210-170524_session.csv,walk_fast,88,-119,-20,292,198,9,X+,X-,ok

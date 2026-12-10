@@ -7,7 +7,8 @@ Every method sees the same signals, built the way the board builds them:
     of walk_normal (laptop/results/walk_cal_thresholds.csv);
   - thigh sagittal = the thigh gyro projected on its main rotation direction
     in that same 12 s (the thigh board sits rotated, so no single axis fits).
-Time is the board clock (t_ms), in seconds from the first sample. Wi-Fi gaps
+Time is the board clock (t_ms), in seconds from the first sample (see board_ms for a
+recording where the board restarted). Wi-Fi gaps
 are left as gaps here; `grid()` fills them on a regular 100 Hz grid for the
 methods that need a continuous stream (the board itself never sees a gap).
 """
@@ -35,18 +36,34 @@ RECORDINGS = {
 }
 # Held-out validation recording(s): never used for training, tuning or the main benchmark folds.
 EXTERNAL = {
-    "SR1": "stranger_data",
+    "SR1": "20261210-170524_session",
 }
 ALL = {**RECORDINGS, **EXTERNAL}
 PERSON = {k: "amjad" if k.startswith("A") else "stranger" if k.startswith("S") else "yousef" for k in ALL}
 AXES = "XYZ"
+# The sender restarted once during SR1's walk_fast (row 25590: t_ms 406271 -> 1536, seq
+# restarts). The session page timed every task to within 10 ms of its schedule, and
+# walk_fast is 2.36 s short of its 90 s, so the board was off for 2.36 s between the last
+# sample before and the first after. board_ms joins the two halves with that gap.
+RESTART_GAP_MS = {"SR1": 2360}
 
 
-def _walk_cal_axis(name):
+def board_ms(rec, t_ms):
+    """Board clock with restarts joined: each time t_ms jumps back, later samples are
+    shifted to continue RESTART_GAP_MS[rec] after the last sample before the restart."""
+    t = np.asarray(t_ms, float).copy()
+    for k in np.flatnonzero(np.diff(t) < 0) + 1:
+        if rec not in RESTART_GAP_MS:
+            raise ValueError(f"{rec}: board clock jumps back at row {k}; add its gap to RESTART_GAP_MS")
+        t[k:] += t[k - 1] + RESTART_GAP_MS[rec] - t[k]
+    return t
+
+
+def _walk_cal_axis(name, part="walk_normal"):
     """Shank (axis index, sign) from the board's WALK calibration of walk_normal."""
     with open(LAPTOP / "results" / "walk_cal_thresholds.csv") as f:
         for row in csv.DictReader(f):
-            if row["recording"] == name + ".csv" and row["part"] == "walk_normal":
+            if row["recording"] == name + ".csv" and row["part"] == part:
                 a = row["shank_axis"]
                 return AXES.index(a[0]), (1 if a[1] == "+" else -1), row
     raise KeyError(name)
@@ -58,7 +75,7 @@ def load(rec):
     with open(DATA / (name + ".csv")) as f:
         rows = list(csv.DictReader(f))
     col = lambda k: np.array([float(r[k]) for r in rows])
-    t_ms = col("t_ms")
+    t_ms = board_ms(rec, col("t_ms"))
     t = (t_ms - t_ms[0]) / 1000.0
     task = np.array([r["task"] for r in rows])
     thigh = np.stack([col(f"thigh_g{a}") for a in "xyz"], axis=1)
